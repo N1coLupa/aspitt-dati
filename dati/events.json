@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:23:01.584Z",
+  "generatedAt": "2026-11-29T21:46:00.699Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -349,6 +349,24 @@
       ],
       "annual": true,
       "dated": true
+    },
+    {
+      "id": "life-festival-dei-giovani-musica-e-intrattenimento-in-via-ottavio",
+      "title": "Festival dei giovani: musica e intrattenimento in via Ottavio Serena",
+      "url": "https://www.altamuralife.it/eventi/festival-dei-giovani-musica-e-intrattenimento-in-via-ottavio-serena/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "venue": null,
+      "summary": "Oggi",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": false
     }
   ]
 }
