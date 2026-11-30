@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:45:24.318Z",
+  "generatedAt": "2026-11-30T03:23:29.115Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -174,7 +174,7 @@
           "index": 17,
           "name": "Via Treviso 50",
           "lat": 40.818575,
-          "lon": 16.556458,
+          "lon": 16.556472,
           "interpolated": false,
           "position": "exact"
         },
@@ -254,8 +254,8 @@
           "stopId": "stop-via-dei-mille-fronte-40",
           "index": 26,
           "name": "Via Dei Mille fronte 40",
-          "lat": 40.828011,
-          "lon": 16.548802,
+          "lat": 40.828021,
+          "lon": 16.5488,
           "interpolated": false,
           "position": "exact"
         },
@@ -20467,8 +20467,8 @@
           "stopId": "stop-via-dei-mille-fronte-40",
           "index": 20,
           "name": "Via Dei Mille fronte 40",
-          "lat": 40.828011,
-          "lon": 16.548802,
+          "lat": 40.828021,
+          "lon": 16.5488,
           "interpolated": false,
           "position": "exact"
         },
@@ -24927,8 +24927,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 10,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.830681,
-          "lon": 16.547875,
+          "lat": 40.830683,
+          "lon": 16.547873,
           "interpolated": false,
           "position": "exact"
         },
@@ -24936,8 +24936,8 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 11,
           "name": "Via Dei Mille 40",
-          "lat": 40.827915,
-          "lon": 16.548733,
+          "lat": 40.827914,
+          "lon": 16.548734,
           "interpolated": true,
           "position": "exact"
         },
@@ -28970,7 +28970,7 @@
           "index": 26,
           "name": "Via Treviso 50",
           "lat": 40.818575,
-          "lon": 16.556458,
+          "lon": 16.556472,
           "interpolated": true,
           "position": "exact"
         },
@@ -31707,7 +31707,7 @@
           "index": 11,
           "name": "Via Treviso 50",
           "lat": 40.818575,
-          "lon": 16.556458,
+          "lon": 16.556472,
           "interpolated": false,
           "position": "exact"
         },
@@ -41354,8 +41354,8 @@
           "stopId": "stop-via-dei-mille-fronte-40",
           "index": 8,
           "name": "Via Dei Mille fronte 40",
-          "lat": 40.828011,
-          "lon": 16.548802,
+          "lat": 40.828021,
+          "lon": 16.5488,
           "interpolated": false,
           "position": "exact"
         },
@@ -41525,8 +41525,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 27,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.830681,
-          "lon": 16.547875,
+          "lat": 40.830683,
+          "lon": 16.547873,
           "interpolated": true,
           "position": "exact"
         },
@@ -41534,8 +41534,8 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 28,
           "name": "Via Dei Mille 40",
-          "lat": 40.827915,
-          "lon": 16.548733,
+          "lat": 40.827914,
+          "lon": 16.548734,
           "interpolated": true,
           "position": "exact"
         },
@@ -46362,8 +46362,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 4,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.830683,
-          "lon": 16.547873,
+          "lat": 40.830686,
+          "lon": 16.547872,
           "interpolated": false,
           "position": "exact"
         },
@@ -46371,8 +46371,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 5,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.830683,
-          "lon": 16.547873,
+          "lat": 40.830686,
+          "lon": 16.547872,
           "interpolated": false,
           "position": "exact"
         },
@@ -46380,7 +46380,7 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 6,
           "name": "Via Dei Mille 40",
-          "lat": 40.827914,
+          "lat": 40.827912,
           "lon": 16.548734,
           "interpolated": false,
           "position": "exact"
@@ -46408,7 +46408,7 @@
           "index": 9,
           "name": "Via Treviso 50",
           "lat": 40.818575,
-          "lon": 16.556472,
+          "lon": 16.556486,
           "interpolated": false,
           "position": "exact"
         },
@@ -46425,8 +46425,8 @@
           "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
           "index": 11,
           "name": "Via Carpentino ang. Via S. Fortunato",
-          "lat": 40.818366,
-          "lon": 16.563764,
+          "lat": 40.818361,
+          "lon": 16.563769,
           "interpolated": false,
           "position": "exact"
         },
@@ -46443,8 +46443,8 @@
           "stopId": "stop-cornacchia-falegnameria",
           "index": 13,
           "name": "CORNACCHIA (Falegnameria)",
-          "lat": 40.741907,
-          "lon": 16.666721,
+          "lat": 40.741915,
+          "lon": 16.666707,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46470,8 +46470,8 @@
           "stopId": "stop-mec-line-laminboard",
           "index": 16,
           "name": "MEC LINE - LAMINBOARD",
-          "lat": 40.738751,
-          "lon": 16.672803,
+          "lat": 40.738765,
+          "lon": 16.672775,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46533,8 +46533,8 @@
           "stopId": "stop-loken-sanflex",
           "index": 23,
           "name": "LOKEN - SANFLEX",
-          "lat": 40.73804,
-          "lon": 16.674289,
+          "lat": 40.738034,
+          "lon": 16.674302,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46560,8 +46560,8 @@
           "stopId": "stop-cornacchia-falegnameria",
           "index": 26,
           "name": "CORNACCHIA (Falegnameria)",
-          "lat": 40.741907,
-          "lon": 16.666721,
+          "lat": 40.741915,
+          "lon": 16.666707,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46587,8 +46587,8 @@
           "stopId": "stop-mec-line-laminboard",
           "index": 29,
           "name": "MEC LINE - LAMINBOARD",
-          "lat": 40.738751,
-          "lon": 16.672803,
+          "lat": 40.738765,
+          "lon": 16.672775,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46650,8 +46650,8 @@
           "stopId": "stop-loken-sanflex",
           "index": 36,
           "name": "LOKEN - SANFLEX",
-          "lat": 40.73804,
-          "lon": 16.674289,
+          "lat": 40.738034,
+          "lon": 16.674302,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46695,8 +46695,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 41,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.830683,
-          "lon": 16.547873,
+          "lat": 40.830686,
+          "lon": 16.547872,
           "interpolated": false,
           "position": "exact"
         },
@@ -46704,8 +46704,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 42,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.830683,
-          "lon": 16.547873,
+          "lat": 40.830686,
+          "lon": 16.547872,
           "interpolated": false,
           "position": "exact"
         },
@@ -46713,7 +46713,7 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 43,
           "name": "Via Dei Mille 40",
-          "lat": 40.827914,
+          "lat": 40.827912,
           "lon": 16.548734,
           "interpolated": false,
           "position": "exact"
@@ -46741,7 +46741,7 @@
           "index": 46,
           "name": "Via Treviso 50",
           "lat": 40.818575,
-          "lon": 16.556472,
+          "lon": 16.556486,
           "interpolated": false,
           "position": "exact"
         },
@@ -46758,8 +46758,8 @@
           "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
           "index": 48,
           "name": "Via Carpentino ang. Via S. Fortunato",
-          "lat": 40.818366,
-          "lon": 16.563764,
+          "lat": 40.818361,
+          "lon": 16.563769,
           "interpolated": false,
           "position": "exact"
         }
@@ -49798,13 +49798,13 @@
             16.54782
           ],
           [
-            40.83069,
+            40.8307,
             16.54791
           ]
         ],
         "5-6": [
           [
-            40.83069,
+            40.8307,
             16.54791
           ],
           [
@@ -50207,13 +50207,13 @@
           ],
           [
             40.81861,
-            16.55646
+            16.55647
           ]
         ],
         "9-10": [
           [
             40.81861,
-            16.55646
+            16.55647
           ],
           [
             40.81861,
@@ -51174,14 +51174,14 @@
             16.66624
           ],
           [
-            40.74193,
-            16.66676
+            40.74194,
+            16.66675
           ]
         ],
         "13-14": [
           [
-            40.74193,
-            16.66676
+            40.74194,
+            16.66675
           ],
           [
             40.74112,
@@ -51244,14 +51244,14 @@
             16.67207
           ],
           [
-            40.73876,
-            16.67285
+            40.73877,
+            16.67282
           ]
         ],
         "16-18": [
           [
-            40.73876,
-            16.67285
+            40.73877,
+            16.67282
           ],
           [
             40.73838,
@@ -51704,14 +51704,14 @@
             16.6746
           ],
           [
-            40.73802,
-            16.67425
+            40.73801,
+            16.67426
           ]
         ],
         "23-24": [
           [
-            40.73802,
-            16.67425
+            40.73801,
+            16.67426
           ],
           [
             40.73838,
@@ -55210,13 +55210,13 @@
             16.54782
           ],
           [
-            40.83069,
+            40.8307,
             16.54791
           ]
         ],
         "42-43": [
           [
-            40.83069,
+            40.8307,
             16.54791
           ],
           [
@@ -55619,13 +55619,13 @@
           ],
           [
             40.81861,
-            16.55646
+            16.55647
           ]
         ],
         "46-47": [
           [
             40.81861,
-            16.55646
+            16.55647
           ],
           [
             40.81861,
@@ -55724,14 +55724,14 @@
             16.66624
           ],
           [
-            40.74193,
-            16.66676
+            40.74194,
+            16.66675
           ]
         ],
         "26-27": [
           [
-            40.74193,
-            16.66676
+            40.74194,
+            16.66675
           ],
           [
             40.74112,
@@ -55794,14 +55794,14 @@
             16.67207
           ],
           [
-            40.73876,
-            16.67285
+            40.73877,
+            16.67282
           ]
         ],
         "29-31": [
           [
-            40.73876,
-            16.67285
+            40.73877,
+            16.67282
           ],
           [
             40.73838,
@@ -56254,14 +56254,14 @@
             16.6746
           ],
           [
-            40.73802,
-            16.67425
+            40.73801,
+            16.67426
           ]
         ],
         "36-37": [
           [
-            40.73802,
-            16.67425
+            40.73801,
+            16.67426
           ],
           [
             40.73838,
@@ -57293,7 +57293,7 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 3,
           "name": "Via Dei Mille 40",
-          "lat": 40.827914,
+          "lat": 40.827912,
           "lon": 16.548734,
           "interpolated": false,
           "position": "exact"
@@ -57312,7 +57312,7 @@
           "index": 5,
           "name": "Via Martiri",
           "lat": 40.824082,
-          "lon": 16.553911,
+          "lon": 16.55391,
           "interpolated": false,
           "position": "estimated"
         },
@@ -57384,7 +57384,7 @@
           "index": 13,
           "name": "Via Treviso 50",
           "lat": 40.818575,
-          "lon": 16.556472,
+          "lon": 16.556486,
           "interpolated": false,
           "position": "exact"
         },
@@ -57401,8 +57401,8 @@
           "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
           "index": 15,
           "name": "Via Carpentino ang. Via S. Fortunato",
-          "lat": 40.818366,
-          "lon": 16.563764,
+          "lat": 40.818361,
+          "lon": 16.563769,
           "interpolated": false,
           "position": "exact"
         },
@@ -57446,8 +57446,8 @@
           "stopId": "stop-via-dei-mille-fronte-40",
           "index": 20,
           "name": "Via Dei Mille fronte 40",
-          "lat": 40.828021,
-          "lon": 16.5488,
+          "lat": 40.828011,
+          "lon": 16.548802,
           "interpolated": false,
           "position": "exact"
         },
@@ -61385,13 +61385,13 @@
           ],
           [
             40.81861,
-            16.55646
+            16.55647
           ]
         ],
         "13-14": [
           [
             40.81861,
-            16.55646
+            16.55647
           ],
           [
             40.81861,
@@ -62039,8 +62039,8 @@
           "stopId": "stop-altamura-deposito-via-carpentino",
           "index": 1,
           "name": "ALTAMURA | Deposito Via Carpentino",
-          "lat": 40.819022,
-          "lon": 16.564219,
+          "lat": 40.819038,
+          "lon": 16.564244,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62048,8 +62048,8 @@
           "stopId": "stop-altamura-via-centonze-antonia",
           "index": 2,
           "name": "ALTAMURA | Via Centonze Antonia",
-          "lat": 40.820264,
-          "lon": 16.542055,
+          "lat": 40.820269,
+          "lon": 16.542038,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62237,8 +62237,8 @@
           "stopId": "stop-altamura-via-centonze-antonia-2",
           "index": 23,
           "name": "Altamura - Via Centonze Antonia",
-          "lat": 40.819613,
-          "lon": 16.543861,
+          "lat": 40.819608,
+          "lon": 16.543879,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62246,8 +62246,8 @@
           "stopId": "stop-altamura-deposito-via-carpentino",
           "index": 24,
           "name": "ALTAMURA | Deposito Via Carpentino",
-          "lat": 40.819022,
-          "lon": 16.564219,
+          "lat": 40.819038,
+          "lon": 16.564244,
           "interpolated": false,
           "position": "estimated"
         }
@@ -62972,8 +62972,8 @@
       "hops": {
         "1-2": [
           [
-            40.81899,
-            16.56422
+            40.819,
+            16.56424
           ],
           [
             40.81892,
@@ -63261,13 +63261,13 @@
           ],
           [
             40.82023,
-            16.54206
+            16.54204
           ]
         ],
         "2-3": [
           [
             40.82023,
-            16.54206
+            16.54204
           ],
           [
             40.81953,
@@ -73700,14 +73700,14 @@
             16.54424
           ],
           [
-            40.81965,
-            16.54386
+            40.81964,
+            16.54388
           ]
         ],
         "23-24": [
           [
-            40.81965,
-            16.54386
+            40.81964,
+            16.54388
           ],
           [
             40.81953,
@@ -74086,8 +74086,8 @@
             16.56411
           ],
           [
-            40.81899,
-            16.56422
+            40.819,
+            16.56424
           ]
         ]
       },
@@ -74123,8 +74123,8 @@
     {
       "id": "stop-altamura-via-centonze-antonia-2",
       "name": "Altamura - Via Centonze Antonia",
-      "lat": 40.819619,
-      "lon": 16.543844,
+      "lat": 40.819613,
+      "lon": 16.543861,
       "lines": [
         "linea-melfi"
       ],
@@ -74133,8 +74133,8 @@
     {
       "id": "stop-altamura-deposito-via-carpentino",
       "name": "ALTAMURA | Deposito Via Carpentino",
-      "lat": 40.819006,
-      "lon": 16.564194,
+      "lat": 40.819022,
+      "lon": 16.564219,
       "lines": [
         "linea-melfi"
       ],
@@ -74143,8 +74143,8 @@
     {
       "id": "stop-altamura-via-centonze-antonia",
       "name": "ALTAMURA | Via Centonze Antonia",
-      "lat": 40.820258,
-      "lon": 16.542072,
+      "lat": 40.820264,
+      "lon": 16.542055,
       "lines": [
         "linea-melfi"
       ],
@@ -74204,8 +74204,8 @@
     {
       "id": "stop-cornacchia-falegnameria",
       "name": "CORNACCHIA (Falegnameria)",
-      "lat": 40.7419,
-      "lon": 16.666736,
+      "lat": 40.741907,
+      "lon": 16.666721,
       "lines": [
         "linea-jesce"
       ],
@@ -74396,8 +74396,8 @@
     {
       "id": "stop-loken-sanflex",
       "name": "LOKEN - SANFLEX",
-      "lat": 40.738047,
-      "lon": 16.674276,
+      "lat": 40.73804,
+      "lon": 16.674289,
       "lines": [
         "linea-jesce"
       ],
@@ -74406,8 +74406,8 @@
     {
       "id": "stop-mec-line-laminboard",
       "name": "MEC LINE - LAMINBOARD",
-      "lat": 40.738736,
-      "lon": 16.672831,
+      "lat": 40.738751,
+      "lon": 16.672803,
       "lines": [
         "linea-jesce"
       ],
@@ -74832,8 +74832,8 @@
     {
       "id": "stop-via-carpentino-ang-via-s-fortunato-2",
       "name": "Via Carpentino ang. Via S. Fortunato",
-      "lat": 40.818371,
-      "lon": 16.563759,
+      "lat": 40.818366,
+      "lon": 16.563764,
       "lines": [
         "linea-jesce",
         "linea-la-martella"
@@ -74939,8 +74939,8 @@
     {
       "id": "stop-via-dei-mille-40",
       "name": "Via Dei Mille 40",
-      "lat": 40.827915,
-      "lon": 16.548733,
+      "lat": 40.827914,
+      "lon": 16.548734,
       "lines": [
         "navette-hub",
         "pescariello-z-i",
@@ -74952,8 +74952,8 @@
     {
       "id": "stop-via-dei-mille-fronte-40",
       "name": "Via Dei Mille fronte 40",
-      "lat": 40.828011,
-      "lon": 16.548802,
+      "lat": 40.828021,
+      "lon": 16.5488,
       "lines": [
         "ospedale-1",
         "linea-ovest",
@@ -75295,7 +75295,7 @@
       "id": "stop-via-martiri",
       "name": "Via Martiri",
       "lat": 40.824082,
-      "lon": 16.553912,
+      "lon": 16.553911,
       "lines": [
         "linea-la-martella"
       ],
@@ -75469,8 +75469,8 @@
     {
       "id": "stop-via-parisi-fronte-66",
       "name": "Via Parisi (fronte 66)",
-      "lat": 40.830681,
-      "lon": 16.547875,
+      "lat": 40.830683,
+      "lon": 16.547873,
       "lines": [
         "navette-hub",
         "pescariello-z-i",
@@ -75518,7 +75518,7 @@
     {
       "id": "stop-via-putignano-25-2",
       "name": "Via Putignano 25",
-      "lat": 40.816489,
+      "lat": 40.816488,
       "lon": 16.55096,
       "lines": [
         "linea-jesce"
@@ -75655,7 +75655,7 @@
       "id": "stop-via-treviso-50",
       "name": "Via Treviso 50",
       "lat": 40.818575,
-      "lon": 16.556458,
+      "lon": 16.556472,
       "lines": [
         "ospedale-1",
         "linea-scuola-1",
