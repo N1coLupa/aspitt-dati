@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-01T10:51:17.063Z",
+  "checkedAt": "2026-12-02T05:51:31.986Z",
   "files": {
     "transport": {
       "generatedAt": "2026-12-01T10:49:56.279Z",
@@ -25,19 +25,19 @@
   },
   "sources": {
     "transport": {
-      "status": "aggiornato",
-      "error": null
+      "status": "invariato",
+      "error": "Linea Jesce: 10/16 corse quasi vuote"
     },
     "events": {
       "status": "aggiornato",
       "error": null
     },
     "places": {
-      "status": "aggiornato",
-      "error": null
+      "status": "invariato",
+      "error": "fetch failed"
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-01T10:51:29.624Z",
+  "signedAt": "2026-12-02T05:51:48.797Z",
   "keyId": "5VTN2Etz"
 }
