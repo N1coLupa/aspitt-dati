@@ -125,6 +125,20 @@ const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // non conta ("*verra' effettuata una fermata sostitutiva in Viale Padre Pio c/o Istituto Tecnico").
 const SUBSTITUTE = /\bfermat[ae]\s+(?:sostitutiv|provvisori|temporane)\w*(?:\s+(?!soppress|sospes|chius|fermat|linea|dal\b|dalle\b)\S+){0,8}/g;
 
+// Come l'avviso puo' chiamare una fermata: "Via Parisi 192 (fronte Polivalente)" e' "via parisi 192",
+// "Via Parisi (fronte 192 - Polivalente)" e "Via Parisi fronte civivo 192 (Polivalente)" sono "via parisi
+// fronte 192". Le varianti senza il nome intero valgono solo se finiscono col numero civico, per restare precise.
+function aliasesOf(name) {
+  const raw = String(name).replace(/\*+$/, '');
+  const full = plain(raw);
+  const civic = (value) => plain(value).replace(/\b(?:civico|civivo|civ|n)\b\s*(?=\d)/g, '').replace(/\s+/g, ' ').trim();
+  const out = new Set([full, civic(raw)]);
+  const outside = raw.replace(/\(.*?\)/g, ' ');
+  const inside = raw.replace(/\(\s*([^)]*?\d+)[^)]*\)/g, ' $1 ').replace(/\(.*?\)/g, ' ');
+  for (const variant of [outside, inside].map(civic)) if (/\d$/.test(variant)) out.add(variant);
+  return [...out].filter(Boolean);
+}
+
 export function noticeStops(text, stops, lineName = '', lineNames = []) {
   const section = (lineName ? lineSection(text, lineName, lineNames) : plain(text))?.replace(SUBSTITUTE, ' ');
   if (!section) return [];
@@ -133,20 +147,27 @@ export function noticeStops(text, stops, lineName = '', lineNames = []) {
   for (const stop of [...stops].sort((a, b) => (a.index ?? 0) - (b.index ?? 0))) {
     if (!stop.stopId || seen.has(stop.stopId)) continue;
     seen.add(stop.stopId);
-    ordered.push({ stopId: stop.stopId, name: plain(String(stop.name).replace(/\*+$/, '')), raw: stop.name });
+    ordered.push({ stopId: stop.stopId, name: plain(String(stop.name).replace(/\*+$/, '')), raw: stop.name, aliases: aliasesOf(stop.name) });
   }
 
   const mentions = [];
   ordered.forEach((stop, position) => {
-    if (stop.name.length < 6) return;
-    for (const match of section.matchAll(new RegExp(`(?<![a-z0-9])${escape(stop.name)}(?![a-z0-9])`, 'g'))) {
-      if (!/\d\s*$/.test(stop.name) && /^\s*(?:fronte\s+)?\d/.test(section.slice(match.index + stop.name.length))) continue;
-      mentions.push({ position, start: match.index, end: match.index + stop.name.length });
+    for (const name of stop.aliases) {
+      if (name.length < 6) continue;
+      for (const match of section.matchAll(new RegExp(`(?<![a-z0-9])${escape(name)}(?![a-z0-9])`, 'g'))) {
+        if (!/\d\s*$/.test(name) && /^\s*(?:fronte\s+)?\d/.test(section.slice(match.index + name.length))) continue;
+        mentions.push({ position, start: match.index, end: match.index + name.length });
+      }
     }
   });
   mentions.sort((a, b) => a.start - b.start || b.end - a.end);
+  // Una menzione dentro una piu' lunga non conta ("via parisi 66" dentro "via parisi fronte 66" no, ma
+  // "via gravina" dentro "via gravina 79" si'); due fermate con lo stesso nome nel testo contano entrambe.
   const kept = mentions.filter(
-    (mention, index) => !mentions.slice(0, index).some((other) => other.start <= mention.start && other.end >= mention.end)
+    (mention, index) =>
+      !mentions
+        .slice(0, index)
+        .some((other) => other.start <= mention.start && other.end >= mention.end && (other.start < mention.start || other.end > mention.end))
   );
 
   const chosen = new Set();
