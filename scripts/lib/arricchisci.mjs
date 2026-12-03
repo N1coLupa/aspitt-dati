@@ -206,7 +206,8 @@ export async function enrichTransport(transport, notes = []) {
   }
 
   // Le fermate degli avvisi si seguono come oggetti: l'unificazione qui sotto ne cambia gli ID.
-  const noticeRefs = new Map(transport.lines.map((line) => [line, line.stops.filter((stop) => line.noticeStops?.includes(stop.stopId))]));
+  const notices = transport.lines.flatMap((line) => [line, ...(line.moreNotices ?? [])].map((notice) => [notice, line]));
+  const noticeRefs = new Map(notices.map(([notice, line]) => [notice, line.stops.filter((stop) => notice.noticeStops?.includes(stop.stopId))]));
   unifyStopSpellings(transport, notes);
 
   const streets = streetsFromCache(await readJson(path.join(DATA, 'vie-altamura.json'), null));
@@ -225,7 +226,7 @@ export async function enrichTransport(transport, notes = []) {
   await applyRoadShapes(transport, path.join(DATA, 'forme-stradali.json'), notes);
   unifyPhysicalStops(transport, { streets: streets.map((street) => street.geometry) }, notes);
   await applyHopRoutes(transport, path.join(DATA, 'tratti-stradali.json'), notes);
-  for (const [line, stops] of noticeRefs) if (line.noticeStops) line.noticeStops = [...new Set(stops.map((stop) => stop.stopId))];
+  for (const [notice, stops] of noticeRefs) if (notice.noticeStops) notice.noticeStops = [...new Set(stops.map((stop) => stop.stopId))];
 
   return transport;
 }

@@ -492,7 +492,9 @@ export function parsePopupNotices($) {
 
 // Un avviso vale per ogni linea citata nel testo, da qualunque linea del sito sia linkato; se non ne
 // cita nessuna, vale per le linee che lo linkano (per un popup "tutti i percorsi": tutte).
-// Fra piu' avvisi di una linea vince quello che arriva prima.
+// Fra piu' avvisi di una linea il principale (campi notice*) e' quello che arriva prima; gli altri ancora
+// validi vanno in moreNotices, cosi' l'app rispetta anche quelli (il 5 una partita, dal 9 all'11 Via Parisi).
+// Le versioni dell'app senza moreNotices vedono solo il principale, come prima.
 async function assignNotices(scraped, previous, popups = []) {
   const names = scraped.map((line) => line.name);
   const places = JSON.parse(await fs.readFile(NOTICE_PLACES_FILE, 'utf8').catch(() => '{}')).luoghi ?? {};
@@ -531,6 +533,8 @@ async function assignNotices(scraped, previous, popups = []) {
   for (const line of scraped) {
     const own = notices.filter((notice) => notice.line === line).sort((a, b) => rank(a.fields).localeCompare(rank(b.fields)));
     Object.assign(line, own[0]?.fields ?? line.keptNotice ?? EMPTY_NOTICE);
+    const more = own.slice(1).filter((notice) => !rank(notice.fields).startsWith('9') && notice.fields.noticeUrl !== line.noticeUrl);
+    line.moreNotices = more.length ? more.map((notice) => notice.fields) : null;
     delete line.keptNotice;
   }
 }
