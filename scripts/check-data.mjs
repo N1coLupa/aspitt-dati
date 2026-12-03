@@ -67,7 +67,9 @@ function checkTransport(data) {
       note(`${line.name}: nessuna corsa importata`);
       continue;
     }
-    const broken = line.trips.filter((trip) => trip.stopTimes.filter((st) => st.served).length < line.stops.length * 0.4);
+    // Ogni corsa si misura sulle fermate della sua tabella (andata o ritorno), non su tutte quelle della linea:
+    // una linea con un ramo in piu' al ritorno (Jesce, dicembre 2026) non e' un orario rotto.
+    const broken = line.trips.filter((trip) => trip.stopTimes.filter((st) => st.served).length < trip.stopTimes.length * 0.4);
     if (broken.length > line.trips.length / 2) {
       fail(`${line.name}: ${broken.length}/${line.trips.length} corse quasi vuote`);
     }

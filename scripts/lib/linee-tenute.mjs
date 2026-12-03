@@ -1,11 +1,11 @@
 // Linee con l'orario nuovo illeggibile e avvisi da far arrivare comunque (usato da scrapers/run-daily.mjs).
 const NOTICE_KEYS = ['noticeUrl', 'noticeFrom', 'noticeUntil', 'noticeStart', 'noticeEnd', 'noticeWindows', 'noticeStops', 'noticeOnlyAt', 'noticeText'];
 const isBroken = (line) =>
-  line.trips.length > 0 && line.trips.filter((trip) => trip.stopTimes.filter((st) => st.served).length < line.stops.length * 0.4).length > line.trips.length / 2;
+  line.trips.length > 0 && line.trips.filter((trip) => trip.stopTimes.filter((st) => st.served).length < trip.stopTimes.length * 0.4).length > line.trips.length / 2;
 
 // Una linea il cui nuovo orario esce quasi vuoto (un PDF impaginato diversamente) tiene l'orario precedente,
 // con gli avvisi appena letti: prima una sola linea rotta faceva scartare tutto l'aggiornamento,
-// e gli avvisi nuovi non arrivavano piu' all'app (dal 2 dicembre 2026, PDF Jesce-Melfi-La Martella).
+// e gli avvisi nuovi non arrivavano piu' all'app (dicembre 2026).
 export function keepBrokenLines(next, previous) {
   const log = [];
   if (!previous?.lines) return log;
