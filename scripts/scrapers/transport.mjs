@@ -472,14 +472,34 @@ function noticeFields(url, text, stops, lineName, lineNames, places) {
 
 const today = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
 
+// Avvisi pubblicati nei popup della homepage (Popup Maker), non sotto una linea: per esempio
+// "VARIAZIONE DEI PERCORSI dal 09.12.26 al 11.12.26 tutti i percorsi urbani ed extraurbani".
+// Se il popup dice che valgono per tutte le linee, chi li "linka" sono tutte le linee.
+export function parsePopupNotices($) {
+  const found = new Map();
+  $('.pum, .pum-container, .popmake').each((_, node) => {
+    const el = $(node);
+    const text = clean(el.text());
+    el.find('a[href]').each((__, a) => {
+      const href = link($(a).attr('href'));
+      if (!href || !/\.pdf$/i.test(href) || !/avvis|variazion|chiusur|deviazion/i.test(href + ' ' + text)) return;
+      const all = /tutt[ie] (?:i percorsi|le linee)/i.test(text);
+      found.set(href, found.get(href) || all);
+    });
+  });
+  return [...found].map(([url, all]) => ({ url, all }));
+}
+
 // Un avviso vale per ogni linea citata nel testo, da qualunque linea del sito sia linkato; se non ne
-// cita nessuna, vale per le linee che lo linkano. Fra piu' avvisi di una linea vince quello che arriva prima.
-async function assignNotices(scraped, previous) {
+// cita nessuna, vale per le linee che lo linkano (per un popup "tutti i percorsi": tutte).
+// Fra piu' avvisi di una linea vince quello che arriva prima.
+async function assignNotices(scraped, previous, popups = []) {
   const names = scraped.map((line) => line.name);
   const places = JSON.parse(await fs.readFile(NOTICE_PLACES_FILE, 'utf8').catch(() => '{}')).luoghi ?? {};
   const notices = [];
-  for (const url of new Set(scraped.map((line) => line.noticeUrl).filter(Boolean))) {
-    const owners = scraped.filter((line) => line.noticeUrl === url);
+  const popupAll = new Map(popups.map((p) => [p.url, p.all]));
+  for (const url of new Set([...scraped.map((line) => line.noticeUrl).filter(Boolean), ...popupAll.keys()])) {
+    const owners = popupAll.get(url) ? scraped : scraped.filter((line) => line.noticeUrl === url);
     let pages;
     try {
       pages = await readNoticePages(url);
@@ -580,7 +600,9 @@ export async function scrapeTransport(previous = null) {
     await sleep(400);
   }
 
-  await assignNotices(scraped, previous);
+  const popups = html ? parsePopupNotices($) : [];
+  for (const popup of popups) console.log(`  avviso nel popup della homepage: ${popup.url}${popup.all ? ' (tutte le linee)' : ''}`);
+  await assignNotices(scraped, previous, popups);
 
   const news = html ? await parseNews() : [];
   usage.missing.delete(NEWS_URL);

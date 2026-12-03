@@ -9,6 +9,7 @@ import { enrichTransport } from '../lib/arricchisci.mjs';
 import { COPY_DIR, usage, writeMissingList } from '../lib/copia-locale.mjs';
 import { applyManualNotices, manualAlerts, readManual } from '../lib/avvisi-manuali.mjs';
 import { applyRecurringSkips, readRecurring } from '../lib/soppressioni.mjs';
+import { freshNotices, keepBrokenLines } from '../lib/linee-tenute.mjs';
 
 const DATA_DIR = process.env.ASPITT_DATA_DIR ?? path.join('src', 'dati');
 const SNAPSHOT_DIR = process.env.ASPITT_SNAPSHOT_DIR ?? path.join('data', 'snapshots');
@@ -87,8 +88,9 @@ function settleDate(previous, next) {
 async function refresh(name, scrape, validate, enrich, finish) {
   const file = path.join(DATA_DIR, `${name}.json`);
   const previous = await readJson(file);
+  let next = null;
   try {
-    const next = await scrape(previous);
+    next = await scrape(previous);
     if (enrich) {
       const fixes = [];
       await enrich(next, fixes);
@@ -103,9 +105,10 @@ async function refresh(name, scrape, validate, enrich, finish) {
   } catch (err) {
     console.error(`  ${name}: tenuti i dati precedenti (${err.message})`);
     if (!previous) throw new Error(`${name}: nessun dato valido disponibile (${err.message})`);
-    if (finish) {
+    if (finish || (name === 'transport' && next)) {
       const data = structuredClone(previous);
-      finish(data);
+      if (name === 'transport') freshNotices(data, next);
+      finish?.(data);
       if (JSON.stringify(data) !== JSON.stringify(previous)) {
         await writeJson(file, settleDate(previous, data));
         return { name, status: 'invariato', error: err.message, data, previous };
@@ -136,7 +139,9 @@ async function main() {
   const manualEntries = await readManual();
   const recurringEntries = await readRecurring();
   const italianToday = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
+  const previousTransport = await readJson(path.join(DATA_DIR, 'transport.json'));
   const withManual = (data) => {
+    for (const message of keepBrokenLines(data, previousTransport)) console.log(`  ${message}`);
     for (const message of applyManualNotices(data, manualEntries, italianToday)) console.log(`  avviso manuale ${message}`);
     for (const message of applyRecurringSkips(data, recurringEntries)) console.log(`  soppressione ricorrente ${message}`);
   };

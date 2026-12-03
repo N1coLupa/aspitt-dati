@@ -121,8 +121,12 @@ export function stopsInTown(stops, town) {
 
 const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+// La fermata sostitutiva o provvisoria indicata nell'avviso non e' soppressa: il suo tratto di testo
+// non conta ("*verra' effettuata una fermata sostitutiva in Viale Padre Pio c/o Istituto Tecnico").
+const SUBSTITUTE = /\bfermat[ae]\s+(?:sostitutiv|provvisori|temporane)\w*(?:\s+(?!soppress|sospes|chius|fermat|linea|dal\b|dalle\b)\S+){0,8}/g;
+
 export function noticeStops(text, stops, lineName = '', lineNames = []) {
-  const section = lineName ? lineSection(text, lineName, lineNames) : plain(text);
+  const section = (lineName ? lineSection(text, lineName, lineNames) : plain(text))?.replace(SUBSTITUTE, ' ');
   if (!section) return [];
   const ordered = [];
   const seen = new Set();
@@ -136,6 +140,7 @@ export function noticeStops(text, stops, lineName = '', lineNames = []) {
   ordered.forEach((stop, position) => {
     if (stop.name.length < 6) return;
     for (const match of section.matchAll(new RegExp(`(?<![a-z0-9])${escape(stop.name)}(?![a-z0-9])`, 'g'))) {
+      if (!/\d\s*$/.test(stop.name) && /^\s*(?:fronte\s+)?\d/.test(section.slice(match.index + stop.name.length))) continue;
       mentions.push({ position, start: match.index, end: match.index + stop.name.length });
     }
   });
@@ -172,6 +177,7 @@ export function noticeStops(text, stops, lineName = '', lineNames = []) {
     if (!street || covered.has(street)) continue;
     const pattern = new RegExp(`(?<![a-z0-9])${escape(plain(street))}(?![a-z0-9])`, 'g');
     for (const match of section.matchAll(pattern)) {
+      if (/^\s*(?:fronte\s+)?\d/.test(section.slice(match.index + match[0].length))) continue;
       const before = section.slice(Math.max(0, match.index - 60), match.index);
       if (DETOUR_BEFORE.test(before) && !/\bnon\b/.test(before.slice(-40))) continue;
       skipped.add(stop.stopId);

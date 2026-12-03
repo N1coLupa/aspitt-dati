@@ -36,7 +36,8 @@ const UNTIL_RE = new RegExp(String.raw`\bfino\s+al(?:l['’]\s*|\s+)${DAY}\s+(${
 const SINGLE_RE = new RegExp(String.raw`(?<![\p{L}\d])${DAY}\s+(${MONTH_NAMES})${YEAR}\b`, 'giu');
 const STREET_BEFORE = /\b(via|viale|v\.le|piazza|p\.zza|piazzetta|corso|c\.so|largo|vico|vicolo|contrada|strada)\s+$/i;
 const NUM = String.raw`(\d{1,2})[./-](\d{1,2})[./-](\d{4}|\d{2})(?!\d)`;
-const NUM_RANGE_RE = new RegExp(String.raw`\bdal?\s+${NUM}\s+al\s+${NUM}`, 'i');
+// "dal 09.12.26 al 11.12.26", anche "al giorno 11.12.26" (avviso via Parisi, dicembre 2026)
+const NUM_RANGE_RE = new RegExp(String.raw`\bdal?\s+${NUM}\s+al(?:\s+giorno)?\s+${NUM}`, 'i');
 const NUM_RE = new RegExp(String.raw`(?<!\d)${NUM}`);
 const TIME_RE = /\b(?:(?:ore|alle|dalle)\s+)?([01]?\d|2[0-3]):([0-5]\d)\b|\b(?:ore|alle|dalle)\s+([01]?\d|2[0-3])[.,]([0-5]\d)\b/i;
 
