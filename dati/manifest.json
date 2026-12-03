@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-02T17:26:19.947Z",
+  "checkedAt": "2026-12-03T07:15:14.145Z",
   "files": {
     "transport": {
       "generatedAt": "2026-12-01T10:49:56.279Z",
@@ -38,6 +38,6 @@
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-02T17:26:34.118Z",
+  "signedAt": "2026-12-03T07:15:32.940Z",
   "keyId": "5VTN2Etz"
 }
