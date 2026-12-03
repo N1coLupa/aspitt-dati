@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:52:26.584Z",
+  "generatedAt": "2026-12-03T20:07:13.567Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -46,6 +46,24 @@
       "dated": true
     },
     {
+      "id": "tacco-simple-minds-live-tribute",
+      "title": "Simple Minds live tribute",
+      "url": "https://iltaccodibacco.it/puglia/eventi/339204.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "startTime": null,
+      "venue": "Via Diego Franco, 20 - Altamura (BA)",
+      "summary": "Ballate sulle note di Don’t You (Forget About Me), cantate a squarciagola con noi Alive and Kicking e lasciate che Someone Somewhere in Summertime vi riporti a un ricordo.",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
       "id": "comune-731035",
       "title": "Visite guidate gratuite alla cava dei dinosauri",
       "url": "https://www.comune.altamura.ba.it/it/events/visite-guidate-gratuite-alla-cava-dei-dinosauri-731028-731031-731035",
@@ -80,6 +98,45 @@
       "tags": [],
       "categories": [
         "cultura"
+      ],
+      "dated": true
+    },
+    {
+      "id": "ricorrenza-un-magico-natale",
+      "title": "Un magico Natale",
+      "url": "https://www.vitobarone.it/altamura/eventi.htm",
+      "source": "Vito Barone",
+      "sourceUrl": "https://www.vitobarone.it/altamura/eventi.htm",
+      "publishedAt": null,
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "startTime": null,
+      "venue": null,
+      "summary": "Appuntamento fisso del calendario altamurano: 06 dicembre 2026 - 06 gennaio 2027.",
+      "tags": [
+        "Ricorrenza"
+      ],
+      "categories": [
+        "eventi"
+      ],
+      "annual": true,
+      "dated": true
+    },
+    {
+      "id": "life-pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista",
+      "title": "Pro Loco: serata dedicata ai più piccoli, animata dall'artista Giando Lorusso",
+      "url": "https://www.altamuralife.it/eventi/pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista-giando-lorusso/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "startTime": null,
+      "venue": null,
+      "summary": "lunedì 7 dicembre",
+      "tags": [],
+      "categories": [
+        "eventi"
       ],
       "dated": true
     },
@@ -141,24 +198,6 @@
         "eventi"
       ],
       "annual": true,
-      "dated": true
-    },
-    {
-      "id": "tacco-karima-con-la-sinedriorchestra",
-      "title": "Karima con la SinedriOrchestra",
-      "url": "https://iltaccodibacco.it/puglia/eventi/337188.html",
-      "source": "Il Tacco di Bacco",
-      "sourceUrl": "https://iltaccodibacco.it/altamura/",
-      "publishedAt": null,
-      "startDate": "2027-01-15",
-      "endDate": "2027-01-15",
-      "startTime": null,
-      "venue": "Teatro Mercadante",
-      "summary": "La rassegna Around Jazz si apre con un concerto speciale di Karima con la SinedriOrchestra, in programma al Teatro Mercadante di Altamura.",
-      "tags": [],
-      "categories": [
-        "cultura"
-      ],
       "dated": true
     },
     {

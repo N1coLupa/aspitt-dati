@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:51:17.046Z",
+  "generatedAt": "2026-12-03T20:07:23.422Z",
   "sources": [
     {
       "name": "OpenStreetMap",
@@ -26,6 +26,18 @@
       "tips": "Aperto nei giorni feriali, mattina e pomeriggio: è a due passi dalla Cattedrale.",
       "nearbyStops": [
         {
+          "stopId": "stop-piazza-zanardelli",
+          "name": "Piazza Zanardelli",
+          "lines": [
+            "navette-hub",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-jesce",
+            "linea-la-martella"
+          ],
+          "distance": 23
+        },
+        {
           "stopId": "stop-piazza-zanardelli-7",
           "name": "Piazza Zanardelli, 7",
           "lines": [
@@ -36,18 +48,6 @@
             "linea-la-martella"
           ],
           "distance": 29
-        },
-        {
-          "stopId": "stop-piazza-zanardelli",
-          "name": "Piazza Zanardelli",
-          "lines": [
-            "navette-hub",
-            "linea-scuola-2",
-            "pescariello-z-i",
-            "linea-jesce",
-            "linea-la-martella"
-          ],
-          "distance": 53
         },
         {
           "stopId": "stop-viale-martiri-1",
@@ -225,7 +225,7 @@
           "lines": [
             "linea-la-martella"
           ],
-          "distance": 137
+          "distance": 139
         }
       ]
     },
@@ -256,14 +256,6 @@
           "distance": 184
         },
         {
-          "stopId": "stop-viale-martiri-1",
-          "name": "Viale Martiri, 1",
-          "lines": [
-            "linea-scuola-3"
-          ],
-          "distance": 200
-        },
-        {
           "stopId": "stop-piazza-zanardelli",
           "name": "Piazza Zanardelli",
           "lines": [
@@ -273,7 +265,15 @@
             "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 201
+          "distance": 192
+        },
+        {
+          "stopId": "stop-viale-martiri-1",
+          "name": "Viale Martiri, 1",
+          "lines": [
+            "linea-scuola-3"
+          ],
+          "distance": 200
         }
       ]
     },
@@ -334,6 +334,18 @@
       "tips": "Accanto c’è il Cortile di Don Bosco, l’oratorio inaugurato nel 2023: è il cuore del quartiere.",
       "nearbyStops": [
         {
+          "stopId": "stop-via-treviso-27",
+          "name": "Via Treviso, 27",
+          "lines": [
+            "ospedale-domenica-e-festivi",
+            "linea-scuola-1",
+            "linea-scuola-2",
+            "linea-jesce",
+            "linea-la-martella"
+          ],
+          "distance": 173
+        },
+        {
           "stopId": "stop-via-treviso-50",
           "name": "Via Treviso 50",
           "lines": [
@@ -343,18 +355,7 @@
             "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 158
-        },
-        {
-          "stopId": "stop-via-treviso-27",
-          "name": "Via Treviso, 27",
-          "lines": [
-            "ospedale-domenica-e-festivi",
-            "linea-scuola-1",
-            "linea-scuola-2",
-            "linea-la-martella"
-          ],
-          "distance": 173
+          "distance": 180
         },
         {
           "stopId": "stop-via-matera-101",
@@ -520,18 +521,6 @@
           "distance": 212
         },
         {
-          "stopId": "stop-piazza-zanardelli",
-          "name": "Piazza Zanardelli",
-          "lines": [
-            "navette-hub",
-            "linea-scuola-2",
-            "pescariello-z-i",
-            "linea-jesce",
-            "linea-la-martella"
-          ],
-          "distance": 217
-        },
-        {
           "stopId": "stop-via-dei-mille-103",
           "name": "Via Dei Mille 103",
           "lines": [
@@ -539,6 +528,15 @@
             "linea-ovest"
           ],
           "distance": 218
+        },
+        {
+          "stopId": "stop-via-dei-mille-88",
+          "name": "Via Dei Mille, 88",
+          "lines": [
+            "navette-hub",
+            "linea-scuola-2"
+          ],
+          "distance": 219
         }
       ]
     },
@@ -668,15 +666,15 @@
           "distance": 96
         },
         {
-          "stopId": "stop-via-dei-mille-40",
-          "name": "Via Dei Mille 40",
+          "stopId": "stop-via-dei-mille-fronte-40",
+          "name": "Via Dei Mille fronte 40",
           "lines": [
-            "navette-hub",
+            "ospedale-1",
+            "linea-ovest",
             "pescariello-z-i",
-            "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 221
+          "distance": 226
         }
       ]
     },
@@ -695,18 +693,6 @@
       "tips": "Abbinalo al Monumento ai Martiri del 1799 in piazza Duomo, a pochi minuti a piedi, per avere tutta la storia.",
       "nearbyStops": [
         {
-          "stopId": "stop-piazza-zanardelli",
-          "name": "Piazza Zanardelli",
-          "lines": [
-            "navette-hub",
-            "linea-scuola-2",
-            "pescariello-z-i",
-            "linea-jesce",
-            "linea-la-martella"
-          ],
-          "distance": 184
-        },
-        {
           "stopId": "stop-via-dei-mille-88",
           "name": "Via Dei Mille, 88",
           "lines": [
@@ -723,6 +709,18 @@
             "linea-ovest"
           ],
           "distance": 185
+        },
+        {
+          "stopId": "stop-piazza-zanardelli-7",
+          "name": "Piazza Zanardelli, 7",
+          "lines": [
+            "ospedale-1",
+            "linea-ovest",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-la-martella"
+          ],
+          "distance": 186
         }
       ]
     },
@@ -808,21 +806,21 @@
       "lon": 16.5556,
       "nearbyStops": [
         {
+          "stopId": "stop-via-martiri",
+          "name": "Via Martiri",
+          "lines": [
+            "linea-la-martella"
+          ],
+          "distance": 279
+        },
+        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
             "navette-hub",
             "linea-scuola-3"
           ],
-          "distance": 280
-        },
-        {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 281
+          "distance": 279
         },
         {
           "stopId": "stop-via-santeramo-119",
@@ -971,7 +969,7 @@
             "navette-hub",
             "linea-scuola-3"
           ],
-          "distance": 179
+          "distance": 180
         }
       ]
     },
@@ -1238,14 +1236,13 @@
             "linea-scuola-3",
             "linea-la-martella"
           ],
-          "distance": 87
+          "distance": 86
         },
         {
-          "stopId": "stop-viale-martiri-6",
-          "name": "Viale Martiri, 6",
+          "stopId": "stop-via-martiri",
+          "name": "Via Martiri",
           "lines": [
-            "navette-hub",
-            "linea-scuola-3"
+            "linea-la-martella"
           ],
           "distance": 250
         }
@@ -1275,7 +1272,7 @@
             "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 16
+          "distance": 49
         },
         {
           "stopId": "stop-piazza-zanardelli-7",
@@ -1323,14 +1320,6 @@
       "tips": "Gli orari seguono le funzioni: la mattina presto e il tardo pomeriggio sono i momenti buoni.",
       "nearbyStops": [
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 34
-        },
-        {
           "stopId": "stop-viale-martiri-1",
           "name": "Viale Martiri, 1",
           "lines": [
@@ -1339,13 +1328,21 @@
           "distance": 34
         },
         {
+          "stopId": "stop-via-martiri",
+          "name": "Via Martiri",
+          "lines": [
+            "linea-la-martella"
+          ],
+          "distance": 38
+        },
+        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
             "navette-hub",
             "linea-scuola-3"
           ],
-          "distance": 37
+          "distance": 38
         }
       ]
     },
@@ -1498,15 +1495,15 @@
     {
       "id": "complesso-ipogeo-di-san-michele-delle-grotte",
       "name": "Ipogeo di San Michele delle Grotte",
-      "lat": 40.8329482,
-      "lon": 16.5510709,
+      "lat": 40.8317322,
+      "lon": 16.5499294,
       "categories": [
         "cultura"
       ],
       "icon": "archaeology",
-      "osm": "way/1547047721",
+      "osm": "node/4126595981",
       "address": null,
-      "website": "https://www.abmcaltamura.it/ipogeo/",
+      "website": null,
       "phone": null,
       "openingHours": null,
       "wikidata": null,
@@ -1519,14 +1516,6 @@
       "tips": "L'apertura non è continua: conviene informarsi o approfittare delle visite guidate.",
       "nearbyStops": [
         {
-          "stopId": "stop-via-iv-novembre-fronte-74",
-          "name": "Via IV Novembre (fronte 74)",
-          "lines": [
-            "ospedale-2"
-          ],
-          "distance": 336
-        },
-        {
           "stopId": "stop-via-parisi-66",
           "name": "Via Parisi 66",
           "lines": [
@@ -1535,7 +1524,7 @@
             "linea-ovest",
             "pescariello-z-i"
           ],
-          "distance": 361
+          "distance": 201
         },
         {
           "stopId": "stop-via-parisi-fronte-66",
@@ -1545,7 +1534,16 @@
             "pescariello-z-i",
             "linea-jesce"
           ],
-          "distance": 368
+          "distance": 211
+        },
+        {
+          "stopId": "stop-via-gravina-12",
+          "name": "Via Gravina 12",
+          "lines": [
+            "ospedale-1",
+            "linea-la-martella"
+          ],
+          "distance": 349
         }
       ]
     },
@@ -1652,12 +1650,16 @@
           "distance": 169
         },
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
+          "stopId": "stop-piazza-zanardelli",
+          "name": "Piazza Zanardelli",
           "lines": [
+            "navette-hub",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 178
+          "distance": 177
         }
       ]
     },
@@ -1791,21 +1793,21 @@
       "tips": "Si visita in occasione di aperture e giornate speciali: conviene controllare gli eventi prima di andarci.",
       "nearbyStops": [
         {
+          "stopId": "stop-via-martiri",
+          "name": "Via Martiri",
+          "lines": [
+            "linea-la-martella"
+          ],
+          "distance": 141
+        },
+        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
             "navette-hub",
             "linea-scuola-3"
           ],
-          "distance": 142
-        },
-        {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 145
+          "distance": 141
         },
         {
           "stopId": "stop-viale-martiri-1",
@@ -1851,7 +1853,7 @@
             "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 234
+          "distance": 231
         },
         {
           "stopId": "stop-via-gravina-7",
@@ -1899,7 +1901,7 @@
             "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 160
+          "distance": 161
         },
         {
           "stopId": "stop-via-dei-mille-103",
@@ -2022,7 +2024,7 @@
           "lines": [
             "linea-la-martella"
           ],
-          "distance": 262
+          "distance": 261
         },
         {
           "stopId": "stop-viale-martiri-6",
@@ -2293,7 +2295,7 @@
             "linea-scuola-3",
             "linea-la-martella"
           ],
-          "distance": 231
+          "distance": 232
         }
       ]
     },
@@ -2322,18 +2324,6 @@
       "tips": "È a due passi da Piazza della Resistenza: le due si visitano insieme.",
       "nearbyStops": [
         {
-          "stopId": "stop-piazza-zanardelli",
-          "name": "Piazza Zanardelli",
-          "lines": [
-            "navette-hub",
-            "linea-scuola-2",
-            "pescariello-z-i",
-            "linea-jesce",
-            "linea-la-martella"
-          ],
-          "distance": 98
-        },
-        {
           "stopId": "stop-via-quintino-sella-29",
           "name": "Via Quintino Sella, 29",
           "lines": [
@@ -2352,6 +2342,18 @@
             "linea-la-martella"
           ],
           "distance": 126
+        },
+        {
+          "stopId": "stop-piazza-zanardelli",
+          "name": "Piazza Zanardelli",
+          "lines": [
+            "navette-hub",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-jesce",
+            "linea-la-martella"
+          ],
+          "distance": 128
         }
       ]
     },
@@ -2399,7 +2401,7 @@
             "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 234
+          "distance": 231
         },
         {
           "stopId": "stop-via-gravina-7",
@@ -2451,7 +2453,7 @@
             "pescariello-z-i",
             "linea-jesce"
           ],
-          "distance": 56
+          "distance": 57
         },
         {
           "stopId": "stop-via-iv-novembre-ang-via-ii-giugno",
@@ -2499,6 +2501,18 @@
       "tips": "Da qui parte il corso verso la Cattedrale: è il punto d'inizio naturale di qualsiasi giro.",
       "nearbyStops": [
         {
+          "stopId": "stop-piazza-zanardelli",
+          "name": "Piazza Zanardelli",
+          "lines": [
+            "navette-hub",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-jesce",
+            "linea-la-martella"
+          ],
+          "distance": 21
+        },
+        {
           "stopId": "stop-piazza-zanardelli-7",
           "name": "Piazza Zanardelli, 7",
           "lines": [
@@ -2509,18 +2523,6 @@
             "linea-la-martella"
           ],
           "distance": 29
-        },
-        {
-          "stopId": "stop-piazza-zanardelli",
-          "name": "Piazza Zanardelli",
-          "lines": [
-            "navette-hub",
-            "linea-scuola-2",
-            "pescariello-z-i",
-            "linea-jesce",
-            "linea-la-martella"
-          ],
-          "distance": 47
         },
         {
           "stopId": "stop-viale-martiri-1",
@@ -2618,7 +2620,7 @@
             "linea-jesce",
             "linea-la-martella"
           ],
-          "distance": 158
+          "distance": 141
         }
       ]
     },
@@ -2661,18 +2663,6 @@
       "tips": "Il modo migliore per vederlo è entrarci per uno spettacolo: il cartellone è nella sezione Eventi.",
       "nearbyStops": [
         {
-          "stopId": "stop-piazza-zanardelli",
-          "name": "Piazza Zanardelli",
-          "lines": [
-            "navette-hub",
-            "linea-scuola-2",
-            "pescariello-z-i",
-            "linea-jesce",
-            "linea-la-martella"
-          ],
-          "distance": 56
-        },
-        {
           "stopId": "stop-piazza-zanardelli-7",
           "name": "Piazza Zanardelli, 7",
           "lines": [
@@ -2683,6 +2673,18 @@
             "linea-la-martella"
           ],
           "distance": 82
+        },
+        {
+          "stopId": "stop-piazza-zanardelli",
+          "name": "Piazza Zanardelli",
+          "lines": [
+            "navette-hub",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-jesce",
+            "linea-la-martella"
+          ],
+          "distance": 84
         },
         {
           "stopId": "stop-via-quintino-sella-29",
