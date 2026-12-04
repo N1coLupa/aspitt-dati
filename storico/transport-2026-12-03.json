@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:49:56.279Z",
+  "generatedAt": "2026-12-03T20:22:45.885Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -23,7 +23,7 @@
       "route": "Via Gravina - Trentacapilli - Piazza Zanardelli - Ospedale",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/03/MarinoBus_Urbano_Orari_Ospedale-1-31-03-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1tlPJKgyJkTU1oxiuXrDXOT7PosuwWvI&ll=40.8212292561109%2C16.516982050000006&z=14",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-ospedale-fermata-bus",
@@ -173,8 +173,8 @@
           "stopId": "stop-via-treviso-50",
           "index": 17,
           "name": "Via Treviso 50",
-          "lat": 40.818575,
-          "lon": 16.556514,
+          "lat": 40.818585,
+          "lon": 16.5557,
           "interpolated": false,
           "position": "exact"
         },
@@ -182,8 +182,8 @@
           "stopId": "stop-via-treviso-ang-via-manzoni",
           "index": 18,
           "name": "Via Treviso ang. Via Manzoni",
-          "lat": 40.818394,
-          "lon": 16.559775,
+          "lat": 40.818546,
+          "lon": 16.559532,
           "interpolated": false,
           "position": "exact"
         },
@@ -227,8 +227,8 @@
           "stopId": "stop-viale-martiri-83",
           "index": 23,
           "name": "Viale Martiri, 83",
-          "lat": 40.823784,
-          "lon": 16.557466,
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": false,
           "position": "exact"
         },
@@ -6520,14 +6520,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": false,
       "validFrom": "2026-03-31",
       "extraurban": false,
@@ -6554,7 +6554,7 @@
       "route": "Via Gravina - Stazione - Parco San Giuliano - Hub Via Santeramo - Ospedale",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/06/MarinoBus_Urbano_Orari_Ospedale-2-12-06-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1X8CgsGjLXSvHJdo3MMPM6O0cBxccziI&ll=40.82854639301995%2C16.519101299999974&z=14",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-partita-calcio-05.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-ospedale-fermata-bus",
@@ -6641,8 +6641,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 10,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
@@ -6785,8 +6785,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 26,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
@@ -13385,14 +13385,19 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
-      "noticeStart": null,
-      "noticeEnd": null,
+      "noticeFrom": "2026-12-05",
+      "noticeUntil": "2026-12-05",
+      "noticeStart": "14:30",
+      "noticeEnd": "21:00",
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-iv-novembre-ang-via-ii-giugno",
+        "stop-via-mura-megalitiche-fronte-stadio",
+        "stop-via-bari-ang-via-vincenzo-russo-parcheggio-pubblico",
+        "stop-via-bari-150"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che il giorno 05/12/2026 dalle 14:30 alle 21:00 sulla LINEA OSPEDALE 2 saranno SOPPRESSE le fermate da via IV Novembre ang. via II Giugno a via Bari 150",
       "school": false,
       "validFrom": "2026-06-12",
       "extraurban": false,
@@ -13405,7 +13410,7 @@
       "route": "Via Gravina - Stazione - Parco San Giuliano - Hub - Trentacapilli - Ospedale",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/06/MarinoBus_Urbano_Orari_Ospedale_Domenica-e-Festivi_12-06-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1iCfk8GkhcM_SZt7b7aedeL2_E_uDhNc&ll=40.825646463944054%2C16.51911380000001&z=14",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-partita-calcio-08.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-ospedale-fermata-bus",
@@ -13483,8 +13488,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 9,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
@@ -13588,11 +13593,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+          "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
           "index": 21,
           "name": "Hub Via Santeramo ang. Via Rocco Scotellaro*",
-          "lat": 40.825579,
-          "lon": 16.565665,
+          "lat": 40.82575,
+          "lon": 16.565316,
           "interpolated": false,
           "position": "exact"
         },
@@ -13628,7 +13633,7 @@
           "index": 25,
           "name": "Via Treviso ang. Via Manzoni",
           "lat": 40.818617,
-          "lon": 16.559512,
+          "lon": 16.559518,
           "interpolated": false,
           "position": "exact"
         },
@@ -13900,7 +13905,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "06:23",
               "served": true
@@ -14152,7 +14157,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "07:36",
               "served": true
@@ -14404,7 +14409,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "08:33",
               "served": true
@@ -14656,7 +14661,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "09:33",
               "served": true
@@ -14908,7 +14913,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "11:23",
               "served": true
@@ -15160,7 +15165,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "12:23",
               "served": true
@@ -15412,7 +15417,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "13:23",
               "served": true
@@ -15664,7 +15669,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "14:38",
               "served": true
@@ -15916,7 +15921,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "17:23",
               "served": true
@@ -16168,7 +16173,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "18:23",
               "served": true
@@ -16420,7 +16425,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "19:23",
               "served": true
@@ -16672,7 +16677,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "20:23",
               "served": true
@@ -16924,7 +16929,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 21,
               "time": "21:38",
               "served": true
@@ -20270,14 +20275,19 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
-      "noticeStart": null,
-      "noticeEnd": null,
+      "noticeFrom": "2026-12-08",
+      "noticeUntil": "2026-12-08",
+      "noticeStart": "13:30",
+      "noticeEnd": "20:00",
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-iv-novembre-ang-via-ii-giugno",
+        "stop-via-mura-megalitiche-ang-via-vecchia-buoncammino",
+        "stop-via-bari-ang-via-vincenzo-russo-parcheggio-pubblico",
+        "stop-via-bari-150"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che il giorno 08/12/2026 dalle 13:30 alle 20:00 sulla LINEA OSPEDALE DOMENICA E FESTIVI saranno SOPPRESSE le fermate da via IV Novembre ang. via II Giugno a via Bari 150",
       "school": false,
       "validFrom": "2026-06-12",
       "extraurban": false,
@@ -20290,14 +20300,14 @@
       "route": "Stazione - Trentacapilli - P.zza Zanardelli",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/09/MarinoBus_Urbano_Orari_Linea-Ovest-28-09-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1XtBpsAD3wEXY92VL6ri3CBbmFMhv3Vc&ll=40.82546210811353%2C16.54774995000003&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 1,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
@@ -20440,7 +20450,7 @@
           "stopId": "stop-via-matera-39",
           "index": 17,
           "name": "Via Matera, 39",
-          "lat": 40.821578,
+          "lat": 40.82158,
           "lon": 16.553566,
           "interpolated": true,
           "position": "exact"
@@ -20494,8 +20504,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 23,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         }
@@ -24820,14 +24830,17 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-parisi-66",
+        "stop-via-parisi-192-fronte-polivalente"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": false,
       "validFrom": "2026-09-28",
       "extraurban": false,
@@ -24838,9 +24851,9 @@
       "name": "Navette HUB",
       "color": "#dd8500",
       "route": "Piazza Unità d'Italia - Stazione - Piazza Zanardelli - Hub Via Santeramo",
-      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/04/MarinoBus_Urbano_Orari_Navette-Hub-30-03-2026.pdf",
+      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Navette-Hub-25-11-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1Ic7q62Ftd9wkxdl8fCyppRBnIBO9dlI&ll=40.82796529741464%2C16.556631899999992&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
@@ -24909,8 +24922,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 8,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
@@ -24927,8 +24940,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 10,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.83069,
-          "lon": 16.547869,
+          "lat": 40.830593,
+          "lon": 16.54793,
           "interpolated": false,
           "position": "exact"
         },
@@ -24936,8 +24949,8 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 11,
           "name": "Via Dei Mille 40",
-          "lat": 40.827909,
-          "lon": 16.548735,
+          "lat": 40.827987,
+          "lon": 16.548713,
           "interpolated": true,
           "position": "exact"
         },
@@ -24954,8 +24967,8 @@
           "stopId": "stop-piazza-zanardelli",
           "index": 13,
           "name": "Piazza Zanardelli",
-          "lat": 40.824359,
-          "lon": 16.551555,
+          "lat": 40.82429,
+          "lon": 16.551985,
           "interpolated": false,
           "position": "exact"
         },
@@ -24963,8 +24976,8 @@
           "stopId": "stop-viale-martiri-6",
           "index": 14,
           "name": "Viale Martiri, 6",
-          "lat": 40.824075,
-          "lon": 16.553956,
+          "lat": 40.824074,
+          "lon": 16.553966,
           "interpolated": true,
           "position": "exact"
         },
@@ -24972,8 +24985,8 @@
           "stopId": "stop-viale-martiri-83",
           "index": 15,
           "name": "Viale Martiri, 83",
-          "lat": 40.823784,
-          "lon": 16.557466,
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": true,
           "position": "exact"
         },
@@ -26247,138 +26260,138 @@
             5,
             6
           ],
-          "departure": "16:55",
+          "departure": "16:50",
           "stopTimes": [
             {
               "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 1,
-              "time": "16:55",
+              "time": "16:50",
               "served": true
             },
             {
               "stopId": "stop-via-santeramo-161",
               "index": 2,
-              "time": "16:56",
+              "time": "16:51",
               "served": true
             },
             {
               "stopId": "stop-piazza-unita-d-italia-8",
               "index": 3,
-              "time": "16:58",
+              "time": "16:53",
               "served": true
             },
             {
               "stopId": "stop-via-bari-14",
               "index": 4,
-              "time": "16:59",
+              "time": "16:54",
               "served": true
             },
             {
               "stopId": "stop-via-iv-novembre-fronte-1",
               "index": 5,
-              "time": "17:00",
+              "time": "16:55",
               "served": true
             },
             {
               "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
               "index": 6,
-              "time": "17:01",
+              "time": "16:56",
               "served": true
             },
             {
               "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
               "index": 7,
-              "time": "17:02",
+              "time": "16:57",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 8,
-              "time": "17:04",
+              "time": "16:59",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 9,
-              "time": "17:05",
+              "time": "17:00",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 10,
-              "time": "17:07",
+              "time": "17:02",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 11,
-              "time": "17:08",
+              "time": "17:03",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
               "index": 12,
-              "time": "17:09",
+              "time": "17:04",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 13,
-              "time": "17:10",
+              "time": "17:05",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-6",
               "index": 14,
-              "time": "17:11",
+              "time": "17:06",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
               "index": 15,
-              "time": "17:12",
+              "time": "17:07",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
               "index": 16,
-              "time": "17:13",
+              "time": "17:08",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
               "index": 17,
-              "time": "17:14",
+              "time": "17:09",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
               "index": 18,
-              "time": "17:16",
+              "time": "17:11",
               "served": true
             },
             {
               "stopId": "stop-via-bersaglio-ang-via-ugo-la-malfa",
               "index": 19,
-              "time": "17:17",
+              "time": "17:12",
               "served": true
             },
             {
               "stopId": "stop-via-giuseppe-di-vittorio-fronte-21",
               "index": 20,
-              "time": "17:18",
+              "time": "17:13",
               "served": true
             },
             {
               "stopId": "stop-via-palestro-58-empire",
               "index": 21,
-              "time": "17:19",
+              "time": "17:14",
               "served": true
             },
             {
               "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 22,
-              "time": "17:20",
+              "time": "17:15",
               "served": true
             }
           ]
@@ -26396,138 +26409,138 @@
             5,
             6
           ],
-          "departure": "17:30",
+          "departure": "17:50",
           "stopTimes": [
             {
               "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 1,
-              "time": "17:30",
+              "time": "17:50",
               "served": true
             },
             {
               "stopId": "stop-via-santeramo-161",
               "index": 2,
-              "time": "17:31",
+              "time": "17:51",
               "served": true
             },
             {
               "stopId": "stop-piazza-unita-d-italia-8",
               "index": 3,
-              "time": "17:33",
+              "time": "17:53",
               "served": true
             },
             {
               "stopId": "stop-via-bari-14",
               "index": 4,
-              "time": "17:34",
+              "time": "17:54",
               "served": true
             },
             {
               "stopId": "stop-via-iv-novembre-fronte-1",
               "index": 5,
-              "time": "17:35",
+              "time": "17:55",
               "served": true
             },
             {
               "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
               "index": 6,
-              "time": "17:36",
+              "time": "17:56",
               "served": true
             },
             {
               "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
               "index": 7,
-              "time": "17:37",
+              "time": "17:57",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 8,
-              "time": "17:39",
+              "time": "17:59",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 9,
-              "time": "17:40",
+              "time": "18:00",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 10,
-              "time": "17:42",
+              "time": "18:02",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 11,
-              "time": "17:43",
+              "time": "18:03",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
               "index": 12,
-              "time": "17:44",
+              "time": "18:04",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 13,
-              "time": "17:45",
+              "time": "18:05",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-6",
               "index": 14,
-              "time": "17:46",
+              "time": "18:06",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
               "index": 15,
-              "time": "17:47",
+              "time": "18:07",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
               "index": 16,
-              "time": "17:48",
+              "time": "18:08",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
               "index": 17,
-              "time": "17:49",
+              "time": "18:09",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
               "index": 18,
-              "time": "17:51",
+              "time": "18:11",
               "served": true
             },
             {
               "stopId": "stop-via-bersaglio-ang-via-ugo-la-malfa",
               "index": 19,
-              "time": "17:52",
+              "time": "18:12",
               "served": true
             },
             {
               "stopId": "stop-via-giuseppe-di-vittorio-fronte-21",
               "index": 20,
-              "time": "17:53",
+              "time": "18:13",
               "served": true
             },
             {
               "stopId": "stop-via-palestro-58-empire",
               "index": 21,
-              "time": "17:54",
+              "time": "18:14",
               "served": true
             },
             {
               "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 22,
-              "time": "17:55",
+              "time": "18:15",
               "served": true
             }
           ]
@@ -28718,16 +28731,19 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-parisi-fronte-192-polivalente",
+        "stop-via-parisi-fronte-66"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": false,
-      "validFrom": "2026-03-30",
+      "validFrom": "2026-11-25",
       "extraurban": false,
       "extraShapes": []
     },
@@ -28738,7 +28754,7 @@
       "route": "Piazza A. Moro - Via Treviso - Via Gravina - Via IV Novembre",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/11/MarinoBus_Urbano_Orari_Scuola-1-19-11-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1P37iPUbk7CmY7xsF1U0-ajWTVToXIWg&ll=40.826320545416955%2C16.549427800000007&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-via-carpentino-fronte-134",
@@ -28754,7 +28770,7 @@
           "index": 2,
           "name": "Via Treviso ang. Via Manzoni",
           "lat": 40.818617,
-          "lon": 16.559512,
+          "lon": 16.559518,
           "interpolated": false,
           "position": "exact"
         },
@@ -28843,8 +28859,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 12,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -28861,8 +28877,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 14,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -28969,8 +28985,8 @@
           "stopId": "stop-via-treviso-50",
           "index": 26,
           "name": "Via Treviso 50",
-          "lat": 40.818575,
-          "lon": 16.556514,
+          "lat": 40.818585,
+          "lon": 16.5557,
           "interpolated": true,
           "position": "exact"
         },
@@ -28978,8 +28994,8 @@
           "stopId": "stop-via-treviso-ang-via-manzoni",
           "index": 27,
           "name": "Via Treviso ang. Via Manzoni",
-          "lat": 40.818394,
-          "lon": 16.559775,
+          "lat": 40.818546,
+          "lon": 16.559532,
           "interpolated": true,
           "position": "exact"
         },
@@ -31058,14 +31074,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": true,
       "validFrom": "2026-11-19",
       "extraurban": false,
@@ -31610,7 +31626,7 @@
       "route": "Via Gravina - Via Lama di Cervo - Via Carpentino - Via IV Novembre",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/09/MarinoBus_Urbano_Orari_Scuola-2-08-09-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=13DV89X39tBGcYp8c0kgHkrPGCf3slVM&ll=40.82540295561002%2C16.549429000000025&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
@@ -31706,8 +31722,8 @@
           "stopId": "stop-via-treviso-50",
           "index": 11,
           "name": "Via Treviso 50",
-          "lat": 40.818575,
-          "lon": 16.556514,
+          "lat": 40.818585,
+          "lon": 16.5557,
           "interpolated": false,
           "position": "exact"
         },
@@ -31715,8 +31731,8 @@
           "stopId": "stop-via-treviso-ang-via-manzoni",
           "index": 12,
           "name": "Via Treviso ang. Via Manzoni",
-          "lat": 40.818394,
-          "lon": 16.559775,
+          "lat": 40.818546,
+          "lon": 16.559532,
           "interpolated": false,
           "position": "exact"
         },
@@ -31760,8 +31776,8 @@
           "stopId": "stop-viale-martiri-83",
           "index": 17,
           "name": "Viale Martiri, 83",
-          "lat": 40.823784,
-          "lon": 16.557466,
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": false,
           "position": "exact"
         },
@@ -31787,8 +31803,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 20,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -31814,8 +31830,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 23,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -31841,8 +31857,8 @@
           "stopId": "stop-piazza-zanardelli",
           "index": 26,
           "name": "Piazza Zanardelli",
-          "lat": 40.824359,
-          "lon": 16.551555,
+          "lat": 40.82429,
+          "lon": 16.551985,
           "interpolated": true,
           "position": "exact"
         },
@@ -31850,8 +31866,8 @@
           "stopId": "stop-viale-martiri-83",
           "index": 27,
           "name": "Viale Martiri, 83",
-          "lat": 40.823784,
-          "lon": 16.557466,
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": true,
           "position": "exact"
         },
@@ -31905,7 +31921,7 @@
           "index": 33,
           "name": "Via Treviso ang. Via Manzoni",
           "lat": 40.818617,
-          "lon": 16.559512,
+          "lon": 16.559518,
           "interpolated": true,
           "position": "exact"
         },
@@ -35207,14 +35223,17 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-parisi-192-fronte-polivalente",
+        "stop-via-parisi-fronte-192-polivalente"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": true,
       "validFrom": "2026-09-08",
       "extraurban": false,
@@ -35227,7 +35246,7 @@
       "route": "Via Santeramo - Parco San Giuliano - Via IV Novembre - Viale Martiri",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/10/MarinoBus_Urbano_Orari_Scuola-3-16-10-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1PbjezY4N1A6nEGHlR2u_6nTsGT6jt_Y&ll=40.83047330924979%2C16.551575800000034&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-viale-traiano-4",
@@ -35341,8 +35360,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 13,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -35377,8 +35396,8 @@
           "stopId": "stop-viale-martiri-6",
           "index": 17,
           "name": "Viale Martiri, 6",
-          "lat": 40.824075,
-          "lon": 16.553956,
+          "lat": 40.824074,
+          "lon": 16.553966,
           "interpolated": false,
           "position": "exact"
         },
@@ -35386,8 +35405,8 @@
           "stopId": "stop-viale-martiri-83",
           "index": 18,
           "name": "Viale Martiri, 83",
-          "lat": 40.823784,
-          "lon": 16.557466,
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": true,
           "position": "exact"
         },
@@ -35395,8 +35414,8 @@
           "stopId": "stop-viale-martiri-83",
           "index": 19,
           "name": "Viale Martiri, 83",
-          "lat": 40.823784,
-          "lon": 16.557466,
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": true,
           "position": "exact"
         },
@@ -35440,8 +35459,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 24,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -35518,11 +35537,11 @@
           "position": "street"
         },
         {
-          "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+          "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
           "index": 33,
           "name": "Hub Via Santeramo ang. Via Rocco Scotellaro*",
-          "lat": 40.825579,
-          "lon": 16.565665,
+          "lat": 40.82575,
+          "lon": 16.565316,
           "interpolated": true,
           "position": "exact"
         }
@@ -35753,7 +35772,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 33,
               "time": "12:47",
               "served": true
@@ -35860,7 +35879,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 33,
               "time": "13:47",
               "served": true
@@ -35967,7 +35986,7 @@
               "served": true
             },
             {
-              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
+              "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 33,
               "time": "14:49",
               "served": true
@@ -37475,14 +37494,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": true,
       "validFrom": "2026-10-16",
       "extraurban": false,
@@ -38544,7 +38563,7 @@
         "19-20": [
           [
             40.82375,
-            16.55746
+            16.55745
           ],
           [
             40.82379,
@@ -39290,13 +39309,13 @@
           ],
           [
             40.83738,
-            16.55223
+            16.55224
           ]
         ],
         "24-25": [
           [
             40.83738,
-            16.55223
+            16.55224
           ],
           [
             40.83738,
@@ -39815,8 +39834,8 @@
             16.56506
           ],
           [
-            40.82561,
-            16.56568
+            40.82574,
+            16.56531
           ]
         ]
       }
@@ -39828,7 +39847,7 @@
       "route": "Via Bitonto - Via Selva - Via IV Novembre",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/09/MarinoBus_Urbano_Orari_Scuola-4-08-09-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1stXnVsez8EwnR-pw1eE0yzc2gtgfj4s&ll=40.82550793690155%2C16.54678360000001&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
@@ -39897,8 +39916,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 8,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
@@ -41265,14 +41284,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": true,
       "validFrom": "2026-09-08",
       "extraurban": false,
@@ -41285,7 +41304,7 @@
       "route": "Via Selva - Via dei Mille - Via Bari - Z.I. Pescariello",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/08/MarinoBus_Urbano_Orari_Pescariello-04-08-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=16OEzibI5SQCsdiPwppMtEqRLgnxbtDw&ll=40.88275466656259%2C16.594715549999968&z=12",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-via-selva-fronte-117",
@@ -41336,7 +41355,7 @@
           "stopId": "stop-via-matera-39",
           "index": 6,
           "name": "Via Matera, 39",
-          "lat": 40.821578,
+          "lat": 40.82158,
           "lon": 16.553566,
           "interpolated": false,
           "position": "exact"
@@ -41381,8 +41400,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 11,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -41489,8 +41508,8 @@
           "stopId": "stop-via-mura-megalitiche",
           "index": 23,
           "name": "Via Mura Megalitiche",
-          "lat": 40.836056,
-          "lon": 16.556891,
+          "lat": 40.836066,
+          "lon": 16.557088,
           "interpolated": true,
           "position": "exact"
         },
@@ -41507,8 +41526,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 25,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": true,
           "position": "exact"
         },
@@ -41525,8 +41544,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 27,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.83069,
-          "lon": 16.547869,
+          "lat": 40.830593,
+          "lon": 16.54793,
           "interpolated": true,
           "position": "exact"
         },
@@ -41534,8 +41553,8 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 28,
           "name": "Via Dei Mille 40",
-          "lat": 40.827909,
-          "lon": 16.548735,
+          "lat": 40.827987,
+          "lon": 16.548713,
           "interpolated": true,
           "position": "exact"
         },
@@ -41543,8 +41562,8 @@
           "stopId": "stop-piazza-zanardelli",
           "index": 29,
           "name": "Piazza Zanardelli",
-          "lat": 40.824359,
-          "lon": 16.551555,
+          "lat": 40.82429,
+          "lon": 16.551985,
           "interpolated": true,
           "position": "exact"
         },
@@ -41552,7 +41571,7 @@
           "stopId": "stop-via-pietro-colletta-204",
           "index": 30,
           "name": "Via Pietro Colletta 204",
-          "lat": 40.817162,
+          "lat": 40.817161,
           "lon": 16.550584,
           "interpolated": true,
           "position": "street"
@@ -45321,14 +45340,19 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-parisi-66",
+        "stop-via-parisi-192-fronte-polivalente",
+        "stop-via-parisi-fronte-192-polivalente",
+        "stop-via-parisi-fronte-66"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": false,
       "validFrom": "2026-08-04",
       "extraurban": false,
@@ -46327,9 +46351,9 @@
       "name": "Linea Jesce",
       "color": "#cbbba0",
       "route": "Altamura - Zona Industriale Jesce",
-      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/11/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-09_11_2026.pdf",
+      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
@@ -46344,8 +46368,8 @@
           "stopId": "stop-via-mura-megalitiche",
           "index": 2,
           "name": "Via Mura Megalitiche",
-          "lat": 40.836056,
-          "lon": 16.556891,
+          "lat": 40.836066,
+          "lon": 16.557088,
           "interpolated": false,
           "position": "exact"
         },
@@ -46353,8 +46377,8 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 3,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
@@ -46362,8 +46386,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 4,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.83069,
-          "lon": 16.547869,
+          "lat": 40.830593,
+          "lon": 16.54793,
           "interpolated": false,
           "position": "exact"
         },
@@ -46371,8 +46395,8 @@
           "stopId": "stop-via-parisi-fronte-66",
           "index": 5,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.83069,
-          "lon": 16.547869,
+          "lat": 40.830593,
+          "lon": 16.54793,
           "interpolated": false,
           "position": "exact"
         },
@@ -46380,8 +46404,8 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 6,
           "name": "Via Dei Mille 40",
-          "lat": 40.827909,
-          "lon": 16.548735,
+          "lat": 40.827987,
+          "lon": 16.548713,
           "interpolated": false,
           "position": "exact"
         },
@@ -46389,8 +46413,8 @@
           "stopId": "stop-piazza-zanardelli",
           "index": 7,
           "name": "Piazza Zanardelli",
-          "lat": 40.824359,
-          "lon": 16.551555,
+          "lat": 40.82429,
+          "lon": 16.551985,
           "interpolated": false,
           "position": "exact"
         },
@@ -46398,8 +46422,8 @@
           "stopId": "stop-via-putignano-25-2",
           "index": 8,
           "name": "Via Putignano 25",
-          "lat": 40.816488,
-          "lon": 16.55096,
+          "lat": 40.816831,
+          "lon": 16.55205,
           "interpolated": false,
           "position": "exact"
         },
@@ -46407,8 +46431,8 @@
           "stopId": "stop-via-treviso-50",
           "index": 9,
           "name": "Via Treviso 50",
-          "lat": 40.818575,
-          "lon": 16.556514,
+          "lat": 40.818585,
+          "lon": 16.5557,
           "interpolated": false,
           "position": "exact"
         },
@@ -46416,17 +46440,17 @@
           "stopId": "stop-via-treviso-ang-via-manzoni",
           "index": 10,
           "name": "Via Treviso ang. Via Manzoni",
-          "lat": 40.818394,
-          "lon": 16.559775,
+          "lat": 40.818546,
+          "lon": 16.559532,
           "interpolated": false,
           "position": "exact"
         },
         {
-          "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+          "stopId": "stop-via-carpentino-ang-via-s-fortunato",
           "index": 11,
           "name": "Via Carpentino ang. Via S. Fortunato",
-          "lat": 40.818351,
-          "lon": 16.563779,
+          "lat": 40.819088,
+          "lon": 16.563084,
           "interpolated": false,
           "position": "exact"
         },
@@ -46443,15 +46467,15 @@
           "stopId": "stop-cornacchia-falegnameria",
           "index": 13,
           "name": "CORNACCHIA (Falegnameria)",
-          "lat": 40.74193,
-          "lon": 16.666678,
+          "lat": 40.741505,
+          "lon": 16.667489,
           "interpolated": false,
           "position": "estimated"
         },
         {
-          "stopId": "stop-natuzzi",
+          "stopId": "stop-natuzzi-jesce-1",
           "index": 14,
-          "name": "NATUZZI",
+          "name": "NATUZZI “Jesce 1”",
           "lat": 40.740313,
           "lon": 16.669771,
           "interpolated": false,
@@ -46470,8 +46494,8 @@
           "stopId": "stop-mec-line-laminboard",
           "index": 16,
           "name": "MEC LINE - LAMINBOARD",
-          "lat": 40.738795,
-          "lon": 16.672719,
+          "lat": 40.737969,
+          "lon": 16.674287,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46533,8 +46557,8 @@
           "stopId": "stop-loken-sanflex",
           "index": 23,
           "name": "LOKEN - SANFLEX",
-          "lat": 40.73802,
-          "lon": 16.674327,
+          "lat": 40.738399,
+          "lon": 16.673613,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46560,15 +46584,15 @@
           "stopId": "stop-cornacchia-falegnameria",
           "index": 26,
           "name": "CORNACCHIA (Falegnameria)",
-          "lat": 40.74193,
-          "lon": 16.666678,
+          "lat": 40.741505,
+          "lon": 16.667489,
           "interpolated": false,
           "position": "estimated"
         },
         {
-          "stopId": "stop-natuzzi",
+          "stopId": "stop-natuzzi-jesce-1",
           "index": 27,
-          "name": "NATUZZI",
+          "name": "NATUZZI “Jesce 1”",
           "lat": 40.740313,
           "lon": 16.669771,
           "interpolated": false,
@@ -46587,17 +46611,17 @@
           "stopId": "stop-mec-line-laminboard",
           "index": 29,
           "name": "MEC LINE - LAMINBOARD",
-          "lat": 40.738795,
-          "lon": 16.672719,
+          "lat": 40.737969,
+          "lon": 16.674287,
           "interpolated": false,
           "position": "estimated"
         },
         {
-          "stopId": "stop-natuzzi",
+          "stopId": "stop-natuzzi-jesce-2",
           "index": 30,
-          "name": "NATUZZI",
-          "lat": 40.740313,
-          "lon": 16.669771,
+          "name": "NATUZZI “Jesce 2”",
+          "lat": 40.736139,
+          "lon": 16.674289,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46650,8 +46674,8 @@
           "stopId": "stop-loken-sanflex",
           "index": 36,
           "name": "LOKEN - SANFLEX",
-          "lat": 40.73802,
-          "lon": 16.674327,
+          "lat": 40.738399,
+          "lon": 16.673613,
           "interpolated": false,
           "position": "estimated"
         },
@@ -46677,8 +46701,8 @@
           "stopId": "stop-via-mura-megalitiche",
           "index": 39,
           "name": "Via Mura Megalitiche",
-          "lat": 40.836056,
-          "lon": 16.556891,
+          "lat": 40.836066,
+          "lon": 16.557088,
           "interpolated": false,
           "position": "exact"
         },
@@ -46686,26 +46710,25 @@
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
           "index": 40,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-          "lat": 40.837346,
-          "lon": 16.55223,
+          "lat": 40.83735,
+          "lon": 16.552244,
           "interpolated": false,
           "position": "exact"
         },
         {
-          "stopId": "stop-via-parisi-fronte-66",
+          "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
           "index": 41,
-          "name": "Via Parisi (fronte 66)",
-          "lat": 40.83069,
-          "lon": 16.547869,
-          "interpolated": false,
-          "position": "exact"
+          "name": "Via Parisi fronte civivo 192 (Polivalente)",
+          "lat": null,
+          "lon": null,
+          "interpolated": false
         },
         {
           "stopId": "stop-via-parisi-fronte-66",
           "index": 42,
           "name": "Via Parisi (fronte 66)",
-          "lat": 40.83069,
-          "lon": 16.547869,
+          "lat": 40.830593,
+          "lon": 16.54793,
           "interpolated": false,
           "position": "exact"
         },
@@ -46713,8 +46736,8 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 43,
           "name": "Via Dei Mille 40",
-          "lat": 40.827909,
-          "lon": 16.548735,
+          "lat": 40.827987,
+          "lon": 16.548713,
           "interpolated": false,
           "position": "exact"
         },
@@ -46722,8 +46745,8 @@
           "stopId": "stop-piazza-zanardelli",
           "index": 44,
           "name": "Piazza Zanardelli",
-          "lat": 40.824359,
-          "lon": 16.551555,
+          "lat": 40.82429,
+          "lon": 16.551985,
           "interpolated": false,
           "position": "exact"
         },
@@ -46731,8 +46754,8 @@
           "stopId": "stop-via-putignano-25-2",
           "index": 45,
           "name": "Via Putignano 25",
-          "lat": 40.816488,
-          "lon": 16.55096,
+          "lat": 40.816831,
+          "lon": 16.55205,
           "interpolated": false,
           "position": "exact"
         },
@@ -46740,8 +46763,8 @@
           "stopId": "stop-via-treviso-50",
           "index": 46,
           "name": "Via Treviso 50",
-          "lat": 40.818575,
-          "lon": 16.556514,
+          "lat": 40.818585,
+          "lon": 16.5557,
           "interpolated": false,
           "position": "exact"
         },
@@ -46749,17 +46772,52 @@
           "stopId": "stop-via-treviso-ang-via-manzoni",
           "index": 47,
           "name": "Via Treviso ang. Via Manzoni",
-          "lat": 40.818394,
-          "lon": 16.559775,
+          "lat": 40.818546,
+          "lon": 16.559532,
           "interpolated": false,
           "position": "exact"
         },
         {
-          "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+          "stopId": "stop-via-carpentino-ang-via-s-fortunato",
           "index": 48,
           "name": "Via Carpentino ang. Via S. Fortunato",
-          "lat": 40.818351,
-          "lon": 16.563779,
+          "lat": 40.819088,
+          "lon": 16.563084,
+          "interpolated": false,
+          "position": "exact"
+        },
+        {
+          "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+          "index": 49,
+          "name": "Via Carpentino fronte Via S. Fortunato",
+          "lat": null,
+          "lon": null,
+          "interpolated": false
+        },
+        {
+          "stopId": "stop-via-treviso-ang-via-manzoni-2",
+          "index": 50,
+          "name": "Via Treviso ang. Via Manzoni",
+          "lat": 40.818617,
+          "lon": 16.559518,
+          "interpolated": false,
+          "position": "exact"
+        },
+        {
+          "stopId": "stop-via-treviso-27",
+          "index": 51,
+          "name": "Via Treviso, 27",
+          "lat": 40.818655,
+          "lon": 16.555712,
+          "interpolated": false,
+          "position": "exact"
+        },
+        {
+          "stopId": "stop-via-matera-118",
+          "index": 52,
+          "name": "Via Matera 118",
+          "lat": 40.818367,
+          "lon": 16.553894,
           "interpolated": false,
           "position": "exact"
         }
@@ -46840,7 +46898,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": "05:31",
               "served": true
@@ -46858,7 +46916,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "05:47",
               "served": true
@@ -46996,7 +47054,7 @@
               "served": false
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": null,
               "served": false
@@ -47014,7 +47072,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "05:44",
               "served": true
@@ -47156,7 +47214,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": "06:31",
               "served": true
@@ -47174,7 +47232,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "06:47",
               "served": true
@@ -47312,7 +47370,7 @@
               "served": false
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": null,
               "served": false
@@ -47330,7 +47388,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "06:44",
               "served": true
@@ -47472,7 +47530,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": "06:46",
               "served": true
@@ -47490,7 +47548,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "07:02",
               "served": true
@@ -47632,7 +47690,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": "07:31",
               "served": true
@@ -47650,7 +47708,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "07:47",
               "served": true
@@ -47788,7 +47846,7 @@
               "served": false
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": null,
               "served": false
@@ -47806,7 +47864,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "07:44",
               "served": true
@@ -47948,7 +48006,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 11,
               "time": "10:26",
               "served": true
@@ -47966,7 +48024,7 @@
               "served": false
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 14,
               "time": "10:42",
               "served": true
@@ -48060,7 +48118,7 @@
               "served": false
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
               "time": "11:05",
               "served": true
@@ -48078,7 +48136,7 @@
               "served": false
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -48134,62 +48192,86 @@
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "11:30",
+              "time": "11:26",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "11:30",
+              "time": "11:27",
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "11:31",
+              "time": "11:28",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "11:32",
+              "time": "11:29",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "11:34",
+              "time": "11:30",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "11:38",
+              "time": "11:31",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "11:40",
+              "time": "11:32",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-50",
               "index": 46,
-              "time": "11:41",
+              "time": "11:33",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni",
               "index": 47,
-              "time": "11:41",
+              "time": "11:34",
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 48,
-              "time": "11:43",
+              "time": "11:35",
               "served": true
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
+              "time": null,
+              "served": false
             }
           ]
         },
@@ -48216,7 +48298,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
               "time": "12:07",
               "served": true
@@ -48234,7 +48316,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -48242,43 +48324,43 @@
             {
               "stopId": "stop-domar",
               "index": 31,
-              "time": "12:14",
+              "time": "12:11",
               "served": true
             },
             {
               "stopId": "stop-meridianagri",
               "index": 32,
-              "time": "12:15",
+              "time": "12:12",
               "served": true
             },
             {
               "stopId": "stop-dileo-incanto",
               "index": 33,
-              "time": "12:17",
+              "time": "12:13",
               "served": true
             },
             {
               "stopId": "stop-bawer",
               "index": 34,
-              "time": "12:19",
+              "time": "12:14",
               "served": true
             },
             {
               "stopId": "stop-takler",
               "index": 35,
-              "time": "12:20",
+              "time": "12:15",
               "served": true
             },
             {
               "stopId": "stop-loken-sanflex",
               "index": 36,
-              "time": "12:21",
+              "time": "12:16",
               "served": true
             },
             {
               "stopId": "stop-keoma",
               "index": 37,
-              "time": "12:22",
+              "time": "12:17",
               "served": true
             },
             {
@@ -48290,43 +48372,43 @@
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "12:40",
+              "time": "12:36",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "12:40",
+              "time": "12:37",
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "12:41",
+              "time": "12:38",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "12:42",
+              "time": "12:39",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "12:44",
+              "time": "12:40",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "12:48",
+              "time": "12:41",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "12:50",
+              "time": "12:42",
               "served": true
             },
             {
@@ -48342,8 +48424,32 @@
               "served": false
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 48,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
               "time": null,
               "served": false
             }
@@ -48372,7 +48478,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
               "time": "13:07",
               "served": true
@@ -48390,7 +48496,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -48398,43 +48504,43 @@
             {
               "stopId": "stop-domar",
               "index": 31,
-              "time": "13:14",
+              "time": "13:11",
               "served": true
             },
             {
               "stopId": "stop-meridianagri",
               "index": 32,
-              "time": "13:15",
+              "time": "13:12",
               "served": true
             },
             {
               "stopId": "stop-dileo-incanto",
               "index": 33,
-              "time": "13:17",
+              "time": "13:13",
               "served": true
             },
             {
               "stopId": "stop-bawer",
               "index": 34,
-              "time": "13:19",
+              "time": "13:14",
               "served": true
             },
             {
               "stopId": "stop-takler",
               "index": 35,
-              "time": "13:20",
+              "time": "13:15",
               "served": true
             },
             {
               "stopId": "stop-loken-sanflex",
               "index": 36,
-              "time": "13:21",
+              "time": "13:16",
               "served": true
             },
             {
               "stopId": "stop-keoma",
               "index": 37,
-              "time": "13:22",
+              "time": "13:17",
               "served": true
             },
             {
@@ -48446,43 +48552,43 @@
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "13:40",
+              "time": "13:36",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "13:40",
+              "time": "13:37",
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "13:41",
+              "time": "13:38",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "13:42",
+              "time": "13:39",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "13:44",
+              "time": "13:40",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "13:48",
+              "time": "13:41",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "13:50",
+              "time": "13:42",
               "served": true
             },
             {
@@ -48498,8 +48604,32 @@
               "served": false
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 48,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
               "time": null,
               "served": false
             }
@@ -48528,7 +48658,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
               "time": "14:07",
               "served": true
@@ -48546,7 +48676,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -48554,43 +48684,43 @@
             {
               "stopId": "stop-domar",
               "index": 31,
-              "time": "14:14",
+              "time": "14:11",
               "served": true
             },
             {
               "stopId": "stop-meridianagri",
               "index": 32,
-              "time": "14:15",
+              "time": "14:12",
               "served": true
             },
             {
               "stopId": "stop-dileo-incanto",
               "index": 33,
-              "time": "14:17",
+              "time": "14:13",
               "served": true
             },
             {
               "stopId": "stop-bawer",
               "index": 34,
-              "time": "14:19",
+              "time": "14:14",
               "served": true
             },
             {
               "stopId": "stop-takler",
               "index": 35,
-              "time": "14:20",
+              "time": "14:15",
               "served": true
             },
             {
               "stopId": "stop-loken-sanflex",
               "index": 36,
-              "time": "14:21",
+              "time": "14:16",
               "served": true
             },
             {
               "stopId": "stop-keoma",
               "index": 37,
-              "time": "14:22",
+              "time": "14:17",
               "served": true
             },
             {
@@ -48602,43 +48732,43 @@
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "14:40",
+              "time": "14:36",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "14:40",
+              "time": "14:37",
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "14:41",
+              "time": "14:38",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "14:42",
+              "time": "14:39",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "14:44",
+              "time": "14:40",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "14:48",
+              "time": "14:41",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "14:50",
+              "time": "14:42",
               "served": true
             },
             {
@@ -48654,8 +48784,32 @@
               "served": false
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 48,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
               "time": null,
               "served": false
             }
@@ -48684,29 +48838,29 @@
             {
               "stopId": "stop-cornacchia-falegnameria",
               "index": 26,
-              "time": "16:21",
+              "time": "16:22",
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
-              "time": "16:22",
+              "time": "16:23",
               "served": true
             },
             {
               "stopId": "stop-styling",
               "index": 28,
-              "time": "16:23",
+              "time": "16:24",
               "served": true
             },
             {
               "stopId": "stop-mec-line-laminboard",
               "index": 29,
-              "time": "16:24",
+              "time": "16:25",
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -48714,109 +48868,133 @@
             {
               "stopId": "stop-domar",
               "index": 31,
-              "time": "16:25",
+              "time": "16:27",
               "served": true
             },
             {
               "stopId": "stop-meridianagri",
               "index": 32,
-              "time": "16:26",
+              "time": "16:28",
               "served": true
             },
             {
               "stopId": "stop-dileo-incanto",
               "index": 33,
-              "time": "16:27",
+              "time": "16:30",
               "served": true
             },
             {
               "stopId": "stop-bawer",
               "index": 34,
-              "time": "16:28",
+              "time": "16:31",
               "served": true
             },
             {
               "stopId": "stop-takler",
               "index": 35,
-              "time": "16:29",
+              "time": "16:32",
               "served": true
             },
             {
               "stopId": "stop-loken-sanflex",
               "index": 36,
-              "time": "16:30",
+              "time": "16:33",
               "served": true
             },
             {
               "stopId": "stop-keoma",
               "index": 37,
-              "time": "16:31",
+              "time": "16:34",
               "served": true
             },
             {
               "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 38,
-              "time": "16:44",
+              "time": "16:47",
               "served": true
             },
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "16:49",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "16:49",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "16:50",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "16:51",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "16:53",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "16:57",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "16:59",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-treviso-50",
               "index": 46,
-              "time": "17:00",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni",
               "index": 47,
-              "time": "17:00",
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
+              "index": 48,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": "16:48",
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
-              "index": 48,
-              "time": "17:02",
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": "16:49",
+              "served": true
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": "16:50",
+              "served": true
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
+              "time": "16:51",
               "served": true
             }
           ]
@@ -48848,7 +49026,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
               "time": "16:57",
               "served": true
@@ -48866,7 +49044,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -48922,62 +49100,86 @@
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "17:25",
+              "time": "17:21",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "17:25",
+              "time": "17:22",
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "17:26",
+              "time": "17:23",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "17:27",
+              "time": "17:24",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "17:29",
+              "time": "17:25",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "17:33",
+              "time": "17:26",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "17:35",
+              "time": "17:27",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-50",
               "index": 46,
-              "time": "17:36",
+              "time": "17:28",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni",
               "index": 47,
-              "time": "17:36",
+              "time": "17:29",
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 48,
-              "time": "17:38",
+              "time": "17:30",
               "served": true
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
+              "time": null,
+              "served": false
             }
           ]
         },
@@ -49008,7 +49210,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
               "time": "17:17",
               "served": true
@@ -49026,7 +49228,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -49034,109 +49236,133 @@
             {
               "stopId": "stop-domar",
               "index": 31,
-              "time": "17:25",
+              "time": "17:21",
               "served": true
             },
             {
               "stopId": "stop-meridianagri",
               "index": 32,
-              "time": "17:27",
+              "time": "17:22",
               "served": true
             },
             {
               "stopId": "stop-dileo-incanto",
               "index": 33,
-              "time": "17:29",
+              "time": "17:24",
               "served": true
             },
             {
               "stopId": "stop-bawer",
               "index": 34,
-              "time": "17:30",
+              "time": "17:25",
               "served": true
             },
             {
               "stopId": "stop-takler",
               "index": 35,
-              "time": "17:31",
+              "time": "17:26",
               "served": true
             },
             {
               "stopId": "stop-loken-sanflex",
               "index": 36,
-              "time": "17:32",
+              "time": "17:27",
               "served": true
             },
             {
               "stopId": "stop-keoma",
               "index": 37,
-              "time": "17:45",
+              "time": "17:28",
               "served": true
             },
             {
               "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 38,
-              "time": "17:50",
+              "time": "17:45",
               "served": true
             },
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "17:50",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "17:51",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "17:52",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "17:54",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "17:58",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "18:00",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "18:01",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-treviso-50",
               "index": 46,
-              "time": "18:03",
-              "served": true
+              "time": null,
+              "served": false
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni",
               "index": 47,
-              "time": "18:03",
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
+              "index": 48,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": "17:46",
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
-              "index": 48,
-              "time": "18:05",
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": "17:47",
+              "served": true
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": "17:48",
+              "served": true
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
+              "time": "17:49",
               "served": true
             }
           ]
@@ -49168,7 +49394,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-1",
               "index": 27,
               "time": "18:17",
               "served": true
@@ -49186,7 +49412,7 @@
               "served": true
             },
             {
-              "stopId": "stop-natuzzi",
+              "stopId": "stop-natuzzi-jesce-2",
               "index": 30,
               "time": null,
               "served": false
@@ -49194,125 +49420,156 @@
             {
               "stopId": "stop-domar",
               "index": 31,
-              "time": "18:24",
+              "time": "18:21",
               "served": true
             },
             {
               "stopId": "stop-meridianagri",
               "index": 32,
-              "time": "18:25",
+              "time": "18:22",
               "served": true
             },
             {
               "stopId": "stop-dileo-incanto",
               "index": 33,
-              "time": "18:27",
+              "time": "18:23",
               "served": true
             },
             {
               "stopId": "stop-bawer",
               "index": 34,
-              "time": "18:29",
+              "time": "18:24",
               "served": true
             },
             {
               "stopId": "stop-takler",
               "index": 35,
-              "time": "18:30",
+              "time": "18:25",
               "served": true
             },
             {
               "stopId": "stop-loken-sanflex",
               "index": 36,
-              "time": "18:31",
+              "time": "18:26",
               "served": true
             },
             {
               "stopId": "stop-keoma",
               "index": 37,
-              "time": "18:32",
+              "time": "18:27",
               "served": true
             },
             {
               "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
               "index": 38,
-              "time": "18:45",
+              "time": "18:40",
               "served": true
             },
             {
               "stopId": "stop-via-mura-megalitiche",
               "index": 39,
-              "time": "18:50",
+              "time": "18:41",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
               "index": 40,
-              "time": "18:50",
+              "time": "18:42",
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
               "index": 41,
-              "time": "18:51",
+              "time": "18:43",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-66",
               "index": 42,
-              "time": "18:52",
+              "time": "18:44",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-40",
               "index": 43,
-              "time": "18:54",
+              "time": "18:45",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
               "index": 44,
-              "time": "18:58",
+              "time": "18:46",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-25-2",
               "index": 45,
-              "time": "19:00",
+              "time": "18:47",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-50",
               "index": 46,
-              "time": "19:01",
+              "time": "18:48",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni",
               "index": 47,
-              "time": "19:01",
+              "time": "18:49",
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 48,
-              "time": "19:03",
+              "time": "18:50",
               "served": true
+            },
+            {
+              "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
+              "index": 49,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
+              "index": 50,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-treviso-27",
+              "index": 51,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-matera-118",
+              "index": 52,
+              "time": null,
+              "served": false
             }
           ]
         }
       ],
       "shape": [],
+      "warnings": [
+        "52 fermate senza coordinate"
+      ],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
-      "noticeStops": [],
+      "noticeWindows": null,
+      "noticeStops": [
+        "stop-via-parisi-fronte-civivo-192-polivalente",
+        "stop-via-parisi-fronte-66"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": false,
-      "validFrom": "2026-11-09",
+      "validFrom": null,
       "extraurban": true,
       "extraShapes": [],
       "hops": {
@@ -49463,18 +49720,18 @@
           ],
           [
             40.83603,
-            16.55702
-          ],
-          [
-            40.83602,
-            16.5569
-          ],
-          [
-            40.83602,
-            16.5569
+            16.55709
           ]
         ],
         "2-3": [
+          [
+            40.83603,
+            16.55709
+          ],
+          [
+            40.83603,
+            16.55702
+          ],
           [
             40.83602,
             16.5569
@@ -49577,13 +49834,13 @@
           ],
           [
             40.83738,
-            16.55223
+            16.55224
           ]
         ],
         "3-4": [
           [
             40.83738,
-            16.55223
+            16.55224
           ],
           [
             40.83736,
@@ -49798,18 +50055,18 @@
             16.54782
           ],
           [
-            40.8307,
-            16.54791
+            40.83063,
+            16.54796
+          ],
+          [
+            40.83061,
+            16.54797
           ]
         ],
         "5-6": [
           [
-            40.8307,
-            16.54791
-          ],
-          [
-            40.83063,
-            16.54796
+            40.83061,
+            16.54797
           ],
           [
             40.83032,
@@ -49852,18 +50109,18 @@
             16.54875
           ],
           [
-            40.82799,
+            40.828,
             16.54876
-          ],
-          [
-            40.82792,
-            16.54878
           ]
         ],
         "6-7": [
           [
-            40.82792,
-            16.54878
+            40.828,
+            16.54876
+          ],
+          [
+            40.82799,
+            16.54876
           ],
           [
             40.82775,
@@ -49930,54 +50187,16 @@
             16.55037
           ],
           [
-            40.8252,
-            16.55022
-          ],
-          [
-            40.82511,
-            16.55006
-          ],
-          [
-            40.82509,
-            16.55001
-          ],
-          [
-            40.82496,
-            16.54987
-          ],
-          [
-            40.82465,
-            16.54991
-          ],
-          [
-            40.82455,
-            16.54986
-          ],
-          [
-            40.82435,
-            16.55019
-          ],
-          [
-            40.82418,
+            40.82523,
             16.55047
           ],
           [
-            40.82408,
-            16.55064
+            40.82488,
+            16.55089
           ],
           [
-            40.82396,
-            16.55144
-          ],
-          [
-            40.82436,
-            16.55157
-          ]
-        ],
-        "7-8": [
-          [
-            40.82436,
-            16.55157
+            40.82445,
+            16.55147
           ],
           [
             40.82439,
@@ -49990,6 +50209,16 @@
           [
             40.82434,
             16.55183
+          ],
+          [
+            40.82432,
+            16.55199
+          ]
+        ],
+        "7-8": [
+          [
+            40.82432,
+            16.55199
           ],
           [
             40.8243,
@@ -50116,34 +50345,14 @@
             16.55113
           ],
           [
-            40.81659,
-            16.55101
-          ],
-          [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81651,
-            16.551
+            40.81685,
+            16.55206
           ]
         ],
         "8-9": [
           [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81659,
-            16.55101
-          ],
-          [
-            40.81705,
-            16.55113
+            40.81685,
+            16.55206
           ],
           [
             40.81677,
@@ -50199,21 +50408,21 @@
           ],
           [
             40.81862,
+            16.5557
+          ]
+        ],
+        "9-10": [
+          [
+            40.81862,
+            16.5557
+          ],
+          [
+            40.81862,
             16.55592
           ],
           [
             40.81861,
             16.55637
-          ],
-          [
-            40.81861,
-            16.55652
-          ]
-        ],
-        "9-10": [
-          [
-            40.81861,
-            16.55652
           ],
           [
             40.81861,
@@ -50232,22 +50441,18 @@
             16.55886
           ],
           [
-            40.81858,
-            16.55969
-          ],
-          [
-            40.81843,
-            16.55977
-          ],
-          [
-            40.8184,
-            16.55979
+            40.81859,
+            16.55953
           ]
         ],
         "10-11": [
           [
-            40.8184,
-            16.55979
+            40.81859,
+            16.55953
+          ],
+          [
+            40.81858,
+            16.55969
           ],
           [
             40.81843,
@@ -50282,22 +50487,22 @@
             16.56308
           ],
           [
+            40.8191,
+            16.56311
+          ]
+        ],
+        "11-12": [
+          [
+            40.8191,
+            16.56311
+          ],
+          [
             40.81877,
             16.56342
           ],
           [
             40.81859,
             16.5636
-          ],
-          [
-            40.81837,
-            16.56382
-          ]
-        ],
-        "11-12": [
-          [
-            40.81837,
-            16.56382
           ],
           [
             40.81832,
@@ -51174,14 +51379,14 @@
             16.66624
           ],
           [
-            40.74196,
-            16.6667
+            40.74153,
+            16.66752
           ]
         ],
         "13-14": [
           [
-            40.74196,
-            16.6667
+            40.74153,
+            16.66752
           ],
           [
             40.74112,
@@ -51244,18 +51449,18 @@
             16.67207
           ],
           [
-            40.73882,
-            16.67274
+            40.73838,
+            16.67358
+          ],
+          [
+            40.73799,
+            16.67431
           ]
         ],
         "16-18": [
           [
-            40.73882,
-            16.67274
-          ],
-          [
-            40.73838,
-            16.67358
+            40.73799,
+            16.67431
           ],
           [
             40.73783,
@@ -51704,14 +51909,14 @@
             16.6746
           ],
           [
-            40.73799,
-            16.6743
+            40.73837,
+            16.67359
           ]
         ],
         "23-24": [
           [
-            40.73799,
-            16.6743
+            40.73837,
+            16.67359
           ],
           [
             40.73838,
@@ -51744,20 +51949,8 @@
         ],
         "8-12": [
           [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81659,
-            16.55101
-          ],
-          [
-            40.81705,
-            16.55113
+            40.81685,
+            16.55206
           ],
           [
             40.81677,
@@ -52870,8 +53063,16 @@
         ],
         "11-14": [
           [
-            40.81837,
-            16.56382
+            40.8191,
+            16.56311
+          ],
+          [
+            40.81877,
+            16.56342
+          ],
+          [
+            40.81859,
+            16.5636
           ],
           [
             40.81832,
@@ -54875,18 +55076,18 @@
           ],
           [
             40.83603,
-            16.55702
-          ],
-          [
-            40.83602,
-            16.5569
-          ],
-          [
-            40.83602,
-            16.5569
+            16.55709
           ]
         ],
         "39-40": [
+          [
+            40.83603,
+            16.55709
+          ],
+          [
+            40.83603,
+            16.55702
+          ],
           [
             40.83602,
             16.5569
@@ -54989,13 +55190,13 @@
           ],
           [
             40.83738,
-            16.55223
+            16.55224
           ]
         ],
-        "40-41": [
+        "40-42": [
           [
             40.83738,
-            16.55223
+            16.55224
           ],
           [
             40.83736,
@@ -55210,18 +55411,18 @@
             16.54782
           ],
           [
-            40.8307,
-            16.54791
+            40.83063,
+            16.54796
+          ],
+          [
+            40.83061,
+            16.54797
           ]
         ],
         "42-43": [
           [
-            40.8307,
-            16.54791
-          ],
-          [
-            40.83063,
-            16.54796
+            40.83061,
+            16.54797
           ],
           [
             40.83032,
@@ -55264,18 +55465,18 @@
             16.54875
           ],
           [
-            40.82799,
+            40.828,
             16.54876
-          ],
-          [
-            40.82792,
-            16.54878
           ]
         ],
         "43-44": [
           [
-            40.82792,
-            16.54878
+            40.828,
+            16.54876
+          ],
+          [
+            40.82799,
+            16.54876
           ],
           [
             40.82775,
@@ -55342,54 +55543,16 @@
             16.55037
           ],
           [
-            40.8252,
-            16.55022
-          ],
-          [
-            40.82511,
-            16.55006
-          ],
-          [
-            40.82509,
-            16.55001
-          ],
-          [
-            40.82496,
-            16.54987
-          ],
-          [
-            40.82465,
-            16.54991
-          ],
-          [
-            40.82455,
-            16.54986
-          ],
-          [
-            40.82435,
-            16.55019
-          ],
-          [
-            40.82418,
+            40.82523,
             16.55047
           ],
           [
-            40.82408,
-            16.55064
+            40.82488,
+            16.55089
           ],
           [
-            40.82396,
-            16.55144
-          ],
-          [
-            40.82436,
-            16.55157
-          ]
-        ],
-        "44-45": [
-          [
-            40.82436,
-            16.55157
+            40.82445,
+            16.55147
           ],
           [
             40.82439,
@@ -55402,6 +55565,16 @@
           [
             40.82434,
             16.55183
+          ],
+          [
+            40.82432,
+            16.55199
+          ]
+        ],
+        "44-45": [
+          [
+            40.82432,
+            16.55199
           ],
           [
             40.8243,
@@ -55528,34 +55701,14 @@
             16.55113
           ],
           [
-            40.81659,
-            16.55101
-          ],
-          [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81651,
-            16.551
+            40.81685,
+            16.55206
           ]
         ],
         "45-46": [
           [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81651,
-            16.551
-          ],
-          [
-            40.81659,
-            16.55101
-          ],
-          [
-            40.81705,
-            16.55113
+            40.81685,
+            16.55206
           ],
           [
             40.81677,
@@ -55611,21 +55764,21 @@
           ],
           [
             40.81862,
+            16.5557
+          ]
+        ],
+        "46-47": [
+          [
+            40.81862,
+            16.5557
+          ],
+          [
+            40.81862,
             16.55592
           ],
           [
             40.81861,
             16.55637
-          ],
-          [
-            40.81861,
-            16.55652
-          ]
-        ],
-        "46-47": [
-          [
-            40.81861,
-            16.55652
           ],
           [
             40.81861,
@@ -55644,22 +55797,18 @@
             16.55886
           ],
           [
-            40.81858,
-            16.55969
-          ],
-          [
-            40.81843,
-            16.55977
-          ],
-          [
-            40.8184,
-            16.55979
+            40.81859,
+            16.55953
           ]
         ],
         "47-48": [
           [
-            40.8184,
-            16.55979
+            40.81859,
+            16.55953
+          ],
+          [
+            40.81858,
+            16.55969
           ],
           [
             40.81843,
@@ -55694,16 +55843,8 @@
             16.56308
           ],
           [
-            40.81877,
-            16.56342
-          ],
-          [
-            40.81859,
-            16.5636
-          ],
-          [
-            40.81837,
-            16.56382
+            40.8191,
+            16.56311
           ]
         ],
         "25-26": [
@@ -55724,14 +55865,14 @@
             16.66624
           ],
           [
-            40.74196,
-            16.6667
+            40.74153,
+            16.66752
           ]
         ],
         "26-27": [
           [
-            40.74196,
-            16.6667
+            40.74153,
+            16.66752
           ],
           [
             40.74112,
@@ -55794,18 +55935,18 @@
             16.67207
           ],
           [
-            40.73882,
-            16.67274
+            40.73838,
+            16.67358
+          ],
+          [
+            40.73799,
+            16.67431
           ]
         ],
         "29-31": [
           [
-            40.73882,
-            16.67274
-          ],
-          [
-            40.73838,
-            16.67358
+            40.73799,
+            16.67431
           ],
           [
             40.73783,
@@ -56254,14 +56395,14 @@
             16.6746
           ],
           [
-            40.73799,
-            16.6743
+            40.73837,
+            16.67359
           ]
         ],
         "36-37": [
           [
-            40.73799,
-            16.6743
+            40.73837,
+            16.67359
           ],
           [
             40.73838,
@@ -57257,19 +57398,439 @@
             40.82574,
             16.56531
           ]
+        ],
+        "38-50": [
+          [
+            40.82574,
+            16.56531
+          ],
+          [
+            40.82541,
+            16.56626
+          ],
+          [
+            40.82529,
+            16.56642
+          ],
+          [
+            40.82526,
+            16.56646
+          ],
+          [
+            40.82524,
+            16.56646
+          ],
+          [
+            40.8252,
+            16.56648
+          ],
+          [
+            40.82517,
+            16.5665
+          ],
+          [
+            40.82514,
+            16.56654
+          ],
+          [
+            40.82513,
+            16.56659
+          ],
+          [
+            40.82512,
+            16.56664
+          ],
+          [
+            40.82513,
+            16.5667
+          ],
+          [
+            40.82514,
+            16.56674
+          ],
+          [
+            40.82511,
+            16.56712
+          ],
+          [
+            40.82503,
+            16.56732
+          ],
+          [
+            40.82454,
+            16.56886
+          ],
+          [
+            40.82439,
+            16.56927
+          ],
+          [
+            40.82442,
+            16.56933
+          ],
+          [
+            40.82445,
+            16.56938
+          ],
+          [
+            40.82454,
+            16.56942
+          ],
+          [
+            40.82463,
+            16.56947
+          ],
+          [
+            40.82477,
+            16.56953
+          ],
+          [
+            40.82497,
+            16.56964
+          ],
+          [
+            40.82511,
+            16.56976
+          ],
+          [
+            40.82524,
+            16.56989
+          ],
+          [
+            40.82529,
+            16.57009
+          ],
+          [
+            40.82529,
+            16.57029
+          ],
+          [
+            40.8252,
+            16.57046
+          ],
+          [
+            40.82505,
+            16.57053
+          ],
+          [
+            40.82487,
+            16.57056
+          ],
+          [
+            40.82469,
+            16.57059
+          ],
+          [
+            40.82435,
+            16.57053
+          ],
+          [
+            40.82413,
+            16.57048
+          ],
+          [
+            40.82387,
+            16.57044
+          ],
+          [
+            40.82352,
+            16.57037
+          ],
+          [
+            40.82181,
+            16.57007
+          ],
+          [
+            40.82005,
+            16.56976
+          ],
+          [
+            40.81963,
+            16.56963
+          ],
+          [
+            40.81922,
+            16.56946
+          ],
+          [
+            40.81882,
+            16.56921
+          ],
+          [
+            40.8185,
+            16.56897
+          ],
+          [
+            40.81827,
+            16.56877
+          ],
+          [
+            40.81795,
+            16.56844
+          ],
+          [
+            40.81768,
+            16.56812
+          ],
+          [
+            40.81751,
+            16.56791
+          ],
+          [
+            40.81743,
+            16.5678
+          ],
+          [
+            40.81716,
+            16.56743
+          ],
+          [
+            40.81694,
+            16.56702
+          ],
+          [
+            40.81657,
+            16.56625
+          ],
+          [
+            40.8163,
+            16.56569
+          ],
+          [
+            40.81622,
+            16.56551
+          ],
+          [
+            40.81579,
+            16.5646
+          ],
+          [
+            40.81569,
+            16.56427
+          ],
+          [
+            40.81542,
+            16.56367
+          ],
+          [
+            40.81534,
+            16.56345
+          ],
+          [
+            40.8153,
+            16.56329
+          ],
+          [
+            40.81526,
+            16.56307
+          ],
+          [
+            40.81524,
+            16.56294
+          ],
+          [
+            40.81522,
+            16.5627
+          ],
+          [
+            40.81517,
+            16.56255
+          ],
+          [
+            40.81499,
+            16.56206
+          ],
+          [
+            40.81497,
+            16.56191
+          ],
+          [
+            40.81498,
+            16.56182
+          ],
+          [
+            40.81501,
+            16.56174
+          ],
+          [
+            40.81505,
+            16.56168
+          ],
+          [
+            40.81521,
+            16.56152
+          ],
+          [
+            40.81553,
+            16.56135
+          ],
+          [
+            40.81571,
+            16.56128
+          ],
+          [
+            40.8158,
+            16.56127
+          ],
+          [
+            40.81581,
+            16.56128
+          ],
+          [
+            40.81584,
+            16.5613
+          ],
+          [
+            40.81589,
+            16.56132
+          ],
+          [
+            40.81594,
+            16.56131
+          ],
+          [
+            40.81598,
+            16.56128
+          ],
+          [
+            40.81601,
+            16.56125
+          ],
+          [
+            40.81603,
+            16.56121
+          ],
+          [
+            40.81604,
+            16.56116
+          ],
+          [
+            40.81611,
+            16.5611
+          ],
+          [
+            40.81623,
+            16.56101
+          ],
+          [
+            40.81627,
+            16.56098
+          ],
+          [
+            40.81631,
+            16.56094
+          ],
+          [
+            40.81651,
+            16.56082
+          ],
+          [
+            40.81662,
+            16.56076
+          ],
+          [
+            40.81676,
+            16.56069
+          ],
+          [
+            40.81749,
+            16.56028
+          ],
+          [
+            40.81792,
+            16.56005
+          ],
+          [
+            40.81797,
+            16.56002
+          ],
+          [
+            40.81808,
+            16.55996
+          ],
+          [
+            40.81843,
+            16.55977
+          ],
+          [
+            40.81858,
+            16.55969
+          ],
+          [
+            40.81859,
+            16.55952
+          ]
+        ],
+        "50-51": [
+          [
+            40.81859,
+            16.55952
+          ],
+          [
+            40.81859,
+            16.55886
+          ],
+          [
+            40.8186,
+            16.55782
+          ],
+          [
+            40.8186,
+            16.55734
+          ],
+          [
+            40.81861,
+            16.55689
+          ],
+          [
+            40.81861,
+            16.55637
+          ],
+          [
+            40.81862,
+            16.55592
+          ],
+          [
+            40.81862,
+            16.55571
+          ]
+        ],
+        "51-52": [
+          [
+            40.81862,
+            16.55571
+          ],
+          [
+            40.81862,
+            16.55549
+          ],
+          [
+            40.81862,
+            16.55499
+          ],
+          [
+            40.81862,
+            16.55443
+          ],
+          [
+            40.81862,
+            16.55391
+          ],
+          [
+            40.81837,
+            16.55392
+          ]
         ]
-      },
-      "noticeWindows": null,
-      "warnings": []
+      }
     },
     {
       "id": "linea-la-martella",
       "name": "Linea La Martella",
       "color": "#cbbba0",
       "route": "Altamura - Zona Industriale La Martella (Matera)",
-      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/11/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-09_11_2026.pdf",
+      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-via-gravina-79",
@@ -57293,8 +57854,8 @@
           "stopId": "stop-via-dei-mille-40",
           "index": 3,
           "name": "Via Dei Mille 40",
-          "lat": 40.827909,
-          "lon": 16.548735,
+          "lat": 40.827987,
+          "lon": 16.548713,
           "interpolated": false,
           "position": "exact"
         },
@@ -57302,8 +57863,8 @@
           "stopId": "stop-piazza-zanardelli",
           "index": 4,
           "name": "Piazza Zanardelli",
-          "lat": 40.824359,
-          "lon": 16.551555,
+          "lat": 40.82429,
+          "lon": 16.551985,
           "interpolated": false,
           "position": "exact"
         },
@@ -57311,8 +57872,8 @@
           "stopId": "stop-via-martiri",
           "index": 5,
           "name": "Via Martiri",
-          "lat": 40.824082,
-          "lon": 16.553908,
+          "lat": 40.824077,
+          "lon": 16.553964,
           "interpolated": false,
           "position": "estimated"
         },
@@ -57339,7 +57900,7 @@
           "index": 8,
           "name": "Via Treviso ang. Via Manzoni",
           "lat": 40.818617,
-          "lon": 16.559512,
+          "lon": 16.559518,
           "interpolated": false,
           "position": "exact"
         },
@@ -57383,8 +57944,8 @@
           "stopId": "stop-via-treviso-50",
           "index": 13,
           "name": "Via Treviso 50",
-          "lat": 40.818575,
-          "lon": 16.556514,
+          "lat": 40.818585,
+          "lon": 16.5557,
           "interpolated": false,
           "position": "exact"
         },
@@ -57392,17 +57953,17 @@
           "stopId": "stop-via-treviso-ang-via-manzoni",
           "index": 14,
           "name": "Via Treviso ang. Via Manzoni",
-          "lat": 40.818394,
-          "lon": 16.559775,
+          "lat": 40.818546,
+          "lon": 16.559532,
           "interpolated": false,
           "position": "exact"
         },
         {
-          "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+          "stopId": "stop-via-carpentino-ang-via-s-fortunato",
           "index": 15,
           "name": "Via Carpentino ang. Via S. Fortunato",
-          "lat": 40.818351,
-          "lon": 16.563779,
+          "lat": 40.819088,
+          "lon": 16.563084,
           "interpolated": false,
           "position": "exact"
         },
@@ -57428,8 +57989,8 @@
           "stopId": "stop-viale-martiri-83",
           "index": 18,
           "name": "Viale Martiri, 83",
-          "lat": 40.823784,
-          "lon": 16.557466,
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": false,
           "position": "exact"
         },
@@ -57586,7 +58147,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 15,
               "time": "12:35",
               "served": true
@@ -57750,7 +58311,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-carpentino-ang-via-s-fortunato-2",
+              "stopId": "stop-via-carpentino-ang-via-s-fortunato",
               "index": 15,
               "time": "18:35",
               "served": true
@@ -57801,16 +58362,23 @@
         }
       ],
       "shape": [],
+      "warnings": [
+        "22 fermate senza coordinate"
+      ],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
       "noticeStart": null,
       "noticeEnd": null,
-      "noticeStops": [],
+      "noticeWindows": null,
+      "noticeStops": [
+        "stop-via-gravina-79",
+        "stop-via-gravina-7"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": false,
-      "validFrom": "2026-11-09",
+      "validFrom": null,
       "extraurban": true,
       "extraShapes": [],
       "hops": {
@@ -57910,18 +58478,18 @@
             16.54875
           ],
           [
-            40.82799,
+            40.828,
             16.54876
-          ],
-          [
-            40.82792,
-            16.54878
           ]
         ],
         "3-4": [
           [
-            40.82792,
-            16.54878
+            40.828,
+            16.54876
+          ],
+          [
+            40.82799,
+            16.54876
           ],
           [
             40.82775,
@@ -57988,54 +58556,16 @@
             16.55037
           ],
           [
-            40.8252,
-            16.55022
-          ],
-          [
-            40.82511,
-            16.55006
-          ],
-          [
-            40.82509,
-            16.55001
-          ],
-          [
-            40.82496,
-            16.54987
-          ],
-          [
-            40.82465,
-            16.54991
-          ],
-          [
-            40.82455,
-            16.54986
-          ],
-          [
-            40.82435,
-            16.55019
-          ],
-          [
-            40.82418,
+            40.82523,
             16.55047
           ],
           [
-            40.82408,
-            16.55064
+            40.82488,
+            16.55089
           ],
           [
-            40.82396,
-            16.55144
-          ],
-          [
-            40.82436,
-            16.55157
-          ]
-        ],
-        "4-5": [
-          [
-            40.82436,
-            16.55157
+            40.82445,
+            16.55147
           ],
           [
             40.82439,
@@ -58048,6 +58578,16 @@
           [
             40.82434,
             16.55183
+          ],
+          [
+            40.82432,
+            16.55199
+          ]
+        ],
+        "4-5": [
+          [
+            40.82432,
+            16.55199
           ],
           [
             40.8243,
@@ -58078,14 +58618,14 @@
             16.55345
           ],
           [
-            40.82412,
-            16.55391
+            40.82411,
+            16.55397
           ]
         ],
         "5-6": [
           [
-            40.82412,
-            16.55391
+            40.82411,
+            16.55397
           ],
           [
             40.82409,
@@ -58405,13 +58945,13 @@
           ],
           [
             40.81859,
-            16.55951
+            16.55952
           ]
         ],
         "8-9": [
           [
             40.81859,
-            16.55951
+            16.55952
           ],
           [
             40.81859,
@@ -60504,31 +61044,31 @@
             16.58337
           ],
           [
-            40.6807,
-            16.58386
+            40.68068,
+            16.5839
           ],
           [
-            40.68066,
+            40.68065,
             16.58399
           ],
           [
-            40.68057,
-            16.58428
-          ],
-          [
-            40.68056,
-            16.58433
+            40.68055,
+            16.5843
           ],
           [
             40.68054,
-            16.58439
+            16.58434
           ],
           [
-            40.68046,
-            16.58463
+            40.68052,
+            16.58438
           ],
           [
-            40.68034,
+            40.68045,
+            16.58462
+          ],
+          [
+            40.68033,
             16.58501
           ],
           [
@@ -61377,21 +61917,21 @@
           ],
           [
             40.81862,
+            16.5557
+          ]
+        ],
+        "13-14": [
+          [
+            40.81862,
+            16.5557
+          ],
+          [
+            40.81862,
             16.55592
           ],
           [
             40.81861,
             16.55637
-          ],
-          [
-            40.81861,
-            16.55652
-          ]
-        ],
-        "13-14": [
-          [
-            40.81861,
-            16.55652
           ],
           [
             40.81861,
@@ -61410,22 +61950,18 @@
             16.55886
           ],
           [
-            40.81858,
-            16.55969
-          ],
-          [
-            40.81843,
-            16.55977
-          ],
-          [
-            40.8184,
-            16.55979
+            40.81859,
+            16.55953
           ]
         ],
         "14-15": [
           [
-            40.8184,
-            16.55979
+            40.81859,
+            16.55953
+          ],
+          [
+            40.81858,
+            16.55969
           ],
           [
             40.81843,
@@ -61460,30 +61996,14 @@
             16.56308
           ],
           [
-            40.81877,
-            16.56342
-          ],
-          [
-            40.81859,
-            16.5636
-          ],
-          [
-            40.81837,
-            16.56382
+            40.8191,
+            16.56311
           ]
         ],
         "15-16": [
           [
-            40.81837,
-            16.56382
-          ],
-          [
-            40.81859,
-            16.5636
-          ],
-          [
-            40.81877,
-            16.56342
+            40.8191,
+            16.56311
           ],
           [
             40.81913,
@@ -61723,13 +62243,13 @@
           ],
           [
             40.82375,
-            16.55746
+            16.55745
           ]
         ],
         "18-19": [
           [
             40.82375,
-            16.55746
+            16.55745
           ],
           [
             40.82379,
@@ -62022,25 +62542,23 @@
             16.54461
           ]
         ]
-      },
-      "noticeWindows": null,
-      "warnings": []
+      }
     },
     {
       "id": "linea-melfi",
       "name": "Linea Melfi",
       "color": "#cbbba0",
       "route": "Altamura - Gravina - Spinazzola - San Nicola di Melfi (SATA)",
-      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/11/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-09_11_2026.pdf",
+      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-Melfi-06.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-altamura-deposito-via-carpentino",
           "index": 1,
           "name": "ALTAMURA | Deposito Via Carpentino",
-          "lat": 40.81907,
-          "lon": 16.564294,
+          "lat": 40.817933,
+          "lon": 16.564234,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62048,8 +62566,8 @@
           "stopId": "stop-altamura-via-centonze-antonia",
           "index": 2,
           "name": "ALTAMURA | Via Centonze Antonia",
-          "lat": 40.82028,
-          "lon": 16.542004,
+          "lat": 40.819975,
+          "lon": 16.542957,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62237,8 +62755,8 @@
           "stopId": "stop-altamura-via-centonze-antonia-2",
           "index": 23,
           "name": "Altamura - Via Centonze Antonia",
-          "lat": 40.819597,
-          "lon": 16.543913,
+          "lat": 40.819903,
+          "lon": 16.542957,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62246,8 +62764,8 @@
           "stopId": "stop-altamura-deposito-via-carpentino",
           "index": 24,
           "name": "ALTAMURA | Deposito Via Carpentino",
-          "lat": 40.81907,
-          "lon": 16.564294,
+          "lat": 40.817933,
+          "lon": 16.564234,
           "interpolated": false,
           "position": "estimated"
         }
@@ -62957,43 +63475,41 @@
         }
       ],
       "shape": [],
+      "warnings": [
+        "24 fermate senza coordinate"
+      ],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
-      "noticeStart": null,
-      "noticeEnd": null,
-      "noticeStops": [],
-      "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeFrom": "2026-12-06",
+      "noticeUntil": "2026-12-06",
+      "noticeStart": "17:00",
+      "noticeEnd": "23:00",
+      "noticeWindows": null,
+      "noticeStops": [
+        "stop-gravina-via-bari",
+        "stop-gravina-via-tripoli",
+        "stop-gravina-piazza-scacchi",
+        "stop-gravina-piazza-stazione",
+        "stop-gravina-piazza-stazione-2",
+        "stop-gravina-piazza-scacchi-2",
+        "stop-gravina-via-tripoli-2",
+        "stop-gravina-via-bari-2"
+      ],
+      "noticeOnlyAt": {
+        "name": "Bar Casablanca",
+        "address": "Corso Giuseppe Di Vittorio 230, Gravina in Puglia",
+        "lat": 40.8276,
+        "lon": 16.42213
+      },
+      "noticeText": "Si comunica che il 06.12.26 dalle 17:00 alle 23:00 a Gravina in Puglia su LINEA MELFI sarà effettuata un'unica fermata presso il BAR CASABLANCA",
       "school": false,
-      "validFrom": "2026-11-09",
+      "validFrom": null,
       "extraurban": true,
       "extraShapes": [],
       "hops": {
         "1-2": [
           [
-            40.81905,
-            16.56432
-          ],
-          [
-            40.81892,
-            16.56411
-          ],
-          [
-            40.81859,
-            16.5636
-          ],
-          [
-            40.81832,
-            16.56387
-          ],
-          [
-            40.81823,
-            16.56396
-          ],
-          [
-            40.81817,
-            16.56401
+            40.81792,
+            16.56421
           ],
           [
             40.81775,
@@ -63260,14 +63776,14 @@
             16.54424
           ],
           [
-            40.82025,
-            16.54199
+            40.81994,
+            16.54294
           ]
         ],
         "2-3": [
           [
-            40.82025,
-            16.54199
+            40.81994,
+            16.54294
           ],
           [
             40.81953,
@@ -73700,14 +74216,14 @@
             16.54424
           ],
           [
-            40.81963,
-            16.54393
+            40.81993,
+            16.54297
           ]
         ],
         "23-24": [
           [
-            40.81963,
-            16.54393
+            40.81993,
+            16.54297
           ],
           [
             40.81953,
@@ -74082,17 +74598,23 @@
             16.5636
           ],
           [
-            40.81892,
-            16.56411
+            40.81832,
+            16.56387
           ],
           [
-            40.81905,
-            16.56432
+            40.81823,
+            16.56396
+          ],
+          [
+            40.81817,
+            16.56401
+          ],
+          [
+            40.81792,
+            16.56421
           ]
         ]
-      },
-      "noticeWindows": null,
-      "warnings": []
+      }
     }
   ],
   "stops": [
@@ -74123,8 +74645,8 @@
     {
       "id": "stop-altamura-via-centonze-antonia-2",
       "name": "Altamura - Via Centonze Antonia",
-      "lat": 40.819597,
-      "lon": 16.543913,
+      "lat": 40.819903,
+      "lon": 16.542957,
       "lines": [
         "linea-melfi"
       ],
@@ -74133,8 +74655,8 @@
     {
       "id": "stop-altamura-deposito-via-carpentino",
       "name": "ALTAMURA | Deposito Via Carpentino",
-      "lat": 40.81907,
-      "lon": 16.564294,
+      "lat": 40.817933,
+      "lon": 16.564234,
       "lines": [
         "linea-melfi"
       ],
@@ -74143,8 +74665,8 @@
     {
       "id": "stop-altamura-via-centonze-antonia",
       "name": "ALTAMURA | Via Centonze Antonia",
-      "lat": 40.82028,
-      "lon": 16.542004,
+      "lat": 40.819975,
+      "lon": 16.542957,
       "lines": [
         "linea-melfi"
       ],
@@ -74204,8 +74726,8 @@
     {
       "id": "stop-cornacchia-falegnameria",
       "name": "CORNACCHIA (Falegnameria)",
-      "lat": 40.74193,
-      "lon": 16.666678,
+      "lat": 40.741505,
+      "lon": 16.667489,
       "lines": [
         "linea-jesce"
       ],
@@ -74338,20 +74860,10 @@
       "lon": 16.565316,
       "lines": [
         "ospedale-2",
+        "ospedale-domenica-e-festivi",
         "navette-hub",
         "linea-scuola-3",
         "linea-jesce"
-      ],
-      "position": "exact"
-    },
-    {
-      "id": "stop-hub-via-santeramo-ang-via-rocco-scotellaro-2",
-      "name": "Hub Via Santeramo ang. Via Rocco Scotellaro*",
-      "lat": 40.825579,
-      "lon": 16.565665,
-      "lines": [
-        "ospedale-domenica-e-festivi",
-        "linea-scuola-3"
       ],
       "position": "exact"
     },
@@ -74396,8 +74908,8 @@
     {
       "id": "stop-loken-sanflex",
       "name": "LOKEN - SANFLEX",
-      "lat": 40.73802,
-      "lon": 16.674327,
+      "lat": 40.738399,
+      "lon": 16.673613,
       "lines": [
         "linea-jesce"
       ],
@@ -74406,8 +74918,8 @@
     {
       "id": "stop-mec-line-laminboard",
       "name": "MEC LINE - LAMINBOARD",
-      "lat": 40.738795,
-      "lon": 16.672719,
+      "lat": 40.737969,
+      "lon": 16.674287,
       "lines": [
         "linea-jesce"
       ],
@@ -74424,8 +74936,8 @@
       "position": "estimated"
     },
     {
-      "id": "stop-natuzzi",
-      "name": "NATUZZI",
+      "id": "stop-natuzzi-jesce-1",
+      "name": "NATUZZI “Jesce 1”",
       "lat": 40.740313,
       "lon": 16.669771,
       "lines": [
@@ -74469,8 +74981,8 @@
     {
       "id": "stop-piazza-zanardelli",
       "name": "Piazza Zanardelli",
-      "lat": 40.824359,
-      "lon": 16.551555,
+      "lat": 40.82429,
+      "lon": 16.551985,
       "lines": [
         "navette-hub",
         "linea-scuola-2",
@@ -74587,8 +75099,8 @@
     {
       "id": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
       "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
-      "lat": 40.837346,
-      "lon": 16.55223,
+      "lat": 40.83735,
+      "lon": 16.552244,
       "lines": [
         "ospedale-2",
         "ospedale-domenica-e-festivi",
@@ -74825,20 +75337,20 @@
       "lon": 16.563084,
       "lines": [
         "linea-scuola-1",
-        "linea-scuola-2"
-      ],
-      "position": "exact"
-    },
-    {
-      "id": "stop-via-carpentino-ang-via-s-fortunato-2",
-      "name": "Via Carpentino ang. Via S. Fortunato",
-      "lat": 40.818351,
-      "lon": 16.563779,
-      "lines": [
+        "linea-scuola-2",
         "linea-jesce",
         "linea-la-martella"
       ],
       "position": "exact"
+    },
+    {
+      "id": "stop-via-carpentino-fronte-via-s-fortunato",
+      "name": "Via Carpentino fronte Via S. Fortunato",
+      "lat": null,
+      "lon": null,
+      "lines": [
+        "linea-jesce"
+      ]
     },
     {
       "id": "stop-via-cassano-13",
@@ -74939,8 +75451,8 @@
     {
       "id": "stop-via-dei-mille-40",
       "name": "Via Dei Mille 40",
-      "lat": 40.827909,
-      "lon": 16.548735,
+      "lat": 40.827987,
+      "lon": 16.548713,
       "lines": [
         "navette-hub",
         "pescariello-z-i",
@@ -75294,8 +75806,8 @@
     {
       "id": "stop-via-martiri",
       "name": "Via Martiri",
-      "lat": 40.824082,
-      "lon": 16.553908,
+      "lat": 40.824077,
+      "lon": 16.553964,
       "lines": [
         "linea-la-martella"
       ],
@@ -75308,6 +75820,7 @@
       "lon": 16.553894,
       "lines": [
         "ospedale-domenica-e-festivi",
+        "linea-jesce",
         "linea-la-martella"
       ],
       "position": "exact"
@@ -75326,7 +75839,7 @@
     {
       "id": "stop-via-matera-39",
       "name": "Via Matera, 39",
-      "lat": 40.821578,
+      "lat": 40.82158,
       "lon": 16.553566,
       "lines": [
         "linea-ovest",
@@ -75349,8 +75862,8 @@
     {
       "id": "stop-via-mura-megalitiche",
       "name": "Via Mura Megalitiche",
-      "lat": 40.836056,
-      "lon": 16.556891,
+      "lat": 40.836066,
+      "lon": 16.557088,
       "lines": [
         "pescariello-z-i",
         "linea-jesce"
@@ -75469,8 +75982,8 @@
     {
       "id": "stop-via-parisi-fronte-66",
       "name": "Via Parisi (fronte 66)",
-      "lat": 40.83069,
-      "lon": 16.547869,
+      "lat": 40.830593,
+      "lon": 16.54793,
       "lines": [
         "navette-hub",
         "pescariello-z-i",
@@ -75506,9 +76019,18 @@
       "position": "exact"
     },
     {
+      "id": "stop-via-parisi-fronte-civivo-192-polivalente",
+      "name": "Via Parisi fronte civivo 192 (Polivalente)",
+      "lat": null,
+      "lon": null,
+      "lines": [
+        "linea-jesce"
+      ]
+    },
+    {
       "id": "stop-via-pietro-colletta-204",
       "name": "Via Pietro Colletta 204",
-      "lat": 40.817162,
+      "lat": 40.817161,
       "lon": 16.550584,
       "lines": [
         "pescariello-z-i"
@@ -75518,8 +76040,8 @@
     {
       "id": "stop-via-putignano-25-2",
       "name": "Via Putignano 25",
-      "lat": 40.816488,
-      "lon": 16.55096,
+      "lat": 40.816831,
+      "lon": 16.55205,
       "lines": [
         "linea-jesce"
       ],
@@ -75654,8 +76176,8 @@
     {
       "id": "stop-via-treviso-50",
       "name": "Via Treviso 50",
-      "lat": 40.818575,
-      "lon": 16.556514,
+      "lat": 40.818585,
+      "lon": 16.5557,
       "lines": [
         "ospedale-1",
         "linea-scuola-1",
@@ -75668,8 +76190,8 @@
     {
       "id": "stop-via-treviso-ang-via-manzoni",
       "name": "Via Treviso ang. Via Manzoni",
-      "lat": 40.818394,
-      "lon": 16.559775,
+      "lat": 40.818546,
+      "lon": 16.559532,
       "lines": [
         "ospedale-1",
         "linea-scuola-1",
@@ -75683,11 +76205,12 @@
       "id": "stop-via-treviso-ang-via-manzoni-2",
       "name": "Via Treviso ang. Via Manzoni",
       "lat": 40.818617,
-      "lon": 16.559512,
+      "lon": 16.559518,
       "lines": [
         "ospedale-domenica-e-festivi",
         "linea-scuola-1",
         "linea-scuola-2",
+        "linea-jesce",
         "linea-la-martella"
       ],
       "position": "exact"
@@ -75701,6 +76224,7 @@
         "ospedale-domenica-e-festivi",
         "linea-scuola-1",
         "linea-scuola-2",
+        "linea-jesce",
         "linea-la-martella"
       ],
       "position": "exact"
@@ -75742,8 +76266,8 @@
     {
       "id": "stop-viale-martiri-6",
       "name": "Viale Martiri, 6",
-      "lat": 40.824075,
-      "lon": 16.553956,
+      "lat": 40.824074,
+      "lon": 16.553966,
       "lines": [
         "navette-hub",
         "linea-scuola-3"
@@ -75753,8 +76277,8 @@
     {
       "id": "stop-viale-martiri-83",
       "name": "Viale Martiri, 83",
-      "lat": 40.823784,
-      "lon": 16.557466,
+      "lat": 40.823785,
+      "lon": 16.557452,
       "lines": [
         "ospedale-1",
         "navette-hub",

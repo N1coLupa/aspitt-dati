@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:07:00.602Z",
+  "generatedAt": "2026-12-03T20:22:45.885Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -24836,7 +24836,8 @@
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [
-        "stop-via-parisi-66"
+        "stop-via-parisi-66",
+        "stop-via-parisi-192-fronte-polivalente"
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
@@ -28736,6 +28737,7 @@
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [
+        "stop-via-parisi-fronte-192-polivalente",
         "stop-via-parisi-fronte-66"
       ],
       "noticeOnlyAt": null,
@@ -35227,7 +35229,8 @@
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [
-        "stop-via-parisi-192-fronte-polivalente"
+        "stop-via-parisi-192-fronte-polivalente",
+        "stop-via-parisi-fronte-192-polivalente"
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
@@ -45344,7 +45347,9 @@
       "noticeWindows": null,
       "noticeStops": [
         "stop-via-parisi-66",
-        "stop-via-parisi-192-fronte-polivalente"
+        "stop-via-parisi-192-fronte-polivalente",
+        "stop-via-parisi-fronte-192-polivalente",
+        "stop-via-parisi-fronte-66"
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
@@ -49557,7 +49562,10 @@
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-parisi-fronte-civivo-192-polivalente",
+        "stop-via-parisi-fronte-66"
+      ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
       "school": false,
