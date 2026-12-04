@@ -185,14 +185,24 @@ export function manualAlerts(entries, existing, transport, previous, today, now 
  * soppresse si ricavano dal testo come per gli avvisi dell'operatore ("il 22.11.2026 dalle 11:30 alle 17:00
  * saranno soppresse le fermate da via IV Novembre a via Bari 150"). Un avviso settimanale ("ogni sabato") va
  * nell'app come avviso del prossimo sabato. Si puo' rifare a ogni giro: prima
- * toglie quelli del giro precedente. Un avviso dell'operatore ancora valido sulla stessa linea ha la precedenza.
+ * toglie quelli del giro precedente. Se la linea ha gia' un avviso valido, questo si aggiunge agli altri (moreNotices).
  */
 export function applyManualNotices(transport, entries, today) {
   const log = [];
   const lines = transport?.lines ?? [];
   for (const line of lines) {
+    if (Array.isArray(line.moreNotices)) {
+      line.moreNotices = line.moreNotices.filter((notice) => !isManualUrl(notice?.noticeUrl));
+      if (!line.moreNotices.length) line.moreNotices = null;
+    }
     if (!isManualUrl(line.noticeUrl)) continue;
     for (const key of NOTICE_KEYS) line[key] = key === 'noticeStops' ? [] : null;
+    // il primo degli altri avvisi (dell'operatore) torna principale
+    const [first, ...rest] = line.moreNotices ?? [];
+    if (first) {
+      Object.assign(line, first);
+      line.moreNotices = rest.length ? rest : null;
+    }
   }
   for (const entry of entries) {
     if (!entry || typeof entry !== 'object' || !String(entry.titolo ?? '').trim() || !String(entry.testo ?? '').trim()) continue;
@@ -206,14 +216,9 @@ export function applyManualNotices(transport, entries, today) {
     }
     const line = findLine(lines, entry.linea);
     if (!line) continue;
-    if (isManualUrl(line.noticeUrl)) {
-      log.push(`${where}: la linea ${line.id} ha gia' un altro avviso manuale, nell'app va il primo`);
-      continue;
-    }
-    if (line.noticeUrl && (line.noticeUntil ?? line.noticeFrom ?? today) >= today) {
-      log.push(`${where}: la linea ${line.id} ha un avviso dell'operatore ancora valido, nell'app resta quello`);
-      continue;
-    }
+    // Se la linea ha gia' un avviso valido, questo va fra gli altri avvisi (moreNotices): l'app nuova li
+    // rispetta tutti, quella vecchia vede solo il principale.
+    const busy = !!line.noticeUrl && (line.noticeUntil ?? line.noticeFrom ?? today) >= today;
     const text = `${entry.titolo}. ${entry.testo}`;
     let range = parseItalianDateRange(text, new Date(`${today}T12:00:00`));
     const days = listedDays(text);
@@ -230,7 +235,7 @@ export function applyManualNotices(transport, entries, today) {
     const times = noticeTimes(text);
     const windows = noticeWindows(text);
     const onlyAt = noticeOnlyAt(text);
-    Object.assign(line, {
+    const notice = {
       // L'app notifica un avviso una volta sola per indirizzo: con il giorno nell'indirizzo un avviso
       // settimanale torna a notificare ogni settimana (la pagina su aspitt.it ignora il "?giorno=").
       noticeUrl: `${MANUAL_URL}${manualId(entry)}/${occurrence ? `?giorno=${occurrence}` : ''}`,
@@ -242,11 +247,13 @@ export function applyManualNotices(transport, entries, today) {
       noticeStops: noticeStops(text, line.stops, '', []),
       noticeOnlyAt: onlyAt ? { name: onlyAt, address: null, lat: null, lon: null } : null,
       noticeText: String(entry.testo).trim().slice(0, 1200),
-    });
+    };
+    if (busy) line.moreNotices = [...(line.moreNotices ?? []), notice];
+    else Object.assign(line, notice);
     log.push(
-      `${where}: nell'app sulla linea ${line.id}, ${line.noticeFrom}${line.noticeUntil && line.noticeUntil !== line.noticeFrom ? ` - ${line.noticeUntil}` : ''}` +
-        `${line.noticeStart ? ` dalle ${line.noticeStart}` : ''}${line.noticeEnd ? ` alle ${line.noticeEnd}` : ''}` +
-        `${line.noticeStops.length ? `, ${line.noticeStops.length} fermate soppresse` : ''}`
+      `${where}: nell'app sulla linea ${line.id}${busy ? ' (insieme a un altro avviso)' : ''}, ${notice.noticeFrom}${notice.noticeUntil && notice.noticeUntil !== notice.noticeFrom ? ` - ${notice.noticeUntil}` : ''}` +
+        `${notice.noticeStart ? ` dalle ${notice.noticeStart}` : ''}${notice.noticeEnd ? ` alle ${notice.noticeEnd}` : ''}` +
+        `${notice.noticeStops.length ? `, ${notice.noticeStops.length} fermate soppresse` : ''}`
     );
   }
   return log;

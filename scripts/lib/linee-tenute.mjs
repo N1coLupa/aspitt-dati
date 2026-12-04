@@ -1,5 +1,5 @@
 // Linee con l'orario nuovo illeggibile e avvisi da far arrivare comunque (usato da scrapers/run-daily.mjs).
-const NOTICE_KEYS = ['noticeUrl', 'noticeFrom', 'noticeUntil', 'noticeStart', 'noticeEnd', 'noticeWindows', 'noticeStops', 'noticeOnlyAt', 'noticeText'];
+const NOTICE_KEYS = ['noticeUrl', 'noticeFrom', 'noticeUntil', 'noticeStart', 'noticeEnd', 'noticeWindows', 'noticeStops', 'noticeOnlyAt', 'noticeText', 'moreNotices'];
 const isBroken = (line) =>
   line.trips.length > 0 && line.trips.filter((trip) => trip.stopTimes.filter((st) => st.served).length < trip.stopTimes.length * 0.4).length > line.trips.length / 2;
 
