@@ -520,7 +520,10 @@ async function assignNotices(scraped, previous, popups = []) {
       if (!text) return;
       const pageUrl = pages.length > 1 ? `${url}#page=${index + 1}` : url;
       const mentioned = scraped.filter((line) => mentionsLine(text, line.name));
-      for (const line of mentioned.length ? mentioned : owners) {
+      // "tutti i percorsi urbani ed extraurbani": vale per ogni linea, anche per quelle che sul sito
+      // linkano un altro avviso (Ospedale 2 linka la partita del 5, non la chiusura di Via Parisi).
+      const all = /\btutt[ie]\s+(?:i\s+percorsi|le\s+linee)\b/i.test(text);
+      for (const line of mentioned.length ? mentioned : all ? scraped : owners) {
         notices.push({ line, fields: noticeFields(pageUrl, text, line.stops, line.name, names, places) });
       }
     });
