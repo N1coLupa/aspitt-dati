@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:07:13.567Z",
+  "generatedAt": "2026-12-04T06:50:43.841Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -27,24 +27,6 @@
     }
   ],
   "events": [
-    {
-      "id": "tacco-altamura-jazz-festival-8-edizione-concerto-cinema-mon-amour-",
-      "title": "Altamura Jazz Festival 8^ edizione - concerto \"Cinema Mon Amour!\" con Serena Grittani quintet",
-      "url": "https://iltaccodibacco.it/puglia/eventi/335277.html",
-      "source": "Il Tacco di Bacco",
-      "sourceUrl": "https://iltaccodibacco.it/altamura/",
-      "publishedAt": null,
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "startTime": null,
-      "venue": "Teatro Mangiatordi",
-      "summary": "Altamura Jazz Festival – 8^ edizione 2026 Giovedì 3 dicembre 2026 ore 21.00 Teatro Mangiatordi – Altamura (BA) Serena Grittani quintet Concerto “Cinema Mon Amour!” Organizzato dall’Associazione Cultura Identità…",
-      "tags": [],
-      "categories": [
-        "cultura"
-      ],
-      "dated": true
-    },
     {
       "id": "tacco-simple-minds-live-tribute",
       "title": "Simple Minds live tribute",
@@ -198,6 +180,24 @@
         "eventi"
       ],
       "annual": true,
+      "dated": true
+    },
+    {
+      "id": "tacco-karima-con-la-sinedriorchestra",
+      "title": "Karima con la SinedriOrchestra",
+      "url": "https://iltaccodibacco.it/puglia/eventi/337188.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "La rassegna Around Jazz si apre con un concerto speciale di Karima con la SinedriOrchestra, in programma al Teatro Mercadante di Altamura.",
+      "tags": [],
+      "categories": [
+        "cultura"
+      ],
       "dated": true
     },
     {
