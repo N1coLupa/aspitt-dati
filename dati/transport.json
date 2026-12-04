@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:22:45.885Z",
+  "generatedAt": "2026-12-04T20:43:31.371Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -6528,6 +6528,7 @@
       "noticeStops": [],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": "2026-03-31",
       "extraurban": false,
@@ -13398,6 +13399,24 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che il giorno 05/12/2026 dalle 14:30 alle 21:00 sulla LINEA OSPEDALE 2 saranno SOPPRESSE le fermate da via IV Novembre ang. via II Giugno a via Bari 150",
+      "moreNotices": [
+        {
+          "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
+          "noticeFrom": "2026-12-09",
+          "noticeUntil": "2026-12-11",
+          "noticeStart": null,
+          "noticeEnd": null,
+          "noticeWindows": null,
+          "noticeStops": [
+            "stop-via-gravina-79",
+            "stop-via-gravina-7",
+            "stop-via-parisi-66",
+            "stop-via-parisi-192-fronte-polivalente"
+          ],
+          "noticeOnlyAt": null,
+          "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO"
+        }
+      ],
       "school": false,
       "validFrom": "2026-06-12",
       "extraurban": false,
@@ -20288,6 +20307,24 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che il giorno 08/12/2026 dalle 13:30 alle 20:00 sulla LINEA OSPEDALE DOMENICA E FESTIVI saranno SOPPRESSE le fermate da via IV Novembre ang. via II Giugno a via Bari 150",
+      "moreNotices": [
+        {
+          "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
+          "noticeFrom": "2026-12-09",
+          "noticeUntil": "2026-12-11",
+          "noticeStart": null,
+          "noticeEnd": null,
+          "noticeWindows": null,
+          "noticeStops": [
+            "stop-via-gravina-79",
+            "stop-via-gravina-7",
+            "stop-via-parisi-66",
+            "stop-via-parisi-192-fronte-polivalente"
+          ],
+          "noticeOnlyAt": null,
+          "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO"
+        }
+      ],
       "school": false,
       "validFrom": "2026-06-12",
       "extraurban": false,
@@ -24841,6 +24878,7 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": "2026-09-28",
       "extraurban": false,
@@ -28742,6 +28780,7 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": "2026-11-25",
       "extraurban": false,
@@ -31082,6 +31121,7 @@
       "noticeStops": [],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": true,
       "validFrom": "2026-11-19",
       "extraurban": false,
@@ -35234,6 +35274,7 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": true,
       "validFrom": "2026-09-08",
       "extraurban": false,
@@ -37502,6 +37543,7 @@
       "noticeStops": [],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": true,
       "validFrom": "2026-10-16",
       "extraurban": false,
@@ -41292,6 +41334,7 @@
       "noticeStops": [],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": true,
       "validFrom": "2026-09-08",
       "extraurban": false,
@@ -45353,6 +45396,7 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": "2026-08-04",
       "extraurban": false,
@@ -49568,6 +49612,7 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": null,
       "extraurban": true,
@@ -58377,6 +58422,7 @@
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": null,
       "extraurban": true,
@@ -63501,6 +63547,19 @@
         "lon": 16.42213
       },
       "noticeText": "Si comunica che il 06.12.26 dalle 17:00 alle 23:00 a Gravina in Puglia su LINEA MELFI sarà effettuata un'unica fermata presso il BAR CASABLANCA",
+      "moreNotices": [
+        {
+          "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
+          "noticeFrom": "2026-12-09",
+          "noticeUntil": "2026-12-11",
+          "noticeStart": null,
+          "noticeEnd": null,
+          "noticeWindows": null,
+          "noticeStops": [],
+          "noticeOnlyAt": null,
+          "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO"
+        }
+      ],
       "school": false,
       "validFrom": null,
       "extraurban": true,
