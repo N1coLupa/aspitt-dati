@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:43:31.371Z",
+  "generatedAt": "2026-12-06T03:12:13.383Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -6555,7 +6555,7 @@
       "route": "Via Gravina - Stazione - Parco San Giuliano - Hub Via Santeramo - Ospedale",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/06/MarinoBus_Urbano_Orari_Ospedale-2-12-06-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1X8CgsGjLXSvHJdo3MMPM6O0cBxccziI&ll=40.82854639301995%2C16.519101299999974&z=14",
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-partita-calcio-05.12.26.pdf",
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-ospedale-fermata-bus",
@@ -13386,37 +13386,20 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": "2026-12-05",
-      "noticeUntil": "2026-12-05",
-      "noticeStart": "14:30",
-      "noticeEnd": "21:00",
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [
-        "stop-via-iv-novembre-ang-via-ii-giugno",
-        "stop-via-mura-megalitiche-fronte-stadio",
-        "stop-via-bari-ang-via-vincenzo-russo-parcheggio-pubblico",
-        "stop-via-bari-150"
+        "stop-via-gravina-79",
+        "stop-via-gravina-7",
+        "stop-via-parisi-66",
+        "stop-via-parisi-192-fronte-polivalente"
       ],
       "noticeOnlyAt": null,
-      "noticeText": "Si comunica che il giorno 05/12/2026 dalle 14:30 alle 21:00 sulla LINEA OSPEDALE 2 saranno SOPPRESSE le fermate da via IV Novembre ang. via II Giugno a via Bari 150",
-      "moreNotices": [
-        {
-          "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
-          "noticeFrom": "2026-12-09",
-          "noticeUntil": "2026-12-11",
-          "noticeStart": null,
-          "noticeEnd": null,
-          "noticeWindows": null,
-          "noticeStops": [
-            "stop-via-gravina-79",
-            "stop-via-gravina-7",
-            "stop-via-parisi-66",
-            "stop-via-parisi-192-fronte-polivalente"
-          ],
-          "noticeOnlyAt": null,
-          "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO"
-        }
-      ],
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": "2026-06-12",
       "extraurban": false,
