@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:12:13.383Z",
+  "generatedAt": "2026-12-07T03:24:48.834Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -62580,7 +62580,7 @@
       "route": "Altamura - Gravina - Spinazzola - San Nicola di Melfi (SATA)",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-Melfi-06.12.26.pdf",
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-altamura-deposito-via-carpentino",
@@ -63508,41 +63508,15 @@
         "24 fermate senza coordinate"
       ],
       "timetableFile": null,
-      "noticeFrom": "2026-12-06",
-      "noticeUntil": "2026-12-06",
-      "noticeStart": "17:00",
-      "noticeEnd": "23:00",
+      "noticeFrom": "2026-12-09",
+      "noticeUntil": "2026-12-11",
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [
-        "stop-gravina-via-bari",
-        "stop-gravina-via-tripoli",
-        "stop-gravina-piazza-scacchi",
-        "stop-gravina-piazza-stazione",
-        "stop-gravina-piazza-stazione-2",
-        "stop-gravina-piazza-scacchi-2",
-        "stop-gravina-via-tripoli-2",
-        "stop-gravina-via-bari-2"
-      ],
-      "noticeOnlyAt": {
-        "name": "Bar Casablanca",
-        "address": "Corso Giuseppe Di Vittorio 230, Gravina in Puglia",
-        "lat": 40.8276,
-        "lon": 16.42213
-      },
-      "noticeText": "Si comunica che il 06.12.26 dalle 17:00 alle 23:00 a Gravina in Puglia su LINEA MELFI sarà effettuata un'unica fermata presso il BAR CASABLANCA",
-      "moreNotices": [
-        {
-          "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-chiusura-via-Parisi-09.12.26-11.12.26.pdf",
-          "noticeFrom": "2026-12-09",
-          "noticeUntil": "2026-12-11",
-          "noticeStart": null,
-          "noticeEnd": null,
-          "noticeWindows": null,
-          "noticeStops": [],
-          "noticeOnlyAt": null,
-          "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO"
-        }
-      ],
+      "noticeStops": [],
+      "noticeOnlyAt": null,
+      "noticeText": "Si comunica che dal 09.12.26 al giorno 11.12.26 tutti i percorsi URBANI ed EXTRAURBANI subiranno le seguenti variazioni. FERMATE SOPPRESSE: - VIA PARISI 66 - VIA PARISI FRONTE 66 - VIA GRAVINA 79 - VIA GRAVINA 7 - VIA PARISI 192* - VIA PARISI FRONTE 192* *verrà effettuata una fermata sostitutiva in VIALE PADRE PIO C/O ISTITUTO TECNICO",
+      "moreNotices": null,
       "school": false,
       "validFrom": null,
       "extraurban": true,

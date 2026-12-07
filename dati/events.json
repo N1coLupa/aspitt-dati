@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:12:24.241Z",
+  "generatedAt": "2026-12-07T03:25:02.924Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -27,83 +27,6 @@
     }
   ],
   "events": [
-    {
-      "id": "comune-731035",
-      "title": "Visite guidate gratuite alla cava dei dinosauri",
-      "url": "https://www.comune.altamura.ba.it/it/events/visite-guidate-gratuite-alla-cava-dei-dinosauri-731028-731031-731035",
-      "source": "Comune di Altamura",
-      "sourceUrl": "https://www.comune.altamura.ba.it/it/eventi",
-      "publishedAt": "2026-10-20T11:40:01.000Z",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "startTime": "09:30",
-      "venue": null,
-      "summary": "Da sabato 24 ottobre e fino a domenica 6 dicembre 2026, la Cava Pontrelli di Altamura tornerà ad accogliere i visitatori con un programma di vi...",
-      "tags": [
-        "Evento culturale"
-      ],
-      "categories": [
-        "eventi"
-      ],
-      "dated": true
-    },
-    {
-      "id": "tacco-concerto-sinfonico-note-d-inverno",
-      "title": "CONCERTO SINFONICO NOTE D’INVERNO",
-      "url": "https://iltaccodibacco.it/puglia/eventi/338884.html",
-      "source": "Il Tacco di Bacco",
-      "sourceUrl": "https://iltaccodibacco.it/altamura/",
-      "publishedAt": null,
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "startTime": null,
-      "venue": "Teatro Mercadante",
-      "summary": "🎻✨ NOTE D’INVERNO – UN VIAGGIO TRA LE GRANDI EMOZIONI DELLA MUSICA SINFONICA La grande musica torna protagonista con un appuntamento imperdibile della stagione concertistica Amami Ci e Partite!",
-      "tags": [],
-      "categories": [
-        "cultura"
-      ],
-      "dated": true
-    },
-    {
-      "id": "ricorrenza-un-magico-natale",
-      "title": "Un magico Natale",
-      "url": "https://www.vitobarone.it/altamura/eventi.htm",
-      "source": "Vito Barone",
-      "sourceUrl": "https://www.vitobarone.it/altamura/eventi.htm",
-      "publishedAt": null,
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "startTime": null,
-      "venue": null,
-      "summary": "Appuntamento fisso del calendario altamurano: 06 dicembre 2026 - 06 gennaio 2027.",
-      "tags": [
-        "Ricorrenza"
-      ],
-      "categories": [
-        "eventi"
-      ],
-      "annual": true,
-      "dated": true
-    },
-    {
-      "id": "life-pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista",
-      "title": "Pro Loco: serata dedicata ai più piccoli, animata dall'artista Giando Lorusso",
-      "url": "https://www.altamuralife.it/eventi/pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista-giando-lorusso/",
-      "source": "AltamuraLife",
-      "sourceUrl": "https://www.altamuralife.it/",
-      "publishedAt": null,
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "startTime": null,
-      "venue": null,
-      "summary": "lunedì 7 dicembre",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
-      "dated": true
-    },
     {
       "id": "ricorrenza-natale-in-corso",
       "title": "Natale in Corso",
@@ -304,6 +227,42 @@
       "dated": true
     },
     {
+      "id": "tacco-frozen-elsa-e-il-castello-di-ghiaccio",
+      "title": "Frozen - Elsa e il Castello di Ghiaccio",
+      "url": "https://iltaccodibacco.it/puglia/eventi/339131.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "...",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
+      "id": "tacco-michael-jackson-anthology",
+      "title": "Michael Jackson Anthology",
+      "url": "https://iltaccodibacco.it/puglia/eventi/334229.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "Michael Jackson Anthology -The Italian Tribute è uno spettacolo dal vivo immersivo che celebra la musica, la danza e l&apos;energia del Re del Pop.",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
       "id": "ricorrenza-festa-dell-assunta-titolare-della-cattedrale",
       "title": "Festa dell'Assunta, titolare della Cattedrale",
       "url": "https://www.vitobarone.it/altamura/eventi.htm",
@@ -323,6 +282,24 @@
       ],
       "annual": true,
       "dated": true
+    },
+    {
+      "id": "life-pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista",
+      "title": "Pro Loco: serata dedicata ai più piccoli, animata dall'artista Giando Lorusso",
+      "url": "https://www.altamuralife.it/eventi/pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista-giando-lorusso/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "venue": null,
+      "summary": "Oggi",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": false
     }
   ]
 }
