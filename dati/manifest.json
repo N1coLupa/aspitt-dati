@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-08T05:00:59.385Z",
+  "checkedAt": "2026-12-08T07:40:45.576Z",
   "files": {
     "transport": {
       "generatedAt": "2026-12-07T03:24:48.834Z",
@@ -25,19 +25,19 @@
   },
   "sources": {
     "transport": {
-      "status": "invariato",
-      "error": "fetch failed"
+      "status": "aggiornato",
+      "error": null
     },
     "events": {
       "status": "aggiornato",
       "error": null
     },
     "places": {
-      "status": "invariato",
-      "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+      "status": "aggiornato",
+      "error": null
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-08T05:01:13.454Z",
+  "signedAt": "2026-12-08T07:41:01.617Z",
   "keyId": "5VTN2Etz"
 }
