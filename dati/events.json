@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:25:02.924Z",
+  "generatedAt": "2026-12-08T05:00:57.931Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -282,24 +282,6 @@
       ],
       "annual": true,
       "dated": true
-    },
-    {
-      "id": "life-pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista",
-      "title": "Pro Loco: serata dedicata ai più piccoli, animata dall'artista Giando Lorusso",
-      "url": "https://www.altamuralife.it/eventi/pro-loco-serata-dedicata-ai-piu-piccoli-animata-dall-artista-giando-lorusso/",
-      "source": "AltamuraLife",
-      "sourceUrl": "https://www.altamuralife.it/",
-      "publishedAt": null,
-      "startDate": null,
-      "endDate": null,
-      "startTime": null,
-      "venue": null,
-      "summary": "Oggi",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
-      "dated": false
     }
   ]
 }
