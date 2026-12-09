@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-08T18:22:05.111Z",
+  "checkedAt": "2026-12-09T04:47:20.350Z",
   "files": {
     "transport": {
-      "generatedAt": "2026-12-07T03:24:48.834Z",
-      "bytes": 1653338,
-      "sha256": "d7cb6a35035fdabc7257982a8d9914ba3915f9c624edc425d4f258a75974b5ec"
+      "generatedAt": "2026-12-09T04:47:03.361Z",
+      "bytes": 1652515,
+      "sha256": "a5d668e8120746a564bc8ed1a3ce019f3f12a4178cf9cde20fe69ec31385e4f2"
     },
     "events": {
-      "generatedAt": "2026-12-08T18:21:17.150Z",
-      "bytes": 8508,
-      "sha256": "2b78db550cf3c9f7471935e4ff413884a62dc1df1979137288eb7b3d984d6494"
+      "generatedAt": "2026-12-09T04:47:18.119Z",
+      "bytes": 8557,
+      "sha256": "fa4b0f476ff612203552b82b176f8bbf466f308744551821bcce080fd31c71df"
     },
     "places": {
       "generatedAt": "2026-12-04T20:44:37.349Z",
@@ -33,11 +33,11 @@
       "error": null
     },
     "places": {
-      "status": "aggiornato",
-      "error": null
+      "status": "invariato",
+      "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-08T18:22:19.670Z",
+  "signedAt": "2026-12-09T04:47:36.107Z",
   "keyId": "5VTN2Etz"
 }

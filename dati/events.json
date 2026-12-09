@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:21:17.150Z",
+  "generatedAt": "2026-12-09T04:47:18.119Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -27,27 +27,6 @@
     }
   ],
   "events": [
-    {
-      "id": "ricorrenza-natale-in-corso",
-      "title": "Natale in Corso",
-      "url": "https://www.vitobarone.it/altamura/eventi.htm",
-      "source": "Vito Barone",
-      "sourceUrl": "https://www.vitobarone.it/altamura/eventi.htm",
-      "publishedAt": null,
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "startTime": null,
-      "venue": null,
-      "summary": "Appuntamento fisso del calendario altamurano: 08 dicembre 2026 - 06 gennaio 2027.",
-      "tags": [
-        "Ricorrenza"
-      ],
-      "categories": [
-        "eventi"
-      ],
-      "annual": true,
-      "dated": true
-    },
     {
       "id": "tacco-antonio-ornano-in-grato",
       "title": "Antonio Ornano - In Grato",
@@ -238,6 +217,24 @@
       "startTime": null,
       "venue": "Teatro Mercadante",
       "summary": "...",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
+      "id": "tacco-michael-jackson-anthology",
+      "title": "Michael Jackson Anthology",
+      "url": "https://iltaccodibacco.it/puglia/eventi/334229.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "Michael Jackson Anthology -The Italian Tribute è uno spettacolo dal vivo immersivo che celebra la musica, la danza e l&apos;energia del Re del Pop.",
       "tags": [],
       "categories": [
         "eventi"
