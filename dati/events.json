@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:22:31.737Z",
+  "generatedAt": "2026-12-10T19:40:29.037Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -203,24 +203,6 @@
         "esperienze"
       ],
       "annual": true,
-      "dated": true
-    },
-    {
-      "id": "tacco-frozen-elsa-e-il-castello-di-ghiaccio",
-      "title": "Frozen - Elsa e il Castello di Ghiaccio",
-      "url": "https://iltaccodibacco.it/puglia/eventi/339131.html",
-      "source": "Il Tacco di Bacco",
-      "sourceUrl": "https://iltaccodibacco.it/altamura/",
-      "publishedAt": null,
-      "startDate": "2027-05-22",
-      "endDate": "2027-05-22",
-      "startTime": null,
-      "venue": "Teatro Mercadante",
-      "summary": "...",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
       "dated": true
     },
     {
