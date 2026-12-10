@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:54:19.247Z",
+  "generatedAt": "2026-12-10T10:22:31.737Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -243,6 +243,24 @@
       ],
       "annual": true,
       "dated": true
+    },
+    {
+      "id": "life-inverno-tipografico-incontri-e-libri-nell-antica-tipografia-",
+      "title": "Inverno Tipografico: incontri e libri nell’Antica Tipografia Portoghese",
+      "url": "https://www.altamuralife.it/eventi/inverno-tipografico-incontri-e-libri-nell-antica-tipografia-portoghese/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "venue": null,
+      "summary": "Oggi",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": false
     }
   ]
 }
