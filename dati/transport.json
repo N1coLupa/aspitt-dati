@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:47:03.361Z",
+  "generatedAt": "2026-12-11T11:33:11.199Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -76523,6 +76523,14 @@
       "phone": "0803143909",
       "lat": 40.829232,
       "lon": 16.5535167
+    },
+    {
+      "id": "mascolo-annalisa-riv-tab-n-1",
+      "name": "Mascolo Annalisa riv. tab. N. 1",
+      "address": "Via Santeramo 138",
+      "phone": "0803149650",
+      "lat": 40.826656,
+      "lon": 16.561351925
     }
   ],
   "fares": [
