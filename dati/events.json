@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:40:29.037Z",
+  "generatedAt": "2026-12-11T10:14:25.910Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -39,6 +39,24 @@
       "startTime": null,
       "venue": "Teatro Mangiatordi",
       "summary": "In un’epoca in cui tutti sembrano avere la ricetta perfetta per la felicità, in cui siamo continuamente esortati a essere grati, positivi, centrati, connessi con l’energia dell’universo… c’è chi resta perplesso.",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
+      "id": "life-inverno-tipografico-incontri-e-libri-nell-antica-tipografia-",
+      "title": "Inverno Tipografico: incontri e libri nell’Antica Tipografia Portoghese",
+      "url": "https://www.altamuralife.it/eventi/inverno-tipografico-incontri-e-libri-nell-antica-tipografia-portoghese/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": "2026-12-19",
+      "startTime": null,
+      "venue": null,
+      "summary": "Fino al 19 dicembre",
       "tags": [],
       "categories": [
         "eventi"
@@ -206,6 +224,42 @@
       "dated": true
     },
     {
+      "id": "tacco-frozen-elsa-e-il-castello-di-ghiaccio",
+      "title": "Frozen - Elsa e il Castello di Ghiaccio",
+      "url": "https://iltaccodibacco.it/puglia/eventi/339131.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "...",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
+      "id": "tacco-michael-jackson-anthology",
+      "title": "Michael Jackson Anthology",
+      "url": "https://iltaccodibacco.it/puglia/eventi/334229.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "Michael Jackson Anthology -The Italian Tribute è uno spettacolo dal vivo immersivo che celebra la musica, la danza e l&apos;energia del Re del Pop.",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
       "id": "ricorrenza-festa-dell-assunta-titolare-della-cattedrale",
       "title": "Festa dell'Assunta, titolare della Cattedrale",
       "url": "https://www.vitobarone.it/altamura/eventi.htm",
@@ -225,24 +279,6 @@
       ],
       "annual": true,
       "dated": true
-    },
-    {
-      "id": "life-inverno-tipografico-incontri-e-libri-nell-antica-tipografia-",
-      "title": "Inverno Tipografico: incontri e libri nell’Antica Tipografia Portoghese",
-      "url": "https://www.altamuralife.it/eventi/inverno-tipografico-incontri-e-libri-nell-antica-tipografia-portoghese/",
-      "source": "AltamuraLife",
-      "sourceUrl": "https://www.altamuralife.it/",
-      "publishedAt": null,
-      "startDate": null,
-      "endDate": null,
-      "startTime": null,
-      "venue": null,
-      "summary": "Oggi",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
-      "dated": false
     }
   ]
 }

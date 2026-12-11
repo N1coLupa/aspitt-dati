@@ -1,41 +1,4 @@
 {
-  "generatedAt": "2026-12-03T20:07:23.425Z",
-  "alerts": [
-    {
-      "id": "orari-navette-hub-2026-12-03",
-      "severity": "warning",
-      "lineId": "navette-hub",
-      "title": "Orari aggiornati: Navette HUB",
-      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
-      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Navette-Hub-25-11-2026.pdf",
-      "createdAt": "2026-12-03T20:07:23.424Z"
-    },
-    {
-      "id": "orari-linea-jesce-2026-12-03",
-      "severity": "warning",
-      "lineId": "linea-jesce",
-      "title": "Orari aggiornati: Linea Jesce",
-      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
-      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
-      "createdAt": "2026-12-03T20:07:23.424Z"
-    },
-    {
-      "id": "orari-linea-la-martella-2026-12-03",
-      "severity": "warning",
-      "lineId": "linea-la-martella",
-      "title": "Orari aggiornati: Linea La Martella",
-      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
-      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
-      "createdAt": "2026-12-03T20:07:23.424Z"
-    },
-    {
-      "id": "orari-linea-melfi-2026-12-03",
-      "severity": "warning",
-      "lineId": "linea-melfi",
-      "title": "Orari aggiornati: Linea Melfi",
-      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
-      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
-      "createdAt": "2026-12-03T20:07:23.424Z"
-    }
-  ]
+  "generatedAt": "2026-12-11T10:15:02.531Z",
+  "alerts": []
 }

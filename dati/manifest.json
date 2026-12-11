@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-10T19:40:32.760Z",
+  "checkedAt": "2026-12-11T10:15:02.532Z",
   "files": {
     "transport": {
       "generatedAt": "2026-12-09T04:47:03.361Z",
@@ -8,9 +8,9 @@
       "sha256": "a5d668e8120746a564bc8ed1a3ce019f3f12a4178cf9cde20fe69ec31385e4f2"
     },
     "events": {
-      "generatedAt": "2026-12-10T19:40:29.037Z",
-      "bytes": 7953,
-      "sha256": "dd3939b0fe9971168702a7fc3bf3d24fce3082d480012588ee4e855c5d2497fa"
+      "generatedAt": "2026-12-11T10:14:25.910Z",
+      "bytes": 9204,
+      "sha256": "0aac5473daf8c7178fcdba7cceaca5ed4c366731c3a1898a4a897fbbb56024b4"
     },
     "places": {
       "generatedAt": "2026-12-04T20:44:37.349Z",
@@ -18,26 +18,26 @@
       "sha256": "3d092b566e37f66a909395461eae9b9d9913ce004851b0fdb4a0a3e540ec5662"
     },
     "alerts": {
-      "generatedAt": "2026-12-03T20:07:23.425Z",
-      "bytes": 1923,
-      "sha256": "5fab48532f69fe42d8873e5e7ea6b1203fa2358ce6de0558018a334314d1d4e0"
+      "generatedAt": "2026-12-11T10:15:02.531Z",
+      "bytes": 63,
+      "sha256": "365a7077081865e8e4b46fb8ca0fa35e82e7627de85e35ac2838d7447996b581"
     }
   },
   "sources": {
     "transport": {
-      "status": "aggiornato",
-      "error": null
+      "status": "invariato",
+      "error": "fetch failed"
     },
     "events": {
       "status": "aggiornato",
       "error": null
     },
     "places": {
-      "status": "invariato",
-      "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+      "status": "aggiornato",
+      "error": null
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-10T19:40:52.990Z",
+  "signedAt": "2026-12-11T10:15:18.482Z",
   "keyId": "5VTN2Etz"
 }
