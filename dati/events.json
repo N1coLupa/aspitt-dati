@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:50:45.184Z",
+  "generatedAt": "2026-12-12T19:38:28.300Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -142,25 +142,6 @@
       "dated": true
     },
     {
-      "id": "tacco-the-brand-new-heavies",
-      "title": "The Brand New Heavies",
-      "url": "https://iltaccodibacco.it/puglia/eventi/337190.html",
-      "source": "Il Tacco di Bacco",
-      "sourceUrl": "https://iltaccodibacco.it/altamura/",
-      "publishedAt": null,
-      "startDate": "2027-03-19",
-      "endDate": "2027-03-19",
-      "startTime": null,
-      "venue": "Palazzetto dello Sport di Altamura",
-      "summary": "La seconda edizione di Around Jazz si conclude con l’anteprima nazionale del nuovo tour dei britannici The Brand New Heavies, in concerto al Palazzetto dello Sport di Altamura.",
-      "tags": [],
-      "categories": [
-        "cultura",
-        "esperienze"
-      ],
-      "dated": true
-    },
-    {
       "id": "ricorrenza-festa-di-san-giuseppe-con-i-tradizionali-falo",
       "title": "Festa di San Giuseppe con i tradizionali falò",
       "url": "https://www.vitobarone.it/altamura/eventi.htm",
@@ -221,24 +202,6 @@
         "esperienze"
       ],
       "annual": true,
-      "dated": true
-    },
-    {
-      "id": "tacco-frozen-elsa-e-il-castello-di-ghiaccio",
-      "title": "Frozen - Elsa e il Castello di Ghiaccio",
-      "url": "https://iltaccodibacco.it/puglia/eventi/339131.html",
-      "source": "Il Tacco di Bacco",
-      "sourceUrl": "https://iltaccodibacco.it/altamura/",
-      "publishedAt": null,
-      "startDate": "2027-05-22",
-      "endDate": "2027-05-22",
-      "startTime": null,
-      "venue": "Teatro Mercadante",
-      "summary": "...",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
       "dated": true
     },
     {
