@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:14:25.910Z",
+  "generatedAt": "2026-12-12T11:50:45.184Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -242,24 +242,6 @@
       "dated": true
     },
     {
-      "id": "tacco-michael-jackson-anthology",
-      "title": "Michael Jackson Anthology",
-      "url": "https://iltaccodibacco.it/puglia/eventi/334229.html",
-      "source": "Il Tacco di Bacco",
-      "sourceUrl": "https://iltaccodibacco.it/altamura/",
-      "publishedAt": null,
-      "startDate": "2027-05-30",
-      "endDate": "2027-05-30",
-      "startTime": null,
-      "venue": "Teatro Mercadante",
-      "summary": "Michael Jackson Anthology -The Italian Tribute è uno spettacolo dal vivo immersivo che celebra la musica, la danza e l&apos;energia del Re del Pop.",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
-      "dated": true
-    },
-    {
       "id": "ricorrenza-festa-dell-assunta-titolare-della-cattedrale",
       "title": "Festa dell'Assunta, titolare della Cattedrale",
       "url": "https://www.vitobarone.it/altamura/eventi.htm",
@@ -279,6 +261,24 @@
       ],
       "annual": true,
       "dated": true
+    },
+    {
+      "id": "life-disegnati-e-preziosi-mostra-di-omar-galliani",
+      "title": "Disegnati e preziosi: mostra di Omar Galliani",
+      "url": "https://www.altamuralife.it/eventi/disegnati-e-preziosi-mostra-di-omar-galliani/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "venue": null,
+      "summary": "Oggi",
+      "tags": [],
+      "categories": [
+        "cultura"
+      ],
+      "dated": false
     }
   ]
 }
