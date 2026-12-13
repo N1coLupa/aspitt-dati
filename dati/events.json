@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:38:28.300Z",
+  "generatedAt": "2026-12-13T08:34:53.495Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -103,6 +103,24 @@
       "dated": true
     },
     {
+      "id": "life-disegnati-e-preziosi-mostra-di-omar-galliani",
+      "title": "Disegnati e preziosi: mostra di Omar Galliani",
+      "url": "https://www.altamuralife.it/eventi/disegnati-e-preziosi-mostra-di-omar-galliani/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": "2027-01-30",
+      "startTime": null,
+      "venue": null,
+      "summary": "Fino al 30 gennaio",
+      "tags": [],
+      "categories": [
+        "cultura"
+      ],
+      "dated": true
+    },
+    {
       "id": "ricorrenza-l-uomo-di-altamura-in-maschera",
       "title": "L'Uomo di Altamura \"In maschera\"",
       "url": "https://www.vitobarone.it/altamura/eventi.htm",
@@ -138,6 +156,25 @@
       "tags": [],
       "categories": [
         "cultura"
+      ],
+      "dated": true
+    },
+    {
+      "id": "tacco-the-brand-new-heavies",
+      "title": "The Brand New Heavies",
+      "url": "https://iltaccodibacco.it/puglia/eventi/337190.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-19",
+      "startTime": null,
+      "venue": "Palazzetto dello Sport di Altamura",
+      "summary": "La seconda edizione di Around Jazz si conclude con l’anteprima nazionale del nuovo tour dei britannici The Brand New Heavies, in concerto al Palazzetto dello Sport di Altamura.",
+      "tags": [],
+      "categories": [
+        "cultura",
+        "esperienze"
       ],
       "dated": true
     },
@@ -205,6 +242,42 @@
       "dated": true
     },
     {
+      "id": "tacco-frozen-elsa-e-il-castello-di-ghiaccio",
+      "title": "Frozen - Elsa e il Castello di Ghiaccio",
+      "url": "https://iltaccodibacco.it/puglia/eventi/339131.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "...",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
+      "id": "tacco-michael-jackson-anthology",
+      "title": "Michael Jackson Anthology",
+      "url": "https://iltaccodibacco.it/puglia/eventi/334229.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "startTime": null,
+      "venue": "Teatro Mercadante",
+      "summary": "Michael Jackson Anthology -The Italian Tribute è uno spettacolo dal vivo immersivo che celebra la musica, la danza e l&apos;energia del Re del Pop.",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
       "id": "ricorrenza-festa-dell-assunta-titolare-della-cattedrale",
       "title": "Festa dell'Assunta, titolare della Cattedrale",
       "url": "https://www.vitobarone.it/altamura/eventi.htm",
@@ -224,24 +297,6 @@
       ],
       "annual": true,
       "dated": true
-    },
-    {
-      "id": "life-disegnati-e-preziosi-mostra-di-omar-galliani",
-      "title": "Disegnati e preziosi: mostra di Omar Galliani",
-      "url": "https://www.altamuralife.it/eventi/disegnati-e-preziosi-mostra-di-omar-galliani/",
-      "source": "AltamuraLife",
-      "sourceUrl": "https://www.altamuralife.it/",
-      "publishedAt": null,
-      "startDate": null,
-      "endDate": null,
-      "startTime": null,
-      "venue": null,
-      "summary": "Oggi",
-      "tags": [],
-      "categories": [
-        "cultura"
-      ],
-      "dated": false
     }
   ]
 }
