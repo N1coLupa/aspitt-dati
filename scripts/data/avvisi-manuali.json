@@ -7,6 +7,15 @@
       "linea": "ospedale-domenica-e-festivi",
       "fino": "2026-11-22",
       "gravita": "warning"
+    },
+    {
+      "titolo": "Unica fermata a Gravina il 18 dicembre",
+      "testo": "Il 18.12.2026 dalle 13:00 alle 23:00, a Gravina in Puglia la Linea Melfi farà un’unica fermata presso il Bar Casablanca.",
+      "linea": "linea-melfi",
+      "dal": "2026-12-14",
+      "fino": "2026-12-18",
+      "link": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-Linea-Melfi-del-18.12.26.pdf",
+      "gravita": "warning"
     }
   ]
 }
