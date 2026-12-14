@@ -1,0 +1,39 @@
+name: Leggi avvisi per il backend
+
+# Il worker di aspitt.it trova gli avvisi nuovi ogni 5 minuti; i PDF li legge questo workflow
+# (scripts/backend-avvisi.mjs) e manda il testo al worker. Senza i secret ASPITT_ACCESS_ID e
+# ASPITT_ACCESS_SECRET (service token di Cloudflare Access) termina subito senza fare nulla.
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: leggi-avvisi
+  cancel-in-progress: false
+
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444
+        with:
+          node-version: 22
+
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Linee e PDF al backend
+        run: node scripts/backend-avvisi.mjs
+        env:
+          ASPITT_DATA_DIR: dati
+          ASPITT_ACCESS_ID: ${{ secrets.ASPITT_ACCESS_ID }}
+          ASPITT_ACCESS_SECRET: ${{ secrets.ASPITT_ACCESS_SECRET }}

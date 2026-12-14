@@ -1,6 +1,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { validateEvents, validatePlaces, validateTransport } from '../check-data.mjs';
 import { scrapeTransport } from './transport.mjs';
 import { scrapeEvents } from './events.mjs';
@@ -138,11 +139,12 @@ async function main() {
   // Gli avvisi manuali di una linea entrano anche in transport.json, perche' l'app li legge da li'.
   const manualEntries = await readManual();
   const recurringEntries = await readRecurring();
+  const noticePlaces = (await readJson(fileURLToPath(new URL('../data/luoghi-avvisi.json', import.meta.url))))?.luoghi ?? {};
   const italianToday = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
   const previousTransport = await readJson(path.join(DATA_DIR, 'transport.json'));
   const withManual = (data) => {
     for (const message of keepBrokenLines(data, previousTransport)) console.log(`  ${message}`);
-    for (const message of applyManualNotices(data, manualEntries, italianToday)) console.log(`  avviso manuale ${message}`);
+    for (const message of applyManualNotices(data, manualEntries, italianToday, noticePlaces)) console.log(`  avviso manuale ${message}`);
     for (const message of applyRecurringSkips(data, recurringEntries)) console.log(`  soppressione ricorrente ${message}`);
   };
   const transportResult = await refresh('transport', scrapeTransport, validateTransport, enrichTransport, withManual);
