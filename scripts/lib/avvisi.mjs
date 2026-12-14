@@ -31,26 +31,43 @@ const hhmm = (hours, minutes) => {
   return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
 };
 
-export function noticeTimes(text) {
+const TIME_FROM = /\b(?:dalle|a partire dalle)\s+(?:ore\s+)?(\d{1,2})(?:[:.,](\d{2}))?(?![\d/-]|\.\d)/g;
+const TIME_TO = /^\s*(?:e\s+)?(?:fino\s+)?alle\s+(?:ore\s+)?(\d{1,2})(?:[:.,](\d{2}))?(?![\d/-]|\.\d)/;
+
+// "dalle 22:00 alle 05:00" passa la mezzanotte; "dalle ore 8.31 alle ore 8.16" invece e' un orario di
+// partenza spostato (bus sostitutivo FAL anticipato di 15 minuti), non una fascia dell'avviso.
+const overnight = (start, end) => start >= '18:00' && end <= '08:00';
+
+function timeRanges(text) {
+  const ranges = [];
   const source = fold(text);
-  const from = /\b(?:dalle|a partire dalle)\s+(?:ore\s+)?(\d{1,2})(?:[:.,](\d{2}))?(?![\d./-])/.exec(source);
-  if (!from) return { from: null, to: null };
-  const rest = source.slice(from.index + from[0].length, from.index + from[0].length + 40);
-  const to = /^\s*(?:e\s+)?(?:fino\s+)?alle\s+(?:ore\s+)?(\d{1,2})(?:[:.,](\d{2}))?(?![\d./-])/.exec(rest);
-  return { from: hhmm(from[1], from[2]), to: to ? hhmm(to[1], to[2]) : null };
+  for (const from of source.matchAll(TIME_FROM)) {
+    const rest = source.slice(from.index + from[0].length, from.index + from[0].length + 40);
+    const to = TIME_TO.exec(rest);
+    const start = hhmm(from[1], from[2]);
+    const end = to ? hhmm(to[1], to[2]) : null;
+    if (!start) continue;
+    ranges.push({ start, end, inverted: !!end && end <= start && !overnight(start, end) });
+  }
+  return ranges;
+}
+
+/** Il testo ha un "dalle ... alle ..." che finisce prima di cominciare (non e' una fascia oraria)? */
+export const hasInvertedTimes = (text) => timeRanges(text).some((range) => range.inverted);
+
+export function noticeTimes(text) {
+  const [first] = noticeWindows(text);
+  return first ? { from: first.start, to: first.end } : { from: null, to: null };
 }
 
 // Tutte le fasce orarie ("dalle 09:00 alle 13:00 e dalle 14:30 alle 17:30"). L'app vecchia legge solo
 // noticeStart/noticeEnd (la prima fascia); quella nuova legge noticeWindows quando ce n'e' piu' d'una.
+// Gli intervalli rovesciati si scartano interi (anche l'inizio).
 export function noticeWindows(text) {
   const windows = [];
-  const source = fold(text);
-  for (const from of source.matchAll(/\b(?:dalle|a partire dalle)\s+(?:ore\s+)?(\d{1,2})(?:[:.,](\d{2}))?(?![\d./-])/g)) {
-    const rest = source.slice(from.index + from[0].length, from.index + from[0].length + 40);
-    const to = /^\s*(?:e\s+)?(?:fino\s+)?alle\s+(?:ore\s+)?(\d{1,2})(?:[:.,](\d{2}))?(?![\d./-])/.exec(rest);
-    const start = hhmm(from[1], from[2]);
-    const end = to ? hhmm(to[1], to[2]) : null;
-    if (start && !windows.some((w) => w.start === start && w.end === end)) windows.push({ start, end });
+  for (const { start, end, inverted } of timeRanges(text)) {
+    if (inverted) continue;
+    if (!windows.some((w) => w.start === start && w.end === end)) windows.push({ start, end });
   }
   return windows;
 }
@@ -99,17 +116,41 @@ export function lineSection(text, lineName, lineNames = []) {
     .join(' ');
 }
 
-/** "verrà effettuata un'unica fermata presso il BAR CASABLANCA" -> "Bar Casablanca". */
+// Dopo il nome del posto spesso c'e' l'indirizzo: "presso il Bar Casablanca, in Corso Di Vittorio 230".
+const PLACE_TAIL =
+  /\s*,.*$|\s+(?:in|di|su|sito\s+in|situato\s+in|ubicat\w\s+in)\s+(?:via|viale|v\.le|piazza|p\.zza|piazzale|piazzetta|corso|c\.so|largo|vico|vicolo|contrada|c\.da|strada|località|localita)\b.*$|\s+\(.*$/i;
+
+/** "verrà effettuata un'unica fermata presso il BAR CASABLANCA, in Corso..." -> "Bar Casablanca". */
 export function noticeOnlyAt(text) {
   const match =
-    /\bunic[ao]\s+fermat[ae]\s+(?:presso|in|a|al|alla|allo|davanti\s+al(?:la)?)\s+(?:(?:il|lo|la|i|gli|le)\s+|l['’]\s*)?([^.;:\n]{3,50}?)\s*(?:[.;:\n]|\s-\s|$)/i.exec(
+    /\bunic[ao]\s+fermat[ae]\s+(?:presso|in|a|al|alla|allo|davanti\s+al(?:la)?)\s+(?:(?:il|lo|la|i|gli|le)\s+|l['’]\s*)?([^.;:\n]{3,80}?)\s*(?:[.;:\n]|\s-\s|$)/i.exec(
       String(text ?? '')
     );
   if (!match) return null;
-  const place = match[1].trim();
+  const place = match[1].replace(PLACE_TAIL, '').trim();
+  if (place.length < 3) return null;
   return place === place.toUpperCase()
     ? place.toLowerCase().replace(/(^|[\s'’(-])(\p{L})/gu, (_, before, letter) => before + letter.toUpperCase())
     : place;
+}
+
+/**
+ * Il luogo noto (chiave = nome in minuscolo) per il nome letto nell'avviso. Tollera quello che segue il
+ * nome: "Bar Casablanca, in Corso Di Vittorio 230" e "Bar Casablanca Corso Di Vittorio" sono "bar casablanca".
+ */
+export function knownPlace(places, name) {
+  if (!name || !places) return null;
+  const wanted = plain(name);
+  if (!wanted) return null;
+  const exact = places[String(name).toLowerCase()];
+  if (exact) return exact;
+  let best = null;
+  for (const [key, place] of Object.entries(places)) {
+    const known = plain(key);
+    if (known.length < 3 || !(wanted === known || wanted.startsWith(`${known} `))) continue;
+    if (!best || known.length > best.length) best = { length: known.length, place };
+  }
+  return best?.place ?? null;
 }
 
 /** Fermate della linea in un altro comune, dal nome ("GRAVINA | Via Bari", "GRAVINA - Piazza Scacchi"). */

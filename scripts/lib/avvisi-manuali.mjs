@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { slugify } from './slug.mjs';
-import { noticeOnlyAt, noticeStops, noticeTimes, noticeWindows, stopsInTown } from './avvisi.mjs';
+import { knownPlace, noticeOnlyAt, noticeStops, noticeTimes, noticeWindows, stopsInTown } from './avvisi.mjs';
 import { listedDays, parseItalianDateRange } from './dates-it.mjs';
 
 // Avvisi scritti a mano in scripts/data/avvisi-manuali.json. Ogni giro li unisce a quelli
@@ -222,7 +222,7 @@ export function applyManualNotices(transport, entries, today, places = {}) {
     const busy = !!line.noticeUrl && (line.noticeUntil ?? line.noticeFrom ?? today) >= today;
     const text = `${entry.titolo}. ${entry.testo}`;
     let range = parseItalianDateRange(text, new Date(`${today}T12:00:00`));
-    const days = listedDays(text);
+    const days = listedDays(text, new Date(`${today}T12:00:00`));
     const weekly = weeklyDays(entry);
     let occurrence = null;
     if (weekly.length) {
@@ -238,7 +238,7 @@ export function applyManualNotices(transport, entries, today, places = {}) {
     // L'unica fermata si cerca solo nel testo: dal titolo "Unica fermata a Gravina il 18 dicembre" usciva
     // il luogo "Gravina il 18 dicembre". Se il posto e' fra i luoghi noti, prende posizione e comune.
     const onlyAt = noticeOnlyAt(entry.testo);
-    const place = onlyAt ? places[onlyAt.toLowerCase()] : null;
+    const place = onlyAt ? knownPlace(places, onlyAt) : null;
     const skipped = noticeStops(text, line.stops, '', []);
     const notice = {
       // L'app notifica un avviso una volta sola per indirizzo: con il giorno nell'indirizzo un avviso

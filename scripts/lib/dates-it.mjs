@@ -126,12 +126,43 @@ export function parseItalianDateRange(text, reference = new Date()) {
   return null;
 }
 
-// Giorni elencati uno per uno ("il giorno 23.10.26 e il giorno 27.10.26"): non sono un intervallo,
-// i giorni in mezzo non sono interessati. Restituisce i giorni in ordine, o [] se c'e' un "dal ... al".
-export function listedDays(text) {
+// Giorni con il nome del mese elencati in fila: "5, 12, 19 dicembre 2026 e 2 gennaio 2027", "5 – 12 – 19 dicembre".
+const LIST_SEP = String.raw`(?:\s*,\s*|\s+e\s+|\s*[–—-]\s*)`;
+const DAY_GROUP = String.raw`\d{1,2}°?(?:${LIST_SEP}\d{1,2}°?)*\s+(?:${MONTH_NAMES})(?:\s+20\d{2})?\b`;
+const DAY_LIST_RE = new RegExp(String.raw`(?<![\p{L}\d])${DAY_GROUP}(?:${LIST_SEP}${DAY_GROUP})*`, 'giu');
+const DAY_GROUP_RE = new RegExp(String.raw`((?:\d{1,2}°?${LIST_SEP}?)+?)\s+(${MONTH_NAMES})(?:\s+(20\d{2}))?\b`, 'giu');
+
+function namedDays(source, reference) {
+  const days = new Set();
+  for (const list of source.matchAll(DAY_LIST_RE)) {
+    if (STREET_BEFORE.test(source.slice(0, list.index))) continue;
+    const groups = [...list[0].matchAll(DAY_GROUP_RE)];
+    const found = [];
+    groups.forEach((group, i) => {
+      const month = monthOf(group[2]);
+      // Un gruppo senza anno prende quello del gruppo dopo ("5, 12 dicembre e 2 gennaio 2027" -> dicembre 2026).
+      let year = group[3] ? Number(group[3]) : null;
+      if (year == null) {
+        const later = groups.slice(i + 1).find((other) => other[3]);
+        if (later) year = monthOf(later[2]) < month ? Number(later[3]) - 1 : Number(later[3]);
+      }
+      for (const day of group[1].match(/\d{1,2}/g) ?? []) {
+        const at = iso(year ?? resolveYear(month, Number(day), reference), month, Number(day));
+        if (at) found.push(at);
+      }
+    });
+    if (found.length > 1) for (const day of found) days.add(day);
+  }
+  return days;
+}
+
+// Giorni elencati uno per uno ("il giorno 23.10.26 e il giorno 27.10.26", "5, 12, 19 dicembre e 2 gennaio
+// 2027"): non sono un intervallo, i giorni in mezzo non sono interessati. Restituisce i giorni in ordine,
+// o [] se c'e' un "dal ... al".
+export function listedDays(text, reference = new Date()) {
   const source = String(text ?? '');
   if (NUM_RANGE_RE.test(source)) return [];
-  const days = new Set();
+  const days = CROSS_RE.test(source) || RANGE_RE.test(source) ? new Set() : namedDays(source, reference);
   for (const match of source.matchAll(new RegExp(String.raw`(?<!\d)${NUM}`, 'g'))) {
     const day = iso(fullYear(match[3]), Number(match[2]), Number(match[1]));
     if (day) days.add(day);

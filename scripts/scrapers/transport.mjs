@@ -10,7 +10,7 @@ import { fillMissingStopCoordinates } from '../lib/geo.mjs';
 import { validFromUrl } from '../lib/arricchisci.mjs';
 import { slugify, stopKey } from '../lib/slug.mjs';
 import { listedDays, parseItalianDateRange, plausibleDay, publishedOn } from '../lib/dates-it.mjs';
-import { mentionsLine, noticeOnlyAt, noticeStops, noticeTimes, noticeWindows, stopsInTown } from '../lib/avvisi.mjs';
+import { knownPlace, mentionsLine, noticeOnlyAt, noticeStops, noticeTimes, noticeWindows, stopsInTown } from '../lib/avvisi.mjs';
 
 const HOME_URL = 'https://marinobusurbano.it/';
 const REGIONAL_FILE = fileURLToPath(new URL('../data/linee-regionali.json', import.meta.url));
@@ -444,7 +444,7 @@ function noticeFields(url, text, stops, lineName, lineNames, places) {
   let range = parseItalianDateRange(text, published ?? new Date()) ?? parseItalianDateRange(fileName(url), published ?? new Date());
   // Piu' giorni separati: l'app conosce un solo intervallo, quindi si pubblica il prossimo giorno
   // interessato (o l'ultimo, se sono tutti passati). L'aggiornamento successivo passa al giorno dopo.
-  const days = listedDays(text);
+  const days = listedDays(text, published ?? new Date());
   if (days.length > 1) {
     const next = days.find((day) => day >= today()) ?? days[days.length - 1];
     range = { start: next, end: next };
@@ -453,7 +453,7 @@ function noticeFields(url, text, stops, lineName, lineNames, places) {
   const windows = noticeWindows(text);
   // "Un'unica fermata presso il Bar Casablanca": se il posto e' noto, salta le fermate della linea nel suo comune.
   const onlyAt = noticeOnlyAt(text);
-  const place = onlyAt ? places[onlyAt.toLowerCase()] : null;
+  const place = onlyAt ? knownPlace(places, onlyAt) : null;
   const skipped = noticeStops(text, stops, lineName, lineNames);
   return {
     noticeUrl: url,

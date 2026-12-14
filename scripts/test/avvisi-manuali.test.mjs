@@ -50,3 +50,13 @@ test("se l'unica fermata e' solo nel titolo, nessun luogo inventato", () => {
   applyManualNotices(transport, [{ ...voce, testo: 'Il 18.12.2026 la Linea Melfi cambia le fermate a Gravina.' }], '2026-12-14');
   assert.equal(transport.lines[0].noticeOnlyAt, null);
 });
+
+test("unica fermata con l'indirizzo dopo il nome: si riconosce il luogo noto", () => {
+  const transport = melfi();
+  const testo = voce.testo.replace('Bar Casablanca.', 'Bar Casablanca, in Corso Di Vittorio 230.');
+  applyManualNotices(transport, [{ ...voce, testo }], '2026-12-14', luoghi);
+  const [line] = transport.lines;
+  assert.equal(line.noticeOnlyAt.name, 'Bar Casablanca');
+  assert.equal(line.noticeOnlyAt.lat, 40.8276);
+  assert.deepEqual(line.noticeStops, ['stop-gravina-via-bari', 'stop-gravina-piazza-scacchi']);
+});
