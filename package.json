@@ -6,7 +6,9 @@
   "scripts": {
     "aggiorna": "node scripts/aggiorna.mjs",
     "scarica": "node scripts/aggiorna.mjs --solo-scarica",
-    "controlla": "node scripts/aggiorna.mjs --solo-controllo"
+    "controlla": "node scripts/aggiorna.mjs --solo-controllo",
+    "test": "node --test \"scripts/test/*.test.mjs\"",
+    "backend": "node scripts/backend-avvisi.mjs"
   },
   "dependencies": {
     "cheerio": "^1.2.0",

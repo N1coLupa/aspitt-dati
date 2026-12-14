@@ -412,7 +412,7 @@ function readingOrder(items) {
 
 // Testo di ogni pagina di un avviso: anche quello scritto nei campi modulo del PDF, che pdfjs
 // non restituisce come testo normale. Ogni pagina e' un avviso a se', con le sue date e linee.
-function readNoticePages(url) {
+export function readNoticePages(url) {
   if (!noticePages.has(url)) {
     noticePages.set(
       url,

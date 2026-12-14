@@ -45,3 +45,15 @@ testo intero. Dal testo si ricavano giorno, orari e fermate soppresse, quindi co
 Una linea mostra un avviso alla volta: se l'operatore ne ha già uno valido sulla stessa linea, nell'app resta
 quello dell'operatore. Gli avvisi **senza linea** restano solo in `alerts.json`: l'app attuale non li mostra.
 Il registro di **Aggiorna dati** dice per ogni avviso manuale come è finito nell'app.
+
+## Backend di aspitt.it (in preparazione)
+
+Il worker di aspitt.it ha un database D1 e cerca da solo gli avvisi nuovi ogni 5 minuti (guida completa in
+`sito/BACKEND.md` nel repository dell'app). I PDF non li puo' leggere: lo fa il workflow
+**Leggi avvisi per il backend** (`scripts/backend-avvisi.mjs`, ogni 10 minuti), che manda al worker il testo
+dei PDF e le linee con le fermate. Senza i secret `ASPITT_ACCESS_ID` e `ASPITT_ACCESS_SECRET` (service token
+di Cloudflare Access) il workflow termina subito senza fare nulla. Finche' il backend non e' attivo, gli avvisi
+dell'app continuano ad arrivare solo da qui (`transport.json` firmato).
+
+L'unica fermata di un avviso manuale ("un'unica fermata presso il Bar Casablanca") si cerca solo nel testo,
+non nel titolo; se il posto e' in `scripts/data/luoghi-avvisi.json` prende posizione e comune. Prove: `npm test`.

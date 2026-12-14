@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { slugify } from './slug.mjs';
-import { noticeOnlyAt, noticeStops, noticeTimes, noticeWindows } from './avvisi.mjs';
+import { noticeOnlyAt, noticeStops, noticeTimes, noticeWindows, stopsInTown } from './avvisi.mjs';
 import { listedDays, parseItalianDateRange } from './dates-it.mjs';
 
 // Avvisi scritti a mano in scripts/data/avvisi-manuali.json. Ogni giro li unisce a quelli
@@ -184,10 +184,11 @@ export function manualAlerts(entries, existing, transport, previous, today, now 
  * legge avvisi, banner in Home e notifiche (alerts.json l'app non lo scarica). Giorno, orari e fermate
  * soppresse si ricavano dal testo come per gli avvisi dell'operatore ("il 22.11.2026 dalle 11:30 alle 17:00
  * saranno soppresse le fermate da via IV Novembre a via Bari 150"). Un avviso settimanale ("ogni sabato") va
- * nell'app come avviso del prossimo sabato. Si puo' rifare a ogni giro: prima
+ * nell'app come avviso del prossimo sabato. `places` sono i luoghi di scripts/data/luoghi-avvisi.json
+ * (per l'unica fermata in un posto che non e' una fermata). Si puo' rifare a ogni giro: prima
  * toglie quelli del giro precedente. Se la linea ha gia' un avviso valido, questo si aggiunge agli altri (moreNotices).
  */
-export function applyManualNotices(transport, entries, today) {
+export function applyManualNotices(transport, entries, today, places = {}) {
   const log = [];
   const lines = transport?.lines ?? [];
   for (const line of lines) {
@@ -234,7 +235,11 @@ export function applyManualNotices(transport, entries, today) {
     }
     const times = noticeTimes(text);
     const windows = noticeWindows(text);
-    const onlyAt = noticeOnlyAt(text);
+    // L'unica fermata si cerca solo nel testo: dal titolo "Unica fermata a Gravina il 18 dicembre" usciva
+    // il luogo "Gravina il 18 dicembre". Se il posto e' fra i luoghi noti, prende posizione e comune.
+    const onlyAt = noticeOnlyAt(entry.testo);
+    const place = onlyAt ? places[onlyAt.toLowerCase()] : null;
+    const skipped = noticeStops(text, line.stops, '', []);
     const notice = {
       // L'app notifica un avviso una volta sola per indirizzo: con il giorno nell'indirizzo un avviso
       // settimanale torna a notificare ogni settimana (la pagina su aspitt.it ignora il "?giorno=").
@@ -244,8 +249,10 @@ export function applyManualNotices(transport, entries, today) {
       noticeStart: times.from,
       noticeEnd: times.to,
       noticeWindows: windows.length > 1 ? windows : null,
-      noticeStops: noticeStops(text, line.stops, '', []),
-      noticeOnlyAt: onlyAt ? { name: onlyAt, address: null, lat: null, lon: null } : null,
+      noticeStops: skipped.length || !place?.comune ? skipped : stopsInTown(line.stops, place.comune),
+      noticeOnlyAt: onlyAt
+        ? { name: place?.nome ?? onlyAt, address: place?.indirizzo ?? null, lat: place?.lat ?? null, lon: place?.lon ?? null }
+        : null,
       noticeText: String(entry.testo).trim().slice(0, 1200),
     };
     if (busy) line.moreNotices = [...(line.moreNotices ?? []), notice];
