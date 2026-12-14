@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:34:53.495Z",
+  "generatedAt": "2026-12-14T09:58:46.230Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -297,6 +297,24 @@
       ],
       "annual": true,
       "dated": true
+    },
+    {
+      "id": "life-antica-tipografia-portoghese-michele-emiliano-presenta-il-su",
+      "title": "Antica Tipografia Portoghese: Michele Emiliano presenta il suo libro",
+      "url": "https://www.altamuralife.it/eventi/antica-tipografia-portoghese-michele-emiliano-presenta-il-suo-libro/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "venue": null,
+      "summary": "Oggi",
+      "tags": [],
+      "categories": [
+        "cultura"
+      ],
+      "dated": false
     }
   ]
 }

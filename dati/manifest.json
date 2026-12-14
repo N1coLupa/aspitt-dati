@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-14T01:55:10.650Z",
+  "checkedAt": "2026-12-14T09:59:32.544Z",
   "files": {
     "transport": {
       "generatedAt": "2026-12-11T11:33:11.199Z",
@@ -8,9 +8,9 @@
       "sha256": "ed7c435e0fe98aa188d8a00509e264a71bac6be20afe2cedcb8d7ca9478b18fc"
     },
     "events": {
-      "generatedAt": "2026-12-13T08:34:53.495Z",
-      "bytes": 9781,
-      "sha256": "0971e854ff90878039c03c19b1b16eeeddfaf2569431138202d70da04acdc0f1"
+      "generatedAt": "2026-12-14T09:58:46.230Z",
+      "bytes": 10399,
+      "sha256": "8b68c36cc288edfa6c78f593884573de45094e7a8c8ab3417d0d3cae04db209d"
     },
     "places": {
       "generatedAt": "2026-12-04T20:44:37.349Z",
@@ -38,6 +38,6 @@
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-14T01:55:22.548Z",
+  "signedAt": "2026-12-14T09:59:45.383Z",
   "keyId": "5VTN2Etz"
 }
