@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:58:46.230Z",
+  "generatedAt": "2026-12-14T20:50:48.162Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -57,6 +57,24 @@
       "startTime": null,
       "venue": null,
       "summary": "Fino al 19 dicembre",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": true
+    },
+    {
+      "id": "life-ad-altamura-torna-o-presepio-il-presepe-vivente-napoletano",
+      "title": "Ad Altamura torna O’Presepio, il Presepe Vivente Napoletano",
+      "url": "https://www.altamuralife.it/eventi/ad-altamura-torna-o-presepio-il-presepe-vivente-napoletano/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "startTime": null,
+      "venue": null,
+      "summary": "Da sabato 19 dicembre",
       "tags": [],
       "categories": [
         "eventi"

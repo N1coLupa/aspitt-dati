@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:19:01.692Z",
+  "generatedAt": "2026-12-14T15:21:19.902Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -63483,24 +63483,7 @@
         "lon": 16.42213
       },
       "noticeText": "Si comunica che dalle 13:00 alle 23:00 del 18/12/26 a Gravina in Puglia su LINEA MELFI sarà effettuata un'unica fermata presso il BAR CASABLANCA",
-      "moreNotices": [
-        {
-          "noticeUrl": "https://aspitt.it/avvisi/manuale-unica-fermata-a-gravina-il-18-dicembre-3423fed5/",
-          "noticeFrom": "2026-12-18",
-          "noticeUntil": "2026-12-18",
-          "noticeStart": "13:00",
-          "noticeEnd": "23:00",
-          "noticeWindows": null,
-          "noticeStops": [],
-          "noticeOnlyAt": {
-            "name": "Gravina il 18 dicembre",
-            "address": null,
-            "lat": null,
-            "lon": null
-          },
-          "noticeText": "Il 18.12.2026 dalle 13:00 alle 23:00, a Gravina in Puglia la Linea Melfi farà un’unica fermata presso il Bar Casablanca."
-        }
-      ],
+      "moreNotices": null,
       "school": false,
       "validFrom": null,
       "extraurban": true,
