@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:21:19.902Z",
+  "generatedAt": "2026-12-15T16:00:13.140Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -76520,7 +76520,7 @@
   "fares": [
     {
       "label": "Tariffario Trasporto Urbano",
-      "url": "https://marinobusurbano.it/wp-content/uploads/2026/05/MarinoBus_Urbano_Tariffario-trasporto-Urbano__07-05-2026.pdf"
+      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Tariffario-trasporto-Urbano__versione-vecchia-nomi-linee_separato.pdf"
     },
     {
       "label": "Tariffario Trasporto Extra-Urbano",
