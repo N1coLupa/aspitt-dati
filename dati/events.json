@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:00:26.306Z",
+  "generatedAt": "2026-12-16T23:03:08.449Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -44,6 +44,16 @@
       ],
       "categories": [
         "cultura"
+      ],
+      "alsoOn": [
+        {
+          "source": "AltamuraLife",
+          "url": "https://www.altamuralife.it/eventi/un-magico-natale-programma-dal-6-dicembre-al-6-gennaio-2027-e-magica-casa-degli-elfi/"
+        },
+        {
+          "source": "AltamuraLife",
+          "url": "https://www.altamuralife.it/eventi/un-magico-natale-programma-dal-17-al-20-dicembre-2026/"
+        }
       ],
       "dated": true
     },
@@ -335,6 +345,24 @@
       ],
       "annual": true,
       "dated": true
+    },
+    {
+      "id": "life-mercadante-memoria-in-musica-serata-dedicata-al-compositore-",
+      "title": "Mercadante: Memoria in musica, serata dedicata al compositore altamurano",
+      "url": "https://www.altamuralife.it/eventi/mercadante-memoria-in-musica-serata-dedicata-al-compositore-altamurano/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "venue": null,
+      "summary": "Oggi",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
+      "dated": false
     }
   ]
 }
