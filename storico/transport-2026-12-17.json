@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:00:13.140Z",
+  "generatedAt": "2026-12-17T10:57:13.692Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -6553,9 +6553,9 @@
       "name": "Ospedale 2",
       "color": "#efd912",
       "route": "Via Gravina - Stazione - Parco San Giuliano - Hub Via Santeramo - Ospedale",
-      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/06/MarinoBus_Urbano_Orari_Ospedale-2-12-06-2026.pdf",
+      "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Ospedale-2-17-12-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1X8CgsGjLXSvHJdo3MMPM6O0cBxccziI&ll=40.82854639301995%2C16.519101299999974&z=14",
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-partita-calcio-venerdi-18.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-ospedale-fermata-bus",
@@ -13386,17 +13386,22 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
-      "noticeStart": null,
-      "noticeEnd": null,
+      "noticeFrom": "2026-12-18",
+      "noticeUntil": "2026-12-18",
+      "noticeStart": "17:30",
+      "noticeEnd": "22:00",
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-iv-novembre-ang-via-ii-giugno",
+        "stop-via-mura-megalitiche-fronte-stadio",
+        "stop-via-bari-ang-via-vincenzo-russo-parcheggio-pubblico",
+        "stop-via-bari-150"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che il giorno 18.12.26 dalle 17:30 alle 22:00 le seguenti fermate saranno SOPPRESSE. - LINEA OSPEDALE 2: da via IV Novembre ang. via II Giugno a via Bari 150 - LINEA JESCE: via Mura Megalitiche Stadio e Stazione via XXIV Maggio",
       "moreNotices": null,
       "school": false,
-      "validFrom": "2026-06-12",
+      "validFrom": "2026-12-17",
       "extraurban": false,
       "extraShapes": []
     },
@@ -46339,7 +46344,7 @@
       "route": "Altamura - Zona Industriale Jesce",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": null,
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-partita-calcio-venerdi-18.12.26.pdf",
       "stops": [
         {
           "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
@@ -49543,14 +49548,17 @@
         "52 fermate senza coordinate"
       ],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
-      "noticeStart": null,
-      "noticeEnd": null,
+      "noticeFrom": "2026-12-18",
+      "noticeUntil": "2026-12-18",
+      "noticeStart": "17:30",
+      "noticeEnd": "22:00",
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-mura-megalitiche",
+        "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal"
+      ],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Si comunica che il giorno 18.12.26 dalle 17:30 alle 22:00 le seguenti fermate saranno SOPPRESSE. - LINEA OSPEDALE 2: da via IV Novembre ang. via II Giugno a via Bari 150 - LINEA JESCE: via Mura Megalitiche Stadio e Stazione via XXIV Maggio",
       "moreNotices": null,
       "school": false,
       "validFrom": null,
