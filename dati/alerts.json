@@ -1,4 +1,14 @@
 {
-  "generatedAt": "2026-12-11T10:15:02.531Z",
-  "alerts": []
+  "generatedAt": "2026-12-17T10:57:29.829Z",
+  "alerts": [
+    {
+      "id": "orari-ospedale-2-2026-12-17",
+      "severity": "warning",
+      "lineId": "ospedale-2",
+      "title": "Orari aggiornati: Ospedale 2",
+      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
+      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Ospedale-2-17-12-2026.pdf",
+      "createdAt": "2026-12-17T10:57:29.828Z"
+    }
+  ]
 }
