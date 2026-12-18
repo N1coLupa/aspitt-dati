@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:29:08.202Z",
+  "generatedAt": "2026-12-18T17:43:08.085Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -104,6 +104,26 @@
       "tags": [],
       "categories": [
         "eventi"
+      ],
+      "dated": true
+    },
+    {
+      "id": "tacco-murgia-vinile-fiera-del-disco",
+      "title": "Murgia Vinile – Fiera del Disco",
+      "url": "https://iltaccodibacco.it/puglia/eventi/341314.html",
+      "source": "Il Tacco di Bacco",
+      "sourceUrl": "https://iltaccodibacco.it/altamura/",
+      "publishedAt": null,
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "startTime": null,
+      "venue": "Atrio Liceo Classico Cagnazzi",
+      "summary": "La 13ª edizione di Murgia Vinile – Fiera del Disco si terrà domenica 20 dicembre 2026 ad Altamura, presso il Liceo Cagnazzi.",
+      "tags": [],
+      "categories": [
+        "trekking",
+        "cultura",
+        "esperienze"
       ],
       "dated": true
     },
