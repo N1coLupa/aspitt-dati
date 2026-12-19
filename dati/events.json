@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:50:23.436Z",
+  "generatedAt": "2026-12-19T23:00:38.772Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -54,24 +54,6 @@
       "dated": true
     },
     {
-      "id": "life-inverno-tipografico-incontri-e-libri-nell-antica-tipografia-",
-      "title": "Inverno Tipografico: incontri e libri nell’Antica Tipografia Portoghese",
-      "url": "https://www.altamuralife.it/eventi/inverno-tipografico-incontri-e-libri-nell-antica-tipografia-portoghese/",
-      "source": "AltamuraLife",
-      "sourceUrl": "https://www.altamuralife.it/",
-      "publishedAt": null,
-      "startDate": null,
-      "endDate": "2026-12-19",
-      "startTime": null,
-      "venue": null,
-      "summary": "Fino al 19 dicembre",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
-      "dated": true
-    },
-    {
       "id": "tacco-murgia-vinile-fiera-del-disco",
       "title": "Murgia Vinile – Fiera del Disco",
       "url": "https://iltaccodibacco.it/puglia/eventi/341314.html",
@@ -110,6 +92,24 @@
         "eventi"
       ],
       "annual": true,
+      "dated": true
+    },
+    {
+      "id": "life-ad-altamura-torna-o-presepio-il-presepe-vivente-napoletano",
+      "title": "Ad Altamura torna O’Presepio, il Presepe Vivente Napoletano",
+      "url": "https://www.altamuralife.it/eventi/ad-altamura-torna-o-presepio-il-presepe-vivente-napoletano/",
+      "source": "AltamuraLife",
+      "sourceUrl": "https://www.altamuralife.it/",
+      "publishedAt": null,
+      "startDate": null,
+      "endDate": "2027-01-05",
+      "startTime": null,
+      "venue": null,
+      "summary": "Fino al 5 gennaio",
+      "tags": [],
+      "categories": [
+        "eventi"
+      ],
       "dated": true
     },
     {
@@ -325,24 +325,6 @@
       ],
       "annual": true,
       "dated": true
-    },
-    {
-      "id": "life-ad-altamura-torna-o-presepio-il-presepe-vivente-napoletano",
-      "title": "Ad Altamura torna O’Presepio, il Presepe Vivente Napoletano",
-      "url": "https://www.altamuralife.it/eventi/ad-altamura-torna-o-presepio-il-presepe-vivente-napoletano/",
-      "source": "AltamuraLife",
-      "sourceUrl": "https://www.altamuralife.it/",
-      "publishedAt": null,
-      "startDate": null,
-      "endDate": null,
-      "startTime": null,
-      "venue": null,
-      "summary": "Oggi",
-      "tags": [],
-      "categories": [
-        "eventi"
-      ],
-      "dated": false
     }
   ]
 }
