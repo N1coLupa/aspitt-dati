@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:00:38.772Z",
+  "generatedAt": "2026-12-20T15:41:32.068Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -70,6 +70,12 @@
         "trekking",
         "cultura",
         "esperienze"
+      ],
+      "alsoOn": [
+        {
+          "source": "AltamuraLife",
+          "url": "https://www.altamuralife.it/eventi/murgia-vinile-la-fiera-del-disco/"
+        }
       ],
       "dated": true
     },
