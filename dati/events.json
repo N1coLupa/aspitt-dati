@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:33:00.368Z",
+  "generatedAt": "2026-12-21T01:14:04.329Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -54,25 +54,6 @@
           "source": "AltamuraLife",
           "url": "https://www.altamuralife.it/eventi/un-magico-natale-programma-dal-18-al-20-dicembre-2026/"
         }
-      ],
-      "dated": true
-    },
-    {
-      "id": "life-murgia-vinile-la-fiera-del-disco",
-      "title": "Murgia vinile: la fiera del disco",
-      "url": "https://www.altamuralife.it/eventi/murgia-vinile-la-fiera-del-disco/",
-      "source": "AltamuraLife",
-      "sourceUrl": "https://www.altamuralife.it/",
-      "publishedAt": null,
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "startTime": null,
-      "venue": null,
-      "summary": "domenica 20 dicembre",
-      "tags": [],
-      "categories": [
-        "trekking",
-        "esperienze"
       ],
       "dated": true
     },
