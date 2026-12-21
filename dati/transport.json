@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:07:26.348Z",
+  "generatedAt": "2026-12-21T11:47:32.537Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -6555,7 +6555,7 @@
       "route": "Via Gravina - Stazione - Parco San Giuliano - Hub Via Santeramo - Ospedale",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Ospedale-2-17-12-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1X8CgsGjLXSvHJdo3MMPM6O0cBxccziI&ll=40.82854639301995%2C16.519101299999974&z=14",
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-partita-calcio-venerdi-18.12.26.pdf",
+      "noticeUrl": null,
       "stops": [
         {
           "stopId": "stop-ospedale-fermata-bus",
@@ -13386,19 +13386,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": "2026-12-18",
-      "noticeUntil": "2026-12-18",
-      "noticeStart": "17:30",
-      "noticeEnd": "22:00",
+      "noticeFrom": null,
+      "noticeUntil": null,
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [
-        "stop-via-iv-novembre-ang-via-ii-giugno",
-        "stop-via-mura-megalitiche-fronte-stadio",
-        "stop-via-bari-ang-via-vincenzo-russo-parcheggio-pubblico",
-        "stop-via-bari-150"
-      ],
+      "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": "Si comunica che il giorno 18.12.26 dalle 17:30 alle 22:00 le seguenti fermate saranno SOPPRESSE. - LINEA OSPEDALE 2: da via IV Novembre ang. via II Giugno a via Bari 150 - LINEA JESCE: via Mura Megalitiche Stadio e Stazione via XXIV Maggio",
+      "noticeText": null,
       "moreNotices": null,
       "school": false,
       "validFrom": "2026-12-17",
@@ -46360,7 +46355,7 @@
       "route": "Altamura - Zona Industriale Jesce",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-partita-calcio-venerdi-18.12.26.pdf",
+      "noticeUrl": null,
       "stops": [
         {
           "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
@@ -49564,17 +49559,14 @@
         "52 fermate senza coordinate"
       ],
       "timetableFile": null,
-      "noticeFrom": "2026-12-18",
-      "noticeUntil": "2026-12-18",
-      "noticeStart": "17:30",
-      "noticeEnd": "22:00",
+      "noticeFrom": null,
+      "noticeUntil": null,
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [
-        "stop-via-mura-megalitiche",
-        "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal"
-      ],
+      "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": "Si comunica che il giorno 18.12.26 dalle 17:30 alle 22:00 le seguenti fermate saranno SOPPRESSE. - LINEA OSPEDALE 2: da via IV Novembre ang. via II Giugno a via Bari 150 - LINEA JESCE: via Mura Megalitiche Stadio e Stazione via XXIV Maggio",
+      "noticeText": null,
       "moreNotices": null,
       "school": false,
       "validFrom": null,
@@ -62577,7 +62569,7 @@
       "route": "Altamura - Gravina - Spinazzola - San Nicola di Melfi (SATA)",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avviso-Linea-Melfi-del-18.12.26.pdf",
+      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/modifica-melfi.pdf#page=1",
       "stops": [
         {
           "stopId": "stop-altamura-deposito-via-carpentino",
@@ -63505,28 +63497,14 @@
         "24 fermate senza coordinate"
       ],
       "timetableFile": null,
-      "noticeFrom": "2026-12-18",
-      "noticeUntil": "2026-12-18",
-      "noticeStart": "13:00",
-      "noticeEnd": "23:00",
+      "noticeFrom": "2027-01-01",
+      "noticeUntil": "2027-01-01",
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [
-        "stop-gravina-via-bari",
-        "stop-gravina-via-tripoli",
-        "stop-gravina-piazza-scacchi",
-        "stop-gravina-piazza-stazione",
-        "stop-gravina-piazza-stazione-2",
-        "stop-gravina-piazza-scacchi-2",
-        "stop-gravina-via-tripoli-2",
-        "stop-gravina-via-bari-2"
-      ],
-      "noticeOnlyAt": {
-        "name": "Bar Casablanca",
-        "address": "Corso Giuseppe Di Vittorio 230, Gravina in Puglia",
-        "lat": 40.8276,
-        "lon": 16.42213
-      },
-      "noticeText": "Si comunica che dalle 13:00 alle 23:00 del 18/12/26 a Gravina in Puglia su LINEA MELFI sarà effettuata un'unica fermata presso il BAR CASABLANCA",
+      "noticeStops": [],
+      "noticeOnlyAt": null,
+      "noticeText": "Si comunica che dal giorno 01/01/2027 a Gravina in Puglia su LINEA MELFI i percorsi verranno MODIFICATI Si prega di verificare la tabella orari aggiornata",
       "moreNotices": null,
       "school": false,
       "validFrom": null,
