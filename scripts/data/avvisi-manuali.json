@@ -7,6 +7,13 @@
       "linea": "ospedale-domenica-e-festivi",
       "fino": "2026-11-22",
       "gravita": "warning"
+    },
+    {
+      "titolo": "Gratis fino al 5 gennaio",
+      "testo": "Dal 23.12.2026 al 05.01.2027 su questa linea si viaggia gratis: non serve il biglietto.",
+      "linea": "linea-ovest",
+      "fino": "2027-01-05",
+      "gravita": "info"
     }
   ]
 }
