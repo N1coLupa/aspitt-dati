@@ -14,6 +14,13 @@
       "linea": "linea-ovest",
       "fino": "2027-01-05",
       "gravita": "info"
+    },
+    {
+      "titolo": "Gratis fino al 5 gennaio",
+      "testo": "Dal 23.12.2026 al 05.01.2027 su questa linea si viaggia gratis: non serve il biglietto.",
+      "linea": "navette-hub",
+      "fino": "2027-01-05",
+      "gravita": "info"
     }
   ]
 }
