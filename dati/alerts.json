@@ -1,4 +1,16 @@
 {
-  "generatedAt": "2026-12-24T11:00:04.831Z",
-  "alerts": []
+  "generatedAt": "2026-12-24T13:11:35.077Z",
+  "alerts": [
+    {
+      "id": "manuale-gratis-fino-al-5-gennaio-693f69bc",
+      "severity": "info",
+      "lineId": "linea-ovest",
+      "lineName": "Linea Ovest",
+      "title": "Gratis fino al 5 gennaio",
+      "body": "Dal 23.12.2026 al 05.01.2027 su questa linea si viaggia gratis: non serve il biglietto.",
+      "createdAt": "2026-12-24T13:11:35.077Z",
+      "validUntil": "2027-01-05",
+      "source": "manuale"
+    }
+  ]
 }
