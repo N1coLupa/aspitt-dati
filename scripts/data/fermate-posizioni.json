@@ -531,6 +531,13 @@
       "dettaglio": "inizio di Viale Martiri (nel PDF \"Via Martiri\", non e' Via Martiri 1799), come \"Viale Martiri, 6\", dopo Piazza Zanardelli: da verificare",
       "controllaVia": false
     },
+    "stop-via-gravina-ang-via-del-melo": {
+      "nome": "Via Gravina ang. Via del Melo",
+      "lat": 40.828093,
+      "lon": 16.539113,
+      "fonte": "stima",
+      "dettaglio": "Via Gravina all'altezza di Via del Melo (OpenStreetMap), fra Via Bresso e Viale Padre Pio: da verificare sul posto"
+    },
     "stop-viale-traiano": {
       "nome": "Viale Traiano",
       "lat": 40.82044,

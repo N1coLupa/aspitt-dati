@@ -1,6 +1,6 @@
 import '../lib/node-compat.mjs';
 
-const TIME_RE = /^(\d{1,2})[:.](\d{2})$/;
+const TIME_RE = /^-?(\d{1,2})[:.](\d{2})$/;
 const SKIP_RE = /^[-\u2013\u2014]$/;
 const CORSA_RE = /CORSA\s*(\d+|UNICA|BIS)/gi;
 
@@ -118,7 +118,7 @@ function parsePage(pageItems, pageNumber) {
 
   const split = [];
   for (const item of items) {
-    const merged = /^(\d{1,3})\s+(\D.*)$/.exec(item.s);
+    const merged = /^(\d{1,3})(?:\s+(?=\D)|(?=\p{Lu}\p{Ll}))(.+)$/u.exec(item.s);
     if (merged && item.x < gridLeft && belowHeader(item)) {
       const numberWidth = (item.w * merged[1].length) / item.s.length;
       split.push(

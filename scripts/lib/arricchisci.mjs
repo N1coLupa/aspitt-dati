@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import { addNoticeNames, correctStops, keepOldStops } from './correzioni.mjs';
 import { civicPositions, loadCivics } from './civici.mjs';
 import { plausibleDay, publishedOn } from './dates-it.mjs';
 import path from 'node:path';
@@ -226,7 +227,10 @@ export async function enrichTransport(transport, notes = []) {
   await applyRoadShapes(transport, path.join(DATA, 'forme-stradali.json'), notes);
   unifyPhysicalStops(transport, { streets: streets.map((street) => street.geometry) }, notes);
   await applyHopRoutes(transport, path.join(DATA, 'tratti-stradali.json'), notes);
+  correctStops(transport);
+  keepOldStops(transport);
   for (const [notice, stops] of noticeRefs) if (notice.noticeStops) notice.noticeStops = [...new Set(stops.map((stop) => stop.stopId))];
+  addNoticeNames(transport);
 
   return transport;
 }

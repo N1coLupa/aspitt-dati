@@ -110,8 +110,13 @@ export function lineSection(text, lineName, lineNames = []) {
   if (!mine.length) return source;
   return mine
     .map((mark) => {
-      const next = marks.find((other) => other.at > mark.at && other.name !== own);
-      return source.slice(mark.at, next ? next.at : undefined);
+      let last = mark;
+      for (const other of marks.filter((item) => item.at > mark.at && item.name !== own)) {
+        const between = source.slice(last.at, other.at).replace(/^linea\s+/, '').replace(bareName(last.name), '').trim();
+        if (between && between !== 'e') return source.slice(mark.at, other.at);
+        last = other;
+      }
+      return source.slice(mark.at);
     })
     .join(' ');
 }
