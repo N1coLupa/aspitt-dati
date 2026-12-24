@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:11:35.077Z",
+  "generatedAt": "2026-12-24T13:13:42.057Z",
   "alerts": [
     {
       "id": "manuale-gratis-fino-al-5-gennaio-693f69bc",
@@ -9,6 +9,17 @@
       "title": "Gratis fino al 5 gennaio",
       "body": "Dal 23.12.2026 al 05.01.2027 su questa linea si viaggia gratis: non serve il biglietto.",
       "createdAt": "2026-12-24T13:11:35.077Z",
+      "validUntil": "2027-01-05",
+      "source": "manuale"
+    },
+    {
+      "id": "manuale-gratis-fino-al-5-gennaio-b5c881e1",
+      "severity": "info",
+      "lineId": "navette-hub",
+      "lineName": "Navette HUB",
+      "title": "Gratis fino al 5 gennaio",
+      "body": "Dal 23.12.2026 al 05.01.2027 su questa linea si viaggia gratis: non serve il biglietto.",
+      "createdAt": "2026-12-24T13:13:42.056Z",
       "validUntil": "2027-01-05",
       "source": "manuale"
     }

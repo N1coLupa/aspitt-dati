@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:59:32.503Z",
+  "generatedAt": "2026-12-24T13:11:18.576Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -20297,7 +20297,7 @@
       "route": "Stazione - Trentacapilli - P.zza Zanardelli",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/09/MarinoBus_Urbano_Orari_Linea-Ovest-28-09-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1XtBpsAD3wEXY92VL6ri3CBbmFMhv3Vc&ll=40.82546210811353%2C16.54774995000003&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://aspitt.it/avvisi/manuale-gratis-fino-al-5-gennaio-693f69bc/",
       "stops": [
         {
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
@@ -24827,14 +24827,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-23",
+      "noticeUntil": "2027-01-05",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Dal 23.12.2026 al 05.01.2027 su questa linea si viaggia gratis: non serve il biglietto.",
       "moreNotices": null,
       "school": false,
       "validFrom": "2026-09-28",

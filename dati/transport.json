@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:11:18.576Z",
+  "generatedAt": "2026-12-24T13:13:26.875Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -24848,7 +24848,7 @@
       "route": "Piazza Unità d'Italia - Stazione - Piazza Zanardelli - Hub Via Santeramo",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Navette-Hub-25-11-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1Ic7q62Ftd9wkxdl8fCyppRBnIBO9dlI&ll=40.82796529741464%2C16.556631899999992&z=15",
-      "noticeUrl": null,
+      "noticeUrl": "https://aspitt.it/avvisi/manuale-gratis-fino-al-5-gennaio-b5c881e1/",
       "stops": [
         {
           "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
@@ -28726,14 +28726,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": null,
-      "noticeUntil": null,
+      "noticeFrom": "2026-12-23",
+      "noticeUntil": "2027-01-05",
       "noticeStart": null,
       "noticeEnd": null,
       "noticeWindows": null,
       "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": null,
+      "noticeText": "Dal 23.12.2026 al 05.01.2027 su questa linea si viaggia gratis: non serve il biglietto.",
       "moreNotices": null,
       "school": false,
       "validFrom": "2026-11-25",
