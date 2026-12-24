@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:27:48.635Z",
+  "generatedAt": "2026-12-24T10:59:32.503Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -244,9 +244,9 @@
         {
           "stopId": "stop-via-dei-mille-103",
           "index": 25,
-          "name": "Via Dei Mille 103",
-          "lat": 40.826354,
-          "lon": 16.549546,
+          "name": "Via Dei Mille, 103",
+          "lat": 40.826361,
+          "lon": 16.54954,
           "interpolated": false,
           "position": "exact"
         },
@@ -6525,7 +6525,11 @@
       "noticeStart": "06:00",
       "noticeEnd": "15:00",
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-treviso-50",
+        "stop-via-treviso-ang-via-manzoni",
+        "stop-via-carpentino-ang-via-salvatore-fortunato"
+      ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che il giorno 28/12/2026 dalle 06:00 alle 15:00 su LINEA OSPEDALE 1 LINEA JESCE LINEA LA MARTELLA saranno SOPPRESSE - Via Treviso 50 - Via Treviso fronte 50 - Via Treviso ang. via Manzoni - Via Carpentino ang. via S. Fortunato - Via Matera 118",
       "moreNotices": null,
@@ -13638,8 +13642,8 @@
           "stopId": "stop-via-treviso-27",
           "index": 26,
           "name": "Via Treviso, 27",
-          "lat": 40.818655,
-          "lon": 16.555712,
+          "lat": 40.818656,
+          "lon": 16.555719,
           "interpolated": true,
           "position": "exact"
         },
@@ -13928,8 +13932,8 @@
             {
               "stopId": "stop-via-treviso-ang-via-manzoni-2",
               "index": 25,
-              "time": null,
-              "served": false
+              "time": "06:28",
+              "served": true
             },
             {
               "stopId": "stop-via-treviso-27",
@@ -20460,9 +20464,9 @@
         {
           "stopId": "stop-via-dei-mille-103",
           "index": 19,
-          "name": "Via Dei Mille 103",
-          "lat": 40.826354,
-          "lon": 16.549546,
+          "name": "Via Dei Mille, 103",
+          "lat": 40.826361,
+          "lon": 16.54954,
           "interpolated": true,
           "position": "exact"
         },
@@ -24892,11 +24896,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+          "stopId": "stop-via-iv-novembre-fronte-74",
           "index": 6,
-          "name": "Via IV Novembre (fronte Via II Giugno)",
-          "lat": 40.836415,
-          "lon": 16.554113,
+          "name": "Via IV Novembre (fronte 74)",
+          "lat": 40.834003,
+          "lon": 16.554811,
           "interpolated": false,
           "position": "exact"
         },
@@ -25092,7 +25096,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "08:31",
               "served": true
@@ -25241,7 +25245,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "09:11",
               "served": true
@@ -25390,7 +25394,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "09:46",
               "served": true
@@ -25539,7 +25543,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "10:21",
               "served": true
@@ -25688,7 +25692,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "11:31",
               "served": true
@@ -25837,7 +25841,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "12:06",
               "served": true
@@ -25986,7 +25990,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "15:46",
               "served": true
@@ -26135,7 +26139,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "16:26",
               "served": true
@@ -26284,7 +26288,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "16:56",
               "served": true
@@ -26433,7 +26437,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "17:56",
               "served": true
@@ -26582,7 +26586,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "18:26",
               "served": true
@@ -26731,7 +26735,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "19:21",
               "served": true
@@ -26880,7 +26884,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "19:56",
               "served": true
@@ -27029,7 +27033,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "20:41",
               "served": true
@@ -27178,7 +27182,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
+              "stopId": "stop-via-iv-novembre-fronte-74",
               "index": 6,
               "time": "21:16",
               "served": true
@@ -28767,8 +28771,8 @@
           "stopId": "stop-via-treviso-27",
           "index": 3,
           "name": "Via Treviso, 27",
-          "lat": 40.818655,
-          "lon": 16.555712,
+          "lat": 40.818656,
+          "lon": 16.555719,
           "interpolated": false,
           "position": "exact"
         },
@@ -28836,11 +28840,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-viale-padre-pio",
+          "stopId": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci",
           "index": 11,
-          "name": "Viale Padre Pio",
-          "lat": 40.830629,
-          "lon": 16.541718,
+          "name": "Viale Padre Pio fronte ingresso Istituto Tecnico Tecnico-Scientifico",
+          "lat": 40.834767,
+          "lon": 16.544042,
           "interpolated": true,
           "position": "street"
         },
@@ -28872,11 +28876,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-viale-padre-pio-2",
+          "stopId": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
           "index": 15,
-          "name": "Viale Padre Pio",
-          "lat": 40.830689,
-          "lon": 16.541663,
+          "name": "Viale Padre Pio ( presso ingresso Istituto Tecnico)",
+          "lat": 40.834062,
+          "lon": 16.54259,
           "interpolated": true,
           "position": "street"
         },
@@ -29101,7 +29105,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio",
+              "stopId": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci",
               "index": 11,
               "time": "07:36",
               "served": true
@@ -29191,7 +29195,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio",
+              "stopId": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci",
               "index": 11,
               "time": "07:36",
               "served": true
@@ -29231,7 +29235,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio-2",
+              "stopId": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
               "index": 15,
               "time": "13:11",
               "served": true
@@ -29351,7 +29355,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio-2",
+              "stopId": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
               "index": 15,
               "time": "13:11",
               "served": true
@@ -29475,7 +29479,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio-2",
+              "stopId": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
               "index": 15,
               "time": "13:51",
               "served": true
@@ -29595,7 +29599,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio-2",
+              "stopId": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
               "index": 15,
               "time": "13:51",
               "served": true
@@ -31622,6 +31626,60 @@
             40.82155,
             16.56222
           ]
+        ],
+        "11-12": [
+          [
+            40.83487,
+            16.5442
+          ],
+          [
+            40.83507,
+            16.54467
+          ],
+          [
+            40.83503,
+            16.54483
+          ],
+          [
+            40.8351,
+            16.54502
+          ],
+          [
+            40.83527,
+            16.54507
+          ],
+          [
+            40.83538,
+            16.54497
+          ],
+          [
+            40.83561,
+            16.54494
+          ],
+          [
+            40.83683,
+            16.54569
+          ],
+          [
+            40.8371,
+            16.54599
+          ],
+          [
+            40.83725,
+            16.54634
+          ],
+          [
+            40.83732,
+            16.547
+          ],
+          [
+            40.83732,
+            16.5512
+          ],
+          [
+            40.83738,
+            16.5523
+          ]
         ]
       }
     },
@@ -31644,11 +31702,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-bresso-fronte-5",
+          "stopId": "stop-via-bresso-fronte-111",
           "index": 2,
-          "name": "Via Bresso (fronte 5)",
-          "lat": 40.825892,
-          "lon": 16.545907,
+          "name": "Via Bresso (fronte 111)",
+          "lat": 40.823171,
+          "lon": 16.546997,
           "interpolated": true,
           "position": "exact"
         },
@@ -31797,8 +31855,17 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-parisi-192-fronte-polivalente",
+          "stopId": "stop-via-dei-mille-103",
           "index": 19,
+          "name": "Via Dei Mille, 103",
+          "lat": 40.826361,
+          "lon": 16.54954,
+          "interpolated": true,
+          "position": "exact"
+        },
+        {
+          "stopId": "stop-via-parisi-192-fronte-polivalente",
+          "index": 20,
           "name": "Via Parisi 192 (fronte Polivalente)",
           "lat": 40.834124,
           "lon": 16.545816,
@@ -31807,20 +31874,11 @@
         },
         {
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-          "index": 20,
+          "index": 21,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
           "lat": 40.83735,
           "lon": 16.552244,
           "interpolated": true,
-          "position": "exact"
-        },
-        {
-          "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-          "index": 21,
-          "name": "Via Mura Megalitiche ang. Via IV Novembre",
-          "lat": 40.835163,
-          "lon": 16.555218,
-          "interpolated": false,
           "position": "exact"
         },
         {
@@ -31829,12 +31887,21 @@
           "name": "Via Mura Megalitiche ang. Via IV Novembre",
           "lat": 40.835163,
           "lon": 16.555218,
+          "interpolated": false,
+          "position": "exact"
+        },
+        {
+          "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
+          "index": 23,
+          "name": "Via Mura Megalitiche ang. Via IV Novembre",
+          "lat": 40.835163,
+          "lon": 16.555218,
           "interpolated": true,
           "position": "exact"
         },
         {
           "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-          "index": 23,
+          "index": 24,
           "name": "Stazione Via XXIV Maggio uscita sottopasso Fal",
           "lat": 40.83735,
           "lon": 16.552244,
@@ -31843,7 +31910,7 @@
         },
         {
           "stopId": "stop-via-parisi-fronte-192-polivalente",
-          "index": 24,
+          "index": 25,
           "name": "Via Parisi (fronte 192 - Polivalente)",
           "lat": 40.834291,
           "lon": 16.545615,
@@ -31852,7 +31919,7 @@
         },
         {
           "stopId": "stop-via-dei-mille-88",
-          "index": 25,
+          "index": 26,
           "name": "Via Dei Mille, 88",
           "lat": 40.826234,
           "lon": 16.54953,
@@ -31861,7 +31928,7 @@
         },
         {
           "stopId": "stop-piazza-zanardelli",
-          "index": 26,
+          "index": 27,
           "name": "Piazza Zanardelli",
           "lat": 40.82429,
           "lon": 16.551985,
@@ -31870,7 +31937,7 @@
         },
         {
           "stopId": "stop-viale-martiri-83",
-          "index": 27,
+          "index": 28,
           "name": "Viale Martiri, 83",
           "lat": 40.823785,
           "lon": 16.557452,
@@ -31879,7 +31946,7 @@
         },
         {
           "stopId": "stop-viale-martiri-102",
-          "index": 28,
+          "index": 29,
           "name": "Viale Martiri 102",
           "lat": 40.823326,
           "lon": 16.560994,
@@ -31888,7 +31955,7 @@
         },
         {
           "stopId": "stop-viale-traiano-4",
-          "index": 29,
+          "index": 30,
           "name": "Viale Traiano, 4",
           "lat": 40.821519,
           "lon": 16.562187,
@@ -31897,7 +31964,7 @@
         },
         {
           "stopId": "stop-viale-traiano-16",
-          "index": 30,
+          "index": 31,
           "name": "Viale Traiano, 16",
           "lat": 40.82044,
           "lon": 16.563883,
@@ -31906,7 +31973,7 @@
         },
         {
           "stopId": "stop-via-cicerone-11",
-          "index": 31,
+          "index": 32,
           "name": "Via Cicerone, 11",
           "lat": 40.818429,
           "lon": 16.564304,
@@ -31915,7 +31982,7 @@
         },
         {
           "stopId": "stop-via-carpentino-fronte-134",
-          "index": 32,
+          "index": 33,
           "name": "Via Carpentino (fronte 134)",
           "lat": 40.819791,
           "lon": 16.5626,
@@ -31924,7 +31991,7 @@
         },
         {
           "stopId": "stop-via-treviso-ang-via-manzoni-2",
-          "index": 33,
+          "index": 34,
           "name": "Via Treviso ang. Via Manzoni",
           "lat": 40.818617,
           "lon": 16.559518,
@@ -31933,16 +32000,16 @@
         },
         {
           "stopId": "stop-via-treviso-27",
-          "index": 34,
+          "index": 35,
           "name": "Via Treviso, 27",
-          "lat": 40.818655,
-          "lon": 16.555712,
+          "lat": 40.818656,
+          "lon": 16.555719,
           "interpolated": true,
           "position": "exact"
         },
         {
           "stopId": "stop-via-putignano-16",
-          "index": 35,
+          "index": 36,
           "name": "Via Putignano, 16",
           "lat": 40.816894,
           "lon": 16.551975,
@@ -31951,7 +32018,7 @@
         },
         {
           "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
-          "index": 36,
+          "index": 37,
           "name": "Via Bitonto (ang. via Trentacapilli - Pensilina)",
           "lat": 40.813621,
           "lon": 16.551232,
@@ -31960,7 +32027,7 @@
         },
         {
           "stopId": "stop-via-g-gentile-4",
-          "index": 37,
+          "index": 38,
           "name": "Via G. Gentile, 4",
           "lat": 40.815417,
           "lon": 16.549241,
@@ -31969,7 +32036,7 @@
         },
         {
           "stopId": "stop-via-a-di-crollalanza-9-fronte-pensilina",
-          "index": 38,
+          "index": 39,
           "name": "Via A. Di Crollalanza 9 (fronte Pensilina)",
           "lat": 40.813534,
           "lon": 16.54526,
@@ -31978,7 +32045,7 @@
         },
         {
           "stopId": "stop-largo-giovanni-paolo-ii-2",
-          "index": 39,
+          "index": 40,
           "name": "Largo Giovanni Paolo II",
           "lat": 40.816079,
           "lon": 16.543682,
@@ -31987,7 +32054,7 @@
         },
         {
           "stopId": "stop-via-parco-del-vecchio-bovio",
-          "index": 40,
+          "index": 41,
           "name": "Via Parco del Vecchio Bovio",
           "lat": 40.819434,
           "lon": 16.539364,
@@ -31996,7 +32063,7 @@
         },
         {
           "stopId": "stop-via-michele-berloco-ang-via-caduti-di-nassiriya",
-          "index": 41,
+          "index": 42,
           "name": "Via Michele Berloco ang. Via Caduti di Nassiriya",
           "lat": 40.817814,
           "lon": 16.540226,
@@ -32005,7 +32072,7 @@
         },
         {
           "stopId": "stop-via-selva-ang-via-centonze-2",
-          "index": 42,
+          "index": 43,
           "name": "Via Selva ang. Via Centonze",
           "lat": 40.819518,
           "lon": 16.544285,
@@ -32014,7 +32081,7 @@
         },
         {
           "stopId": "stop-via-bresso-111",
-          "index": 43,
+          "index": 44,
           "name": "Via Bresso 111",
           "lat": 40.823179,
           "lon": 16.547071,
@@ -32023,7 +32090,7 @@
         },
         {
           "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
-          "index": 44,
+          "index": 45,
           "name": "Via Gravina (fronte via della Cicoriella)",
           "lat": 40.827686,
           "lon": 16.534083,
@@ -32053,7 +32120,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-bresso-fronte-5",
+              "stopId": "stop-via-bresso-fronte-111",
               "index": 2,
               "time": "07:14",
               "served": true
@@ -32155,20 +32222,26 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-192-fronte-polivalente",
+              "stopId": "stop-via-dei-mille-103",
               "index": 19,
+              "time": "07:40",
+              "served": true
+            },
+            {
+              "stopId": "stop-via-parisi-192-fronte-polivalente",
+              "index": 20,
               "time": "07:47",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 20,
+              "index": 21,
               "time": "07:50",
               "served": true
             },
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 21,
+              "index": 22,
               "time": "07:52",
               "served": true
             }
@@ -32191,7 +32264,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-bresso-fronte-5",
+              "stopId": "stop-via-bresso-fronte-111",
               "index": 2,
               "time": "07:14",
               "served": true
@@ -32293,20 +32366,26 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-192-fronte-polivalente",
+              "stopId": "stop-via-dei-mille-103",
               "index": 19,
+              "time": "07:40",
+              "served": true
+            },
+            {
+              "stopId": "stop-via-parisi-192-fronte-polivalente",
+              "index": 20,
               "time": "07:47",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 20,
+              "index": 21,
               "time": "07:50",
               "served": true
             },
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 21,
+              "index": 22,
               "time": "07:52",
               "served": true
             }
@@ -32328,139 +32407,139 @@
           "stopTimes": [
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 22,
+              "index": 23,
               "time": "12:25",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 23,
+              "index": 24,
               "time": "12:26",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
-              "index": 24,
+              "index": 25,
               "time": "12:28",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
-              "index": 25,
+              "index": 26,
               "time": "12:33",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
-              "index": 26,
+              "index": 27,
               "time": "12:38",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
-              "index": 27,
+              "index": 28,
               "time": "12:40",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
-              "index": 28,
+              "index": 29,
               "time": "12:42",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
-              "index": 29,
+              "index": 30,
               "time": "12:44",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
-              "index": 30,
+              "index": 31,
               "time": "12:45",
               "served": true
             },
             {
               "stopId": "stop-via-cicerone-11",
-              "index": 31,
+              "index": 32,
               "time": "12:46",
               "served": true
             },
             {
               "stopId": "stop-via-carpentino-fronte-134",
-              "index": 32,
+              "index": 33,
               "time": "12:47",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni-2",
-              "index": 33,
+              "index": 34,
               "time": "12:50",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-27",
-              "index": 34,
+              "index": 35,
               "time": "12:51",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-16",
-              "index": 35,
+              "index": 36,
               "time": "12:54",
               "served": true
             },
             {
               "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
-              "index": 36,
+              "index": 37,
               "time": "12:55",
               "served": true
             },
             {
               "stopId": "stop-via-g-gentile-4",
-              "index": 37,
+              "index": 38,
               "time": "12:56",
               "served": true
             },
             {
               "stopId": "stop-via-a-di-crollalanza-9-fronte-pensilina",
-              "index": 38,
+              "index": 39,
               "time": "12:57",
               "served": true
             },
             {
               "stopId": "stop-largo-giovanni-paolo-ii-2",
-              "index": 39,
+              "index": 40,
               "time": "12:58",
               "served": true
             },
             {
               "stopId": "stop-via-parco-del-vecchio-bovio",
-              "index": 40,
+              "index": 41,
               "time": "13:00",
               "served": true
             },
             {
               "stopId": "stop-via-michele-berloco-ang-via-caduti-di-nassiriya",
-              "index": 41,
+              "index": 42,
               "time": "13:01",
               "served": true
             },
             {
               "stopId": "stop-via-selva-ang-via-centonze-2",
-              "index": 42,
+              "index": 43,
               "time": "13:05",
               "served": true
             },
             {
               "stopId": "stop-via-bresso-111",
-              "index": 43,
+              "index": 44,
               "time": "13:07",
               "served": true
             },
             {
               "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
-              "index": 44,
+              "index": 45,
               "time": "13:11",
               "served": true
             }
@@ -32478,139 +32557,139 @@
           "stopTimes": [
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 22,
+              "index": 23,
               "time": "12:25",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 23,
+              "index": 24,
               "time": "12:26",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
-              "index": 24,
+              "index": 25,
               "time": "12:28",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
-              "index": 25,
+              "index": 26,
               "time": "12:33",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
-              "index": 26,
+              "index": 27,
               "time": "12:38",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
-              "index": 27,
+              "index": 28,
               "time": "12:40",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
-              "index": 28,
+              "index": 29,
               "time": "12:42",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
-              "index": 29,
+              "index": 30,
               "time": "12:44",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
-              "index": 30,
+              "index": 31,
               "time": "12:45",
               "served": true
             },
             {
               "stopId": "stop-via-cicerone-11",
-              "index": 31,
+              "index": 32,
               "time": "12:46",
               "served": true
             },
             {
               "stopId": "stop-via-carpentino-fronte-134",
-              "index": 32,
-              "time": null,
-              "served": false
-            },
-            {
-              "stopId": "stop-via-treviso-ang-via-manzoni-2",
               "index": 33,
               "time": null,
               "served": false
             },
             {
-              "stopId": "stop-via-treviso-27",
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
               "index": 34,
               "time": null,
               "served": false
             },
             {
-              "stopId": "stop-via-putignano-16",
+              "stopId": "stop-via-treviso-27",
               "index": 35,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-putignano-16",
+              "index": 36,
               "time": "12:54",
               "served": true
             },
             {
               "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
-              "index": 36,
+              "index": 37,
               "time": "12:55",
               "served": true
             },
             {
               "stopId": "stop-via-g-gentile-4",
-              "index": 37,
+              "index": 38,
               "time": "12:56",
               "served": true
             },
             {
               "stopId": "stop-via-a-di-crollalanza-9-fronte-pensilina",
-              "index": 38,
+              "index": 39,
               "time": "12:57",
               "served": true
             },
             {
               "stopId": "stop-largo-giovanni-paolo-ii-2",
-              "index": 39,
+              "index": 40,
               "time": "12:58",
               "served": true
             },
             {
               "stopId": "stop-via-parco-del-vecchio-bovio",
-              "index": 40,
+              "index": 41,
               "time": "13:00",
               "served": true
             },
             {
               "stopId": "stop-via-michele-berloco-ang-via-caduti-di-nassiriya",
-              "index": 41,
+              "index": 42,
               "time": "13:01",
               "served": true
             },
             {
               "stopId": "stop-via-selva-ang-via-centonze-2",
-              "index": 42,
+              "index": 43,
               "time": "13:05",
               "served": true
             },
             {
               "stopId": "stop-via-bresso-111",
-              "index": 43,
+              "index": 44,
               "time": "13:07",
               "served": true
             },
             {
               "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
-              "index": 44,
+              "index": 45,
               "time": "13:11",
               "served": true
             }
@@ -32632,139 +32711,139 @@
           "stopTimes": [
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 22,
+              "index": 23,
               "time": "13:25",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 23,
+              "index": 24,
               "time": "13:26",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
-              "index": 24,
+              "index": 25,
               "time": "13:28",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
-              "index": 25,
+              "index": 26,
               "time": "13:33",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
-              "index": 26,
+              "index": 27,
               "time": "13:38",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
-              "index": 27,
+              "index": 28,
               "time": "13:40",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
-              "index": 28,
+              "index": 29,
               "time": "13:42",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
-              "index": 29,
+              "index": 30,
               "time": "13:44",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
-              "index": 30,
+              "index": 31,
               "time": "13:45",
               "served": true
             },
             {
               "stopId": "stop-via-cicerone-11",
-              "index": 31,
+              "index": 32,
               "time": "13:46",
               "served": true
             },
             {
               "stopId": "stop-via-carpentino-fronte-134",
-              "index": 32,
+              "index": 33,
               "time": "13:47",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni-2",
-              "index": 33,
+              "index": 34,
               "time": "13:50",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-27",
-              "index": 34,
+              "index": 35,
               "time": "13:51",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-16",
-              "index": 35,
+              "index": 36,
               "time": "13:54",
               "served": true
             },
             {
               "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
-              "index": 36,
+              "index": 37,
               "time": "13:55",
               "served": true
             },
             {
               "stopId": "stop-via-g-gentile-4",
-              "index": 37,
+              "index": 38,
               "time": "13:56",
               "served": true
             },
             {
               "stopId": "stop-via-a-di-crollalanza-9-fronte-pensilina",
-              "index": 38,
+              "index": 39,
               "time": "13:57",
               "served": true
             },
             {
               "stopId": "stop-largo-giovanni-paolo-ii-2",
-              "index": 39,
+              "index": 40,
               "time": "13:58",
               "served": true
             },
             {
               "stopId": "stop-via-parco-del-vecchio-bovio",
-              "index": 40,
+              "index": 41,
               "time": "14:00",
               "served": true
             },
             {
               "stopId": "stop-via-michele-berloco-ang-via-caduti-di-nassiriya",
-              "index": 41,
+              "index": 42,
               "time": "14:01",
               "served": true
             },
             {
               "stopId": "stop-via-selva-ang-via-centonze-2",
-              "index": 42,
+              "index": 43,
               "time": "14:05",
               "served": true
             },
             {
               "stopId": "stop-via-bresso-111",
-              "index": 43,
+              "index": 44,
               "time": "14:07",
               "served": true
             },
             {
               "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
-              "index": 44,
+              "index": 45,
               "time": "14:11",
               "served": true
             }
@@ -32782,139 +32861,139 @@
           "stopTimes": [
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 22,
+              "index": 23,
               "time": "13:25",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 23,
+              "index": 24,
               "time": "13:26",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
-              "index": 24,
+              "index": 25,
               "time": "13:28",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
-              "index": 25,
+              "index": 26,
               "time": "13:33",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
-              "index": 26,
+              "index": 27,
               "time": "13:38",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
-              "index": 27,
+              "index": 28,
               "time": "13:40",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
-              "index": 28,
+              "index": 29,
               "time": "13:42",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
-              "index": 29,
+              "index": 30,
               "time": "13:44",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
-              "index": 30,
+              "index": 31,
               "time": "13:45",
               "served": true
             },
             {
               "stopId": "stop-via-cicerone-11",
-              "index": 31,
+              "index": 32,
               "time": "13:46",
               "served": true
             },
             {
               "stopId": "stop-via-carpentino-fronte-134",
-              "index": 32,
-              "time": null,
-              "served": false
-            },
-            {
-              "stopId": "stop-via-treviso-ang-via-manzoni-2",
               "index": 33,
               "time": null,
               "served": false
             },
             {
-              "stopId": "stop-via-treviso-27",
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
               "index": 34,
               "time": null,
               "served": false
             },
             {
-              "stopId": "stop-via-putignano-16",
+              "stopId": "stop-via-treviso-27",
               "index": 35,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-putignano-16",
+              "index": 36,
               "time": "13:54",
               "served": true
             },
             {
               "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
-              "index": 36,
+              "index": 37,
               "time": "13:55",
               "served": true
             },
             {
               "stopId": "stop-via-g-gentile-4",
-              "index": 37,
+              "index": 38,
               "time": "13:56",
               "served": true
             },
             {
               "stopId": "stop-via-a-di-crollalanza-9-fronte-pensilina",
-              "index": 38,
+              "index": 39,
               "time": "13:57",
               "served": true
             },
             {
               "stopId": "stop-largo-giovanni-paolo-ii-2",
-              "index": 39,
+              "index": 40,
               "time": "13:58",
               "served": true
             },
             {
               "stopId": "stop-via-parco-del-vecchio-bovio",
-              "index": 40,
+              "index": 41,
               "time": "14:00",
               "served": true
             },
             {
               "stopId": "stop-via-michele-berloco-ang-via-caduti-di-nassiriya",
-              "index": 41,
+              "index": 42,
               "time": "14:01",
               "served": true
             },
             {
               "stopId": "stop-via-selva-ang-via-centonze-2",
-              "index": 42,
+              "index": 43,
               "time": "14:05",
               "served": true
             },
             {
               "stopId": "stop-via-bresso-111",
-              "index": 43,
+              "index": 44,
               "time": "14:07",
               "served": true
             },
             {
               "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
-              "index": 44,
+              "index": 45,
               "time": "14:11",
               "served": true
             }
@@ -32936,139 +33015,139 @@
           "stopTimes": [
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 22,
+              "index": 23,
               "time": "14:25",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 23,
+              "index": 24,
               "time": "14:26",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
-              "index": 24,
+              "index": 25,
               "time": "14:28",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
-              "index": 25,
+              "index": 26,
               "time": "14:33",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
-              "index": 26,
+              "index": 27,
               "time": "14:38",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
-              "index": 27,
+              "index": 28,
               "time": "14:40",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
-              "index": 28,
+              "index": 29,
               "time": "14:42",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
-              "index": 29,
+              "index": 30,
               "time": "14:44",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
-              "index": 30,
+              "index": 31,
               "time": "14:45",
               "served": true
             },
             {
               "stopId": "stop-via-cicerone-11",
-              "index": 31,
+              "index": 32,
               "time": "14:46",
               "served": true
             },
             {
               "stopId": "stop-via-carpentino-fronte-134",
-              "index": 32,
+              "index": 33,
               "time": "14:47",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-ang-via-manzoni-2",
-              "index": 33,
+              "index": 34,
               "time": "14:50",
               "served": true
             },
             {
               "stopId": "stop-via-treviso-27",
-              "index": 34,
+              "index": 35,
               "time": "14:51",
               "served": true
             },
             {
               "stopId": "stop-via-putignano-16",
-              "index": 35,
+              "index": 36,
               "time": "14:54",
               "served": true
             },
             {
               "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
-              "index": 36,
+              "index": 37,
               "time": "14:55",
               "served": true
             },
             {
               "stopId": "stop-via-g-gentile-4",
-              "index": 37,
+              "index": 38,
               "time": "14:56",
               "served": true
             },
             {
               "stopId": "stop-via-a-di-crollalanza-9-fronte-pensilina",
-              "index": 38,
+              "index": 39,
               "time": "14:57",
               "served": true
             },
             {
               "stopId": "stop-largo-giovanni-paolo-ii-2",
-              "index": 39,
+              "index": 40,
               "time": "14:58",
               "served": true
             },
             {
               "stopId": "stop-via-parco-del-vecchio-bovio",
-              "index": 40,
+              "index": 41,
               "time": "15:00",
               "served": true
             },
             {
               "stopId": "stop-via-michele-berloco-ang-via-caduti-di-nassiriya",
-              "index": 41,
+              "index": 42,
               "time": "15:01",
               "served": true
             },
             {
               "stopId": "stop-via-selva-ang-via-centonze-2",
-              "index": 42,
+              "index": 43,
               "time": "15:05",
               "served": true
             },
             {
               "stopId": "stop-via-bresso-111",
-              "index": 43,
+              "index": 44,
               "time": "15:07",
               "served": true
             },
             {
               "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
-              "index": 44,
+              "index": 45,
               "time": "15:11",
               "served": true
             }
@@ -33086,139 +33165,139 @@
           "stopTimes": [
             {
               "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
-              "index": 22,
+              "index": 23,
               "time": "14:25",
               "served": true
             },
             {
               "stopId": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
-              "index": 23,
+              "index": 24,
               "time": "14:26",
               "served": true
             },
             {
               "stopId": "stop-via-parisi-fronte-192-polivalente",
-              "index": 24,
+              "index": 25,
               "time": "14:28",
               "served": true
             },
             {
               "stopId": "stop-via-dei-mille-88",
-              "index": 25,
+              "index": 26,
               "time": "14:33",
               "served": true
             },
             {
               "stopId": "stop-piazza-zanardelli",
-              "index": 26,
+              "index": 27,
               "time": "14:38",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-83",
-              "index": 27,
+              "index": 28,
               "time": "14:40",
               "served": true
             },
             {
               "stopId": "stop-viale-martiri-102",
-              "index": 28,
+              "index": 29,
               "time": "14:42",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-4",
-              "index": 29,
+              "index": 30,
               "time": "14:44",
               "served": true
             },
             {
               "stopId": "stop-viale-traiano-16",
-              "index": 30,
+              "index": 31,
               "time": "14:45",
               "served": true
             },
             {
               "stopId": "stop-via-cicerone-11",
-              "index": 31,
+              "index": 32,
               "time": "14:46",
               "served": true
             },
             {
               "stopId": "stop-via-carpentino-fronte-134",
-              "index": 32,
-              "time": null,
-              "served": false
-            },
-            {
-              "stopId": "stop-via-treviso-ang-via-manzoni-2",
               "index": 33,
               "time": null,
               "served": false
             },
             {
-              "stopId": "stop-via-treviso-27",
+              "stopId": "stop-via-treviso-ang-via-manzoni-2",
               "index": 34,
               "time": null,
               "served": false
             },
             {
-              "stopId": "stop-via-putignano-16",
+              "stopId": "stop-via-treviso-27",
               "index": 35,
+              "time": null,
+              "served": false
+            },
+            {
+              "stopId": "stop-via-putignano-16",
+              "index": 36,
               "time": "14:54",
               "served": true
             },
             {
               "stopId": "stop-via-bitonto-ang-via-trentacapilli-pensilina",
-              "index": 36,
+              "index": 37,
               "time": "14:55",
               "served": true
             },
             {
               "stopId": "stop-via-g-gentile-4",
-              "index": 37,
+              "index": 38,
               "time": "14:56",
               "served": true
             },
             {
               "stopId": "stop-via-a-di-crollalanza-9-fronte-pensilina",
-              "index": 38,
+              "index": 39,
               "time": "14:57",
               "served": true
             },
             {
               "stopId": "stop-largo-giovanni-paolo-ii-2",
-              "index": 39,
+              "index": 40,
               "time": "14:58",
               "served": true
             },
             {
               "stopId": "stop-via-parco-del-vecchio-bovio",
-              "index": 40,
+              "index": 41,
               "time": "15:00",
               "served": true
             },
             {
               "stopId": "stop-via-michele-berloco-ang-via-caduti-di-nassiriya",
-              "index": 41,
+              "index": 42,
               "time": "15:01",
               "served": true
             },
             {
               "stopId": "stop-via-selva-ang-via-centonze-2",
-              "index": 42,
+              "index": 43,
               "time": "15:05",
               "served": true
             },
             {
               "stopId": "stop-via-bresso-111",
-              "index": 43,
+              "index": 44,
               "time": "15:07",
               "served": true
             },
             {
               "stopId": "stop-via-gravina-fronte-via-della-cicoriella",
-              "index": 44,
+              "index": 45,
               "time": "15:11",
               "served": true
             }
@@ -35271,11 +35350,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-cicerone-11-2",
+          "stopId": "stop-via-cicerone-11",
           "index": 3,
           "name": "Via Cicerone, 11",
-          "lat": 40.818287,
-          "lon": 16.564237,
+          "lat": 40.818429,
+          "lon": 16.564304,
           "interpolated": false,
           "position": "exact"
         },
@@ -35370,20 +35449,20 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-viale-padre-pio-2",
+          "stopId": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
           "index": 14,
-          "name": "Viale Padre Pio",
-          "lat": 40.830689,
-          "lon": 16.541663,
+          "name": "Viale Padre Pio ( presso ingresso Istituto Tecnico)",
+          "lat": 40.834062,
+          "lon": 16.54259,
           "interpolated": true,
           "position": "street"
         },
         {
-          "stopId": "stop-via-bresso-fronte-5",
+          "stopId": "stop-via-bresso-fronte-111",
           "index": 15,
-          "name": "Via Bresso (fronte 5)",
-          "lat": 40.825892,
-          "lon": 16.545907,
+          "name": "Via Bresso (fronte 111)",
+          "lat": 40.823171,
+          "lon": 16.546997,
           "interpolated": true,
           "position": "exact"
         },
@@ -35433,11 +35512,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-bresso-fronte-111",
+          "stopId": "stop-via-bresso-111",
           "index": 21,
-          "name": "Via Bresso (fronte 111)",
-          "lat": 40.823171,
-          "lon": 16.546997,
+          "name": "Via Bresso 111",
+          "lat": 40.823179,
+          "lon": 16.547071,
           "interpolated": false,
           "position": "exact"
         },
@@ -35445,17 +35524,17 @@
           "stopId": "stop-via-gravina-ang-via-del-melo",
           "index": 22,
           "name": "Via Gravina ang. Via del Melo",
-          "lat": 40.823777,
-          "lon": 16.557432,
+          "lat": 40.828093,
+          "lon": 16.539113,
           "interpolated": true,
-          "position": "estimated"
+          "position": "exact"
         },
         {
-          "stopId": "stop-viale-padre-pio",
+          "stopId": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci",
           "index": 23,
-          "name": "Viale Padre Pio",
-          "lat": 40.830629,
-          "lon": 16.541718,
+          "name": "Viale Padre Pio fronte ingresso Istituto Tecnico Tecnico-Scientifico",
+          "lat": 40.834767,
+          "lon": 16.544042,
           "interpolated": true,
           "position": "street"
         },
@@ -35579,7 +35658,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-cicerone-11-2",
+              "stopId": "stop-via-cicerone-11",
               "index": 3,
               "time": "07:23",
               "served": true
@@ -35645,13 +35724,13 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio-2",
+              "stopId": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
               "index": 14,
               "time": "07:45",
               "served": true
             },
             {
-              "stopId": "stop-via-bresso-fronte-5",
+              "stopId": "stop-via-bresso-fronte-111",
               "index": 15,
               "time": "07:50",
               "served": true
@@ -35704,7 +35783,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-bresso-fronte-111",
+              "stopId": "stop-via-bresso-111",
               "index": 21,
               "time": "12:23",
               "served": true
@@ -35716,7 +35795,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio",
+              "stopId": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci",
               "index": 23,
               "time": "12:29",
               "served": true
@@ -35811,7 +35890,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-bresso-fronte-111",
+              "stopId": "stop-via-bresso-111",
               "index": 21,
               "time": "13:23",
               "served": true
@@ -35823,7 +35902,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio",
+              "stopId": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci",
               "index": 23,
               "time": "13:29",
               "served": true
@@ -35918,7 +35997,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-bresso-fronte-111",
+              "stopId": "stop-via-bresso-111",
               "index": 21,
               "time": "14:27",
               "served": true
@@ -35930,7 +36009,7 @@
               "served": true
             },
             {
-              "stopId": "stop-viale-padre-pio",
+              "stopId": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci",
               "index": 23,
               "time": "14:31",
               "served": true
@@ -38137,434 +38216,6 @@
             16.56391
           ]
         ],
-        "2-3": [
-          [
-            40.82047,
-            16.56391
-          ],
-          [
-            40.82046,
-            16.56393
-          ],
-          [
-            40.82034,
-            16.56412
-          ],
-          [
-            40.82032,
-            16.56415
-          ],
-          [
-            40.82021,
-            16.56432
-          ],
-          [
-            40.8202,
-            16.56434
-          ],
-          [
-            40.8201,
-            16.56448
-          ],
-          [
-            40.82004,
-            16.56457
-          ],
-          [
-            40.82003,
-            16.5646
-          ],
-          [
-            40.81995,
-            16.56495
-          ],
-          [
-            40.8199,
-            16.56514
-          ],
-          [
-            40.81988,
-            16.56522
-          ],
-          [
-            40.81978,
-            16.56562
-          ],
-          [
-            40.81974,
-            16.56574
-          ],
-          [
-            40.81964,
-            16.56599
-          ],
-          [
-            40.81961,
-            16.56607
-          ],
-          [
-            40.81935,
-            16.56571
-          ],
-          [
-            40.81887,
-            16.56501
-          ],
-          [
-            40.81886,
-            16.565
-          ],
-          [
-            40.81855,
-            16.56455
-          ],
-          [
-            40.81831,
-            16.56421
-          ]
-        ],
-        "3-4": [
-          [
-            40.81831,
-            16.56421
-          ],
-          [
-            40.81824,
-            16.56411
-          ],
-          [
-            40.81819,
-            16.56403
-          ],
-          [
-            40.81817,
-            16.56401
-          ],
-          [
-            40.81775,
-            16.56435
-          ],
-          [
-            40.81762,
-            16.56445
-          ],
-          [
-            40.81749,
-            16.56455
-          ],
-          [
-            40.81728,
-            16.56472
-          ],
-          [
-            40.81691,
-            16.56501
-          ],
-          [
-            40.81627,
-            16.56557
-          ],
-          [
-            40.8162,
-            16.56564
-          ],
-          [
-            40.81613,
-            16.56569
-          ],
-          [
-            40.81604,
-            16.56577
-          ],
-          [
-            40.81598,
-            16.56584
-          ],
-          [
-            40.81593,
-            16.56588
-          ],
-          [
-            40.81585,
-            16.56592
-          ],
-          [
-            40.8158,
-            16.56594
-          ],
-          [
-            40.81574,
-            16.56594
-          ],
-          [
-            40.81573,
-            16.56595
-          ],
-          [
-            40.81569,
-            16.56597
-          ],
-          [
-            40.81565,
-            16.56601
-          ],
-          [
-            40.81561,
-            16.56607
-          ],
-          [
-            40.81559,
-            16.56614
-          ],
-          [
-            40.81559,
-            16.56621
-          ],
-          [
-            40.81559,
-            16.56628
-          ],
-          [
-            40.81559,
-            16.56628
-          ],
-          [
-            40.81562,
-            16.56636
-          ],
-          [
-            40.81567,
-            16.56642
-          ],
-          [
-            40.81573,
-            16.56646
-          ],
-          [
-            40.81579,
-            16.56647
-          ],
-          [
-            40.81585,
-            16.56645
-          ],
-          [
-            40.81588,
-            16.56643
-          ],
-          [
-            40.81588,
-            16.56643
-          ],
-          [
-            40.8159,
-            16.56642
-          ],
-          [
-            40.81594,
-            16.56637
-          ],
-          [
-            40.816,
-            16.56635
-          ],
-          [
-            40.81604,
-            16.56637
-          ],
-          [
-            40.8161,
-            16.5664
-          ],
-          [
-            40.81618,
-            16.56648
-          ],
-          [
-            40.81637,
-            16.56666
-          ],
-          [
-            40.81657,
-            16.56685
-          ],
-          [
-            40.8166,
-            16.56688
-          ],
-          [
-            40.81667,
-            16.56696
-          ],
-          [
-            40.81693,
-            16.56732
-          ],
-          [
-            40.81708,
-            16.56749
-          ],
-          [
-            40.81714,
-            16.56757
-          ],
-          [
-            40.81745,
-            16.56801
-          ],
-          [
-            40.81782,
-            16.56844
-          ],
-          [
-            40.81796,
-            16.5686
-          ],
-          [
-            40.8184,
-            16.56904
-          ],
-          [
-            40.81853,
-            16.56913
-          ],
-          [
-            40.81889,
-            16.56937
-          ],
-          [
-            40.81918,
-            16.56956
-          ],
-          [
-            40.81934,
-            16.56966
-          ],
-          [
-            40.81975,
-            16.56983
-          ],
-          [
-            40.81985,
-            16.56986
-          ],
-          [
-            40.82031,
-            16.56998
-          ],
-          [
-            40.82072,
-            16.57005
-          ],
-          [
-            40.82146,
-            16.57018
-          ],
-          [
-            40.82204,
-            16.57028
-          ],
-          [
-            40.82284,
-            16.57043
-          ],
-          [
-            40.82294,
-            16.57044
-          ],
-          [
-            40.82385,
-            16.57057
-          ],
-          [
-            40.82402,
-            16.57039
-          ],
-          [
-            40.82426,
-            16.56968
-          ],
-          [
-            40.82439,
-            16.56927
-          ],
-          [
-            40.82454,
-            16.56886
-          ],
-          [
-            40.82473,
-            16.56827
-          ],
-          [
-            40.82503,
-            16.56732
-          ],
-          [
-            40.82511,
-            16.56712
-          ],
-          [
-            40.82514,
-            16.56706
-          ],
-          [
-            40.82524,
-            16.56687
-          ],
-          [
-            40.82526,
-            16.56683
-          ],
-          [
-            40.8253,
-            16.56682
-          ],
-          [
-            40.82533,
-            16.5668
-          ],
-          [
-            40.82537,
-            16.56677
-          ],
-          [
-            40.82539,
-            16.56672
-          ],
-          [
-            40.8254,
-            16.56669
-          ],
-          [
-            40.8254,
-            16.56666
-          ],
-          [
-            40.8254,
-            16.56664
-          ],
-          [
-            40.8254,
-            16.5666
-          ],
-          [
-            40.82539,
-            16.56655
-          ],
-          [
-            40.82536,
-            16.56651
-          ],
-          [
-            40.82541,
-            16.56626
-          ],
-          [
-            40.82574,
-            16.56531
-          ]
-        ],
         "19-20": [
           [
             40.82375,
@@ -38769,552 +38420,8 @@
             16.54734
           ],
           [
-            40.82318,
-            16.54702
-          ]
-        ],
-        "22-23": [
-          [
-            40.82375,
-            16.55743
-          ],
-          [
-            40.82379,
-            16.55703
-          ],
-          [
-            40.82384,
-            16.55659
-          ],
-          [
-            40.82389,
-            16.55613
-          ],
-          [
-            40.82394,
-            16.55565
-          ],
-          [
-            40.82398,
-            16.55522
-          ],
-          [
-            40.82399,
-            16.55514
-          ],
-          [
-            40.82402,
-            16.5549
-          ],
-          [
-            40.82404,
-            16.55468
-          ],
-          [
-            40.82405,
-            16.55461
-          ],
-          [
-            40.82406,
-            16.55455
-          ],
-          [
-            40.82408,
-            16.55434
-          ],
-          [
-            40.82408,
-            16.55427
-          ],
-          [
-            40.82409,
-            16.55419
-          ],
-          [
-            40.82416,
-            16.55345
-          ],
-          [
-            40.82417,
-            16.55336
-          ],
-          [
-            40.82418,
-            16.55321
-          ],
-          [
-            40.82419,
-            16.55309
-          ],
-          [
-            40.82423,
-            16.55272
-          ],
-          [
-            40.82424,
-            16.5526
-          ],
-          [
-            40.8243,
-            16.5522
-          ],
-          [
-            40.82434,
-            16.55183
-          ],
-          [
-            40.82436,
-            16.55168
-          ],
-          [
-            40.82439,
-            16.55158
-          ],
-          [
-            40.82445,
-            16.55147
-          ],
-          [
-            40.82488,
-            16.55089
-          ],
-          [
-            40.82523,
-            16.55047
-          ],
-          [
-            40.82531,
-            16.55037
-          ],
-          [
-            40.82561,
-            16.55011
-          ],
-          [
-            40.82576,
-            16.54998
-          ],
-          [
-            40.82604,
-            16.54975
-          ],
-          [
-            40.82609,
-            16.54971
-          ],
-          [
-            40.82633,
-            16.54951
-          ],
-          [
-            40.82647,
-            16.54939
-          ],
-          [
-            40.8268,
-            16.5491
-          ],
-          [
-            40.82683,
-            16.54908
-          ],
-          [
-            40.82687,
-            16.54906
-          ],
-          [
-            40.82706,
-            16.54901
-          ],
-          [
-            40.82708,
-            16.549
-          ],
-          [
-            40.82728,
-            16.54895
-          ],
-          [
-            40.82733,
-            16.54893
-          ],
-          [
-            40.82748,
-            16.54889
-          ],
-          [
-            40.82775,
-            16.54883
-          ],
-          [
-            40.82799,
-            16.54876
-          ],
-          [
-            40.82804,
-            16.54875
-          ],
-          [
-            40.82833,
-            16.54867
-          ],
-          [
-            40.82863,
-            16.5486
-          ],
-          [
-            40.82898,
-            16.5485
-          ],
-          [
-            40.82897,
-            16.54837
-          ],
-          [
-            40.82894,
-            16.5481
-          ],
-          [
-            40.8289,
-            16.54773
-          ],
-          [
-            40.82889,
-            16.54765
-          ],
-          [
-            40.82887,
-            16.54741
-          ],
-          [
-            40.82886,
-            16.54733
-          ],
-          [
-            40.82885,
-            16.54721
-          ],
-          [
-            40.82883,
-            16.54693
-          ],
-          [
-            40.82881,
-            16.54675
-          ],
-          [
-            40.82879,
-            16.54654
-          ],
-          [
-            40.82876,
-            16.54626
-          ],
-          [
-            40.82875,
-            16.54606
-          ],
-          [
-            40.8287,
-            16.54559
-          ],
-          [
-            40.82866,
-            16.54512
-          ],
-          [
-            40.82863,
-            16.54477
-          ],
-          [
-            40.82862,
-            16.54469
-          ],
-          [
-            40.82859,
-            16.54437
-          ],
-          [
-            40.82855,
-            16.54392
-          ],
-          [
-            40.82854,
-            16.54386
-          ],
-          [
-            40.82843,
-            16.54262
-          ],
-          [
-            40.82837,
-            16.542
-          ],
-          [
-            40.82983,
-            16.54179
-          ],
-          [
-            40.82988,
-            16.5418
-          ],
-          [
-            40.82993,
-            16.54184
-          ],
-          [
-            40.82997,
-            16.54187
-          ],
-          [
-            40.83001,
-            16.54194
-          ],
-          [
-            40.83005,
-            16.54196
-          ],
-          [
-            40.83009,
-            16.54197
-          ],
-          [
-            40.83013,
-            16.54196
-          ],
-          [
-            40.83017,
-            16.54193
-          ],
-          [
-            40.83019,
-            16.54187
-          ],
-          [
-            40.83023,
-            16.5418
-          ],
-          [
-            40.83027,
-            16.54175
-          ],
-          [
-            40.83032,
-            16.54174
-          ],
-          [
-            40.83049,
-            16.54173
-          ],
-          [
-            40.83053,
-            16.54171
-          ],
-          [
-            40.83057,
-            16.5417
-          ],
-          [
-            40.83063,
-            16.5417
-          ]
-        ],
-        "23-24": [
-          [
-            40.83063,
-            16.5417
-          ],
-          [
-            40.83142,
-            16.54161
-          ],
-          [
-            40.83164,
-            16.54158
-          ],
-          [
-            40.83202,
-            16.54154
-          ],
-          [
-            40.83219,
-            16.54155
-          ],
-          [
-            40.83238,
-            16.5416
-          ],
-          [
-            40.83259,
-            16.54168
-          ],
-          [
-            40.8328,
-            16.54178
-          ],
-          [
-            40.83296,
-            16.54189
-          ],
-          [
-            40.83317,
-            16.54204
-          ],
-          [
-            40.83348,
-            16.5423
-          ],
-          [
-            40.83375,
-            16.54253
-          ],
-          [
-            40.83405,
-            16.54277
-          ],
-          [
-            40.83423,
-            16.54293
-          ],
-          [
-            40.8343,
-            16.54301
-          ],
-          [
-            40.83437,
-            16.5431
-          ],
-          [
-            40.83446,
-            16.5433
-          ],
-          [
-            40.83463,
-            16.54367
-          ],
-          [
-            40.83504,
-            16.54456
-          ],
-          [
-            40.83507,
-            16.54467
-          ],
-          [
-            40.83505,
-            16.54472
-          ],
-          [
-            40.83504,
-            16.54477
-          ],
-          [
-            40.83503,
-            16.54483
-          ],
-          [
-            40.83504,
-            16.54488
-          ],
-          [
-            40.83505,
-            16.54494
-          ],
-          [
-            40.83508,
-            16.54498
-          ],
-          [
-            40.83511,
-            16.54502
-          ],
-          [
-            40.83514,
-            16.54505
-          ],
-          [
-            40.83519,
-            16.54507
-          ],
-          [
-            40.83523,
-            16.54508
-          ],
-          [
-            40.83528,
-            16.54507
-          ],
-          [
-            40.83532,
-            16.54505
-          ],
-          [
-            40.83536,
-            16.54502
-          ],
-          [
-            40.83539,
-            16.54498
-          ],
-          [
-            40.83561,
-            16.54494
-          ],
-          [
-            40.83638,
-            16.54542
-          ],
-          [
-            40.83683,
-            16.54569
-          ],
-          [
-            40.83699,
-            16.54584
-          ],
-          [
-            40.8371,
-            16.54599
-          ],
-          [
-            40.83719,
-            16.54616
-          ],
-          [
-            40.83725,
-            16.54634
-          ],
-          [
-            40.8373,
-            16.54658
-          ],
-          [
-            40.83732,
-            16.547
-          ],
-          [
-            40.83732,
-            16.5512
-          ],
-          [
-            40.83733,
-            16.55133
-          ],
-          [
-            40.83735,
-            16.55139
-          ],
-          [
-            40.83735,
-            16.55145
-          ],
-          [
-            40.83736,
-            16.55171
-          ],
-          [
-            40.83738,
-            16.55224
+            40.82316,
+            16.54705
           ]
         ],
         "24-25": [
@@ -39841,6 +38948,292 @@
           [
             40.82574,
             16.56531
+          ]
+        ],
+        "2-3": [
+          [
+            40.82059,
+            16.56373
+          ],
+          [
+            40.82066,
+            16.56361
+          ],
+          [
+            40.82046,
+            16.56339
+          ],
+          [
+            40.82024,
+            16.56341
+          ],
+          [
+            40.82004,
+            16.56321
+          ],
+          [
+            40.81985,
+            16.56344
+          ],
+          [
+            40.81973,
+            16.56347
+          ],
+          [
+            40.81913,
+            16.56309
+          ],
+          [
+            40.81823,
+            16.56396
+          ]
+        ],
+        "3-4": [
+          [
+            40.8184,
+            16.56433
+          ],
+          [
+            40.81817,
+            16.564
+          ],
+          [
+            40.81593,
+            16.56588
+          ],
+          [
+            40.81569,
+            16.56597
+          ],
+          [
+            40.81559,
+            16.56613
+          ],
+          [
+            40.81562,
+            16.56636
+          ],
+          [
+            40.81579,
+            16.56647
+          ],
+          [
+            40.816,
+            16.56635
+          ],
+          [
+            40.8161,
+            16.56641
+          ],
+          [
+            40.81667,
+            16.56696
+          ],
+          [
+            40.81795,
+            16.5686
+          ],
+          [
+            40.8184,
+            16.56904
+          ],
+          [
+            40.81934,
+            16.56966
+          ],
+          [
+            40.8203,
+            16.56998
+          ],
+          [
+            40.82465,
+            16.57069
+          ],
+          [
+            40.82486,
+            16.57081
+          ],
+          [
+            40.825,
+            16.57099
+          ],
+          [
+            40.82503,
+            16.57128
+          ],
+          [
+            40.82488,
+            16.57156
+          ],
+          [
+            40.82468,
+            16.57162
+          ],
+          [
+            40.82406,
+            16.57155
+          ],
+          [
+            40.8238,
+            16.57137
+          ],
+          [
+            40.82379,
+            16.57108
+          ],
+          [
+            40.82503,
+            16.56732
+          ],
+          [
+            40.82526,
+            16.56683
+          ],
+          [
+            40.8254,
+            16.56669
+          ],
+          [
+            40.82536,
+            16.56651
+          ],
+          [
+            40.82541,
+            16.56627
+          ],
+          [
+            40.82569,
+            16.56546
+          ]
+        ],
+        "21-22": [
+          [
+            40.82291,
+            16.54734
+          ],
+          [
+            40.82455,
+            16.54986
+          ],
+          [
+            40.82496,
+            16.54987
+          ],
+          [
+            40.82531,
+            16.55037
+          ],
+          [
+            40.8268,
+            16.5491
+          ],
+          [
+            40.82898,
+            16.54851
+          ],
+          [
+            40.82809,
+            16.53911
+          ]
+        ],
+        "22-23": [
+          [
+            40.82809,
+            16.53911
+          ],
+          [
+            40.82837,
+            16.542
+          ],
+          [
+            40.82983,
+            16.54179
+          ],
+          [
+            40.83013,
+            16.54196
+          ],
+          [
+            40.83032,
+            16.54174
+          ],
+          [
+            40.83219,
+            16.54155
+          ],
+          [
+            40.8326,
+            16.54168
+          ],
+          [
+            40.83296,
+            16.54189
+          ],
+          [
+            40.83423,
+            16.54293
+          ],
+          [
+            40.83437,
+            16.5431
+          ],
+          [
+            40.8347,
+            16.54383
+          ]
+        ],
+        "23-24": [
+          [
+            40.83487,
+            16.5442
+          ],
+          [
+            40.83507,
+            16.54467
+          ],
+          [
+            40.83503,
+            16.54483
+          ],
+          [
+            40.8351,
+            16.54502
+          ],
+          [
+            40.83527,
+            16.54507
+          ],
+          [
+            40.83538,
+            16.54497
+          ],
+          [
+            40.83561,
+            16.54494
+          ],
+          [
+            40.83683,
+            16.54569
+          ],
+          [
+            40.8371,
+            16.54599
+          ],
+          [
+            40.83725,
+            16.54634
+          ],
+          [
+            40.83732,
+            16.547
+          ],
+          [
+            40.83732,
+            16.5512
+          ],
+          [
+            40.83738,
+            16.5523
           ]
         ]
       }
@@ -41520,11 +40913,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
+          "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
           "index": 24,
-          "name": "Via Mura Megalitiche ang. Via IV Novembre",
-          "lat": 40.835163,
-          "lon": 16.555218,
+          "name": "Via IV Novembre (fronte Via II Giugno)",
+          "lat": 40.836415,
+          "lon": 16.554113,
           "interpolated": true,
           "position": "exact"
         },
@@ -41780,7 +41173,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
+              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
               "index": 24,
               "time": "16:17",
               "served": true
@@ -42002,7 +41395,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
+              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
               "index": 24,
               "time": "12:32",
               "served": true
@@ -42232,7 +41625,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-mura-megalitiche-ang-via-iv-novembre",
+              "stopId": "stop-via-iv-novembre-fronte-via-ii-giugno",
               "index": 24,
               "time": "17:07",
               "served": true
@@ -46385,11 +45778,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-parisi-fronte-66",
+          "stopId": "stop-via-parisi-fronte-192-polivalente",
           "index": 4,
-          "name": "Via Parisi (fronte 66)",
-          "lat": 40.830593,
-          "lon": 16.54793,
+          "name": "Via Parisi (fronte 192 - Polivalente)",
+          "lat": 40.834291,
+          "lon": 16.545615,
           "interpolated": false,
           "position": "exact"
         },
@@ -46718,11 +46111,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+          "stopId": "stop-via-parisi-fronte-192-polivalente",
           "index": 41,
-          "name": "Via Parisi fronte civivo 192 (Polivalente)",
-          "lat": null,
-          "lon": null,
+          "name": "Via Parisi (fronte 192 - Polivalente)",
+          "lat": 40.834291,
+          "lon": 16.545615,
           "interpolated": false
         },
         {
@@ -46792,8 +46185,8 @@
           "stopId": "stop-via-carpentino-fronte-via-s-fortunato",
           "index": 49,
           "name": "Via Carpentino fronte Via S. Fortunato",
-          "lat": null,
-          "lon": null,
+          "lat": 40.819116,
+          "lon": 16.563136,
           "interpolated": false
         },
         {
@@ -46809,8 +46202,8 @@
           "stopId": "stop-via-treviso-27",
           "index": 51,
           "name": "Via Treviso, 27",
-          "lat": 40.818655,
-          "lon": 16.555712,
+          "lat": 40.818656,
+          "lon": 16.555719,
           "interpolated": false,
           "position": "exact"
         },
@@ -46858,7 +46251,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "05:19",
               "served": true
@@ -47014,7 +46407,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "05:18",
               "served": true
@@ -47174,7 +46567,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "06:19",
               "served": true
@@ -47330,7 +46723,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "06:18",
               "served": true
@@ -47490,7 +46883,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "06:34",
               "served": true
@@ -47650,7 +47043,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "07:19",
               "served": true
@@ -47806,7 +47199,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "07:18",
               "served": true
@@ -47966,7 +47359,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-66",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 4,
               "time": "10:14",
               "served": true
@@ -48204,7 +47597,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": "11:28",
               "served": true
@@ -48384,7 +47777,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": "12:38",
               "served": true
@@ -48564,7 +47957,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": "13:38",
               "served": true
@@ -48744,7 +48137,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": "14:38",
               "served": true
@@ -48928,7 +48321,7 @@
               "served": false
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": null,
               "served": false
@@ -49112,7 +48505,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": "17:23",
               "served": true
@@ -49296,7 +48689,7 @@
               "served": false
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": null,
               "served": false
@@ -49480,7 +48873,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-parisi-fronte-civivo-192-polivalente",
+              "stopId": "stop-via-parisi-fronte-192-polivalente",
               "index": 41,
               "time": "18:43",
               "served": true
@@ -49564,7 +48957,14 @@
       "noticeStart": "06:00",
       "noticeEnd": "15:00",
       "noticeWindows": null,
-      "noticeStops": [],
+      "noticeStops": [
+        "stop-via-treviso-50",
+        "stop-via-treviso-ang-via-manzoni",
+        "stop-via-carpentino-ang-via-s-fortunato",
+        "stop-via-treviso-ang-via-manzoni-2",
+        "stop-via-matera-118",
+        "stop-via-treviso-27"
+      ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che il giorno 28/12/2026 dalle 06:00 alle 15:00 su LINEA OSPEDALE 1 LINEA JESCE LINEA LA MARTELLA saranno SOPPRESSE - Via Treviso 50 - Via Treviso fronte 50 - Via Treviso ang. via Manzoni - Via Carpentino ang. via S. Fortunato - Via Matera 118",
       "moreNotices": null,
@@ -49835,232 +49235,6 @@
           [
             40.83738,
             16.55224
-          ]
-        ],
-        "3-4": [
-          [
-            40.83738,
-            16.55224
-          ],
-          [
-            40.83736,
-            16.55171
-          ],
-          [
-            40.83735,
-            16.55145
-          ],
-          [
-            40.83735,
-            16.55139
-          ],
-          [
-            40.83733,
-            16.55133
-          ],
-          [
-            40.83732,
-            16.5512
-          ],
-          [
-            40.83732,
-            16.547
-          ],
-          [
-            40.8373,
-            16.54658
-          ],
-          [
-            40.83725,
-            16.54634
-          ],
-          [
-            40.83719,
-            16.54616
-          ],
-          [
-            40.8371,
-            16.54599
-          ],
-          [
-            40.83699,
-            16.54584
-          ],
-          [
-            40.83683,
-            16.54569
-          ],
-          [
-            40.83638,
-            16.54542
-          ],
-          [
-            40.83561,
-            16.54494
-          ],
-          [
-            40.83542,
-            16.54479
-          ],
-          [
-            40.83542,
-            16.54475
-          ],
-          [
-            40.83541,
-            16.54472
-          ],
-          [
-            40.83539,
-            16.54467
-          ],
-          [
-            40.83537,
-            16.54463
-          ],
-          [
-            40.83533,
-            16.5446
-          ],
-          [
-            40.8353,
-            16.54457
-          ],
-          [
-            40.83525,
-            16.54456
-          ],
-          [
-            40.8352,
-            16.54456
-          ],
-          [
-            40.83515,
-            16.54458
-          ],
-          [
-            40.83512,
-            16.54461
-          ],
-          [
-            40.83509,
-            16.54463
-          ],
-          [
-            40.83507,
-            16.54467
-          ],
-          [
-            40.83505,
-            16.54472
-          ],
-          [
-            40.83504,
-            16.54477
-          ],
-          [
-            40.83503,
-            16.54483
-          ],
-          [
-            40.83501,
-            16.54497
-          ],
-          [
-            40.83499,
-            16.54504
-          ],
-          [
-            40.83496,
-            16.5451
-          ],
-          [
-            40.8349,
-            16.54514
-          ],
-          [
-            40.83483,
-            16.54519
-          ],
-          [
-            40.83463,
-            16.54536
-          ],
-          [
-            40.83413,
-            16.54578
-          ],
-          [
-            40.83405,
-            16.54585
-          ],
-          [
-            40.83368,
-            16.54617
-          ],
-          [
-            40.83365,
-            16.54619
-          ],
-          [
-            40.83351,
-            16.54629
-          ],
-          [
-            40.83342,
-            16.54634
-          ],
-          [
-            40.83289,
-            16.54664
-          ],
-          [
-            40.83269,
-            16.54675
-          ],
-          [
-            40.83259,
-            16.54681
-          ],
-          [
-            40.83218,
-            16.54704
-          ],
-          [
-            40.83203,
-            16.54711
-          ],
-          [
-            40.83165,
-            16.54734
-          ],
-          [
-            40.83162,
-            16.54735
-          ],
-          [
-            40.83157,
-            16.54739
-          ],
-          [
-            40.83141,
-            16.54748
-          ],
-          [
-            40.83115,
-            16.54764
-          ],
-          [
-            40.83085,
-            16.54782
-          ],
-          [
-            40.83063,
-            16.54796
-          ],
-          [
-            40.83061,
-            16.54797
           ]
         ],
         "5-6": [
@@ -57812,13 +56986,13 @@
           ],
           [
             40.81862,
-            16.55571
+            16.55572
           ]
         ],
         "51-52": [
           [
             40.81862,
-            16.55571
+            16.55572
           ],
           [
             40.81862,
@@ -57839,6 +57013,238 @@
           [
             40.81837,
             16.55392
+          ]
+        ],
+        "3-4": [
+          [
+            40.83738,
+            16.5523
+          ],
+          [
+            40.83732,
+            16.5512
+          ],
+          [
+            40.83732,
+            16.547
+          ],
+          [
+            40.8373,
+            16.54658
+          ],
+          [
+            40.83719,
+            16.54616
+          ],
+          [
+            40.83699,
+            16.54583
+          ],
+          [
+            40.83683,
+            16.54569
+          ],
+          [
+            40.83561,
+            16.54494
+          ],
+          [
+            40.8353,
+            16.54457
+          ],
+          [
+            40.83509,
+            16.54463
+          ],
+          [
+            40.83496,
+            16.5451
+          ],
+          [
+            40.83427,
+            16.54566
+          ]
+        ],
+        "4-5": [
+          [
+            40.83427,
+            16.54566
+          ],
+          [
+            40.83342,
+            16.54634
+          ],
+          [
+            40.83062,
+            16.54796
+          ]
+        ],
+        "40-41": [
+          [
+            40.83738,
+            16.5523
+          ],
+          [
+            40.83732,
+            16.5512
+          ],
+          [
+            40.83732,
+            16.547
+          ],
+          [
+            40.8373,
+            16.54658
+          ],
+          [
+            40.83719,
+            16.54616
+          ],
+          [
+            40.83699,
+            16.54583
+          ],
+          [
+            40.83683,
+            16.54569
+          ],
+          [
+            40.83561,
+            16.54494
+          ],
+          [
+            40.8353,
+            16.54457
+          ],
+          [
+            40.83509,
+            16.54463
+          ],
+          [
+            40.83496,
+            16.5451
+          ],
+          [
+            40.83427,
+            16.54566
+          ]
+        ],
+        "41-42": [
+          [
+            40.83427,
+            16.54566
+          ],
+          [
+            40.83342,
+            16.54634
+          ],
+          [
+            40.83062,
+            16.54796
+          ]
+        ],
+        "38-49": [
+          [
+            40.82569,
+            16.56546
+          ],
+          [
+            40.82541,
+            16.56627
+          ],
+          [
+            40.82513,
+            16.56659
+          ],
+          [
+            40.82511,
+            16.56712
+          ],
+          [
+            40.82438,
+            16.56927
+          ],
+          [
+            40.82445,
+            16.56938
+          ],
+          [
+            40.82497,
+            16.56965
+          ],
+          [
+            40.82524,
+            16.56989
+          ],
+          [
+            40.82529,
+            16.57029
+          ],
+          [
+            40.8252,
+            16.57046
+          ],
+          [
+            40.8247,
+            16.57058
+          ],
+          [
+            40.81963,
+            16.56964
+          ],
+          [
+            40.81882,
+            16.56921
+          ],
+          [
+            40.81795,
+            16.56844
+          ],
+          [
+            40.81742,
+            16.56778
+          ],
+          [
+            40.81717,
+            16.56728
+          ],
+          [
+            40.81702,
+            16.56661
+          ],
+          [
+            40.81704,
+            16.56619
+          ],
+          [
+            40.81721,
+            16.56544
+          ],
+          [
+            40.81762,
+            16.56445
+          ],
+          [
+            40.81823,
+            16.56396
+          ],
+          [
+            40.81913,
+            16.56309
+          ]
+        ],
+        "49-50": [
+          [
+            40.81913,
+            16.56309
+          ],
+          [
+            40.8198,
+            16.56257
+          ],
+          [
+            40.81878,
+            16.55958
           ]
         ]
       }
@@ -57889,11 +57295,11 @@
           "position": "exact"
         },
         {
-          "stopId": "stop-via-martiri",
+          "stopId": "stop-viale-martiri-83",
           "index": 5,
-          "name": "Via Martiri",
-          "lat": 40.824077,
-          "lon": 16.553964,
+          "name": "Viale Martiri, 83",
+          "lat": 40.823785,
+          "lon": 16.557452,
           "interpolated": false,
           "position": "estimated"
         },
@@ -57928,8 +57334,8 @@
           "stopId": "stop-via-treviso-27",
           "index": 9,
           "name": "Via Treviso, 27",
-          "lat": 40.818655,
-          "lon": 16.555712,
+          "lat": 40.818656,
+          "lon": 16.555719,
           "interpolated": false,
           "position": "exact"
         },
@@ -58091,7 +57497,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-martiri",
+              "stopId": "stop-viale-martiri-83",
               "index": 5,
               "time": "05:14",
               "served": true
@@ -58255,7 +57661,7 @@
               "served": true
             },
             {
-              "stopId": "stop-via-martiri",
+              "stopId": "stop-viale-martiri-83",
               "index": 5,
               "time": "11:14",
               "served": true
@@ -58396,7 +57802,8 @@
         "stop-via-matera-118",
         "stop-via-treviso-50",
         "stop-via-treviso-ang-via-manzoni",
-        "stop-via-carpentino-ang-via-s-fortunato"
+        "stop-via-carpentino-ang-via-s-fortunato",
+        "stop-via-treviso-27"
       ],
       "noticeOnlyAt": null,
       "noticeText": "Si comunica che il giorno 28/12/2026 dalle 06:00 alle 15:00 su LINEA OSPEDALE 1 LINEA JESCE LINEA LA MARTELLA saranno SOPPRESSE - Via Treviso 50 - Via Treviso fronte 50 - Via Treviso ang. via Manzoni - Via Carpentino ang. via S. Fortunato - Via Matera 118",
@@ -58606,166 +58013,6 @@
           [
             40.82432,
             16.55199
-          ]
-        ],
-        "4-5": [
-          [
-            40.82432,
-            16.55199
-          ],
-          [
-            40.8243,
-            16.5522
-          ],
-          [
-            40.82424,
-            16.5526
-          ],
-          [
-            40.82423,
-            16.55272
-          ],
-          [
-            40.82419,
-            16.55309
-          ],
-          [
-            40.82418,
-            16.55321
-          ],
-          [
-            40.82417,
-            16.55336
-          ],
-          [
-            40.82416,
-            16.55345
-          ],
-          [
-            40.82411,
-            16.55397
-          ]
-        ],
-        "5-6": [
-          [
-            40.82411,
-            16.55397
-          ],
-          [
-            40.82409,
-            16.55419
-          ],
-          [
-            40.82408,
-            16.55427
-          ],
-          [
-            40.82408,
-            16.55434
-          ],
-          [
-            40.82406,
-            16.55455
-          ],
-          [
-            40.82405,
-            16.55461
-          ],
-          [
-            40.82404,
-            16.55468
-          ],
-          [
-            40.82402,
-            16.5549
-          ],
-          [
-            40.82399,
-            16.55514
-          ],
-          [
-            40.82398,
-            16.55522
-          ],
-          [
-            40.82394,
-            16.55565
-          ],
-          [
-            40.82389,
-            16.55613
-          ],
-          [
-            40.82384,
-            16.55659
-          ],
-          [
-            40.82379,
-            16.55703
-          ],
-          [
-            40.82374,
-            16.55754
-          ],
-          [
-            40.82373,
-            16.55762
-          ],
-          [
-            40.82372,
-            16.55774
-          ],
-          [
-            40.82364,
-            16.55839
-          ],
-          [
-            40.8236,
-            16.55883
-          ],
-          [
-            40.82354,
-            16.55939
-          ],
-          [
-            40.8235,
-            16.55973
-          ],
-          [
-            40.82349,
-            16.55987
-          ],
-          [
-            40.82349,
-            16.55989
-          ],
-          [
-            40.82348,
-            16.55991
-          ],
-          [
-            40.82346,
-            16.56012
-          ],
-          [
-            40.82343,
-            16.56033
-          ],
-          [
-            40.82342,
-            16.56045
-          ],
-          [
-            40.82338,
-            16.56082
-          ],
-          [
-            40.82337,
-            16.56091
-          ],
-          [
-            40.82336,
-            16.561
           ]
         ],
         "6-7": [
@@ -59003,13 +58250,13 @@
           ],
           [
             40.81862,
-            16.55571
+            16.55572
           ]
         ],
         "9-10": [
           [
             40.81862,
-            16.55571
+            16.55572
           ],
           [
             40.81862,
@@ -62565,6 +61812,26 @@
             40.82861,
             16.54461
           ]
+        ],
+        "4-5": [
+          [
+            40.8243,
+            16.5522
+          ],
+          [
+            40.82378,
+            16.55718
+          ]
+        ],
+        "5-6": [
+          [
+            40.82373,
+            16.55762
+          ],
+          [
+            40.82338,
+            16.56082
+          ]
         ]
       }
     },
@@ -62596,20 +61863,20 @@
           "position": "estimated"
         },
         {
-          "stopId": "stop-gravina-via-bari",
+          "stopId": "stop-gravina-via-bari-hotel-peucetia",
           "index": 3,
-          "name": "GRAVINA | Via Bari",
-          "lat": 40.818065,
-          "lon": 16.43107,
+          "name": "GRAVINA | Via Bari (Hotel Peucetia)",
+          "lat": 40.818039,
+          "lon": 16.429796,
           "interpolated": false,
           "position": "estimated"
         },
         {
           "stopId": "stop-gravina-via-bari",
           "index": 4,
-          "name": "GRAVINA | Via Bari",
-          "lat": 40.818065,
-          "lon": 16.43107,
+          "name": "GRAVINA | Via Bari (distributore)",
+          "lat": 40.817664,
+          "lon": 16.425798,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62760,18 +62027,18 @@
         {
           "stopId": "stop-gravina-via-bari-2",
           "index": 21,
-          "name": "GRAVINA - Via Bari",
-          "lat": 40.818065,
-          "lon": 16.43107,
+          "name": "GRAVINA - Via Bari (distributore)",
+          "lat": 40.81747,
+          "lon": 16.425709,
           "interpolated": false,
           "position": "estimated"
         },
         {
-          "stopId": "stop-gravina-via-bari-2",
+          "stopId": "stop-gravina-via-bari-hotel-peucetia-2",
           "index": 22,
-          "name": "GRAVINA - Via Bari",
-          "lat": 40.818065,
-          "lon": 16.43107,
+          "name": "GRAVINA - Via Bari (Hotel Peucetia)",
+          "lat": 40.817954,
+          "lon": 16.430221,
           "interpolated": false,
           "position": "estimated"
         },
@@ -62823,7 +62090,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia",
               "index": 3,
               "time": "04:15",
               "served": true
@@ -62954,7 +62221,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari-2",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia-2",
               "index": 22,
               "time": "06:49",
               "served": true
@@ -63001,7 +62268,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia",
               "index": 3,
               "time": "12:10",
               "served": true
@@ -63132,7 +62399,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari-2",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia-2",
               "index": 22,
               "time": "14:49",
               "served": true
@@ -63179,7 +62446,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia",
               "index": 3,
               "time": "20:10",
               "served": true
@@ -63310,7 +62577,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari-2",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia-2",
               "index": 22,
               "time": "22:49",
               "served": true
@@ -63352,7 +62619,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia",
               "index": 3,
               "time": "20:10",
               "served": true
@@ -63478,7 +62745,7 @@
               "served": true
             },
             {
-              "stopId": "stop-gravina-via-bari-2",
+              "stopId": "stop-gravina-via-bari-hotel-peucetia-2",
               "index": 22,
               "time": "22:49",
               "served": true
@@ -63789,614 +63056,6 @@
           [
             40.81994,
             16.54294
-          ]
-        ],
-        "2-3": [
-          [
-            40.81994,
-            16.54294
-          ],
-          [
-            40.81953,
-            16.54424
-          ],
-          [
-            40.81914,
-            16.54395
-          ],
-          [
-            40.81906,
-            16.54389
-          ],
-          [
-            40.81886,
-            16.54374
-          ],
-          [
-            40.8188,
-            16.5437
-          ],
-          [
-            40.81876,
-            16.54364
-          ],
-          [
-            40.81873,
-            16.54358
-          ],
-          [
-            40.81872,
-            16.54353
-          ],
-          [
-            40.8187,
-            16.54347
-          ],
-          [
-            40.81868,
-            16.54343
-          ],
-          [
-            40.81868,
-            16.54335
-          ],
-          [
-            40.81868,
-            16.54327
-          ],
-          [
-            40.81869,
-            16.54319
-          ],
-          [
-            40.81872,
-            16.54305
-          ],
-          [
-            40.81896,
-            16.54231
-          ],
-          [
-            40.82249,
-            16.53121
-          ],
-          [
-            40.82253,
-            16.53106
-          ],
-          [
-            40.82257,
-            16.53092
-          ],
-          [
-            40.82261,
-            16.53081
-          ],
-          [
-            40.82265,
-            16.53065
-          ],
-          [
-            40.82269,
-            16.53052
-          ],
-          [
-            40.82477,
-            16.52399
-          ],
-          [
-            40.82481,
-            16.52387
-          ],
-          [
-            40.82486,
-            16.52371
-          ],
-          [
-            40.82492,
-            16.52352
-          ],
-          [
-            40.82505,
-            16.52313
-          ],
-          [
-            40.82547,
-            16.52166
-          ],
-          [
-            40.8259,
-            16.51997
-          ],
-          [
-            40.82612,
-            16.51899
-          ],
-          [
-            40.8268,
-            16.5154
-          ],
-          [
-            40.82687,
-            16.51509
-          ],
-          [
-            40.82727,
-            16.51299
-          ],
-          [
-            40.82733,
-            16.51267
-          ],
-          [
-            40.82789,
-            16.50965
-          ],
-          [
-            40.82804,
-            16.5087
-          ],
-          [
-            40.82813,
-            16.50772
-          ],
-          [
-            40.82816,
-            16.50661
-          ],
-          [
-            40.82813,
-            16.50585
-          ],
-          [
-            40.82804,
-            16.50492
-          ],
-          [
-            40.8279,
-            16.50401
-          ],
-          [
-            40.82746,
-            16.50186
-          ],
-          [
-            40.82618,
-            16.49582
-          ],
-          [
-            40.82577,
-            16.49387
-          ],
-          [
-            40.82505,
-            16.49046
-          ],
-          [
-            40.82485,
-            16.48954
-          ],
-          [
-            40.82405,
-            16.48575
-          ],
-          [
-            40.82391,
-            16.48509
-          ],
-          [
-            40.82353,
-            16.48322
-          ],
-          [
-            40.82292,
-            16.48034
-          ],
-          [
-            40.82255,
-            16.4785
-          ],
-          [
-            40.82248,
-            16.47807
-          ],
-          [
-            40.82243,
-            16.47776
-          ],
-          [
-            40.82235,
-            16.47705
-          ],
-          [
-            40.82233,
-            16.47688
-          ],
-          [
-            40.82223,
-            16.47584
-          ],
-          [
-            40.82203,
-            16.47358
-          ],
-          [
-            40.8217,
-            16.47011
-          ],
-          [
-            40.82155,
-            16.4685
-          ],
-          [
-            40.82152,
-            16.46813
-          ],
-          [
-            40.82147,
-            16.46759
-          ],
-          [
-            40.82125,
-            16.46524
-          ],
-          [
-            40.82084,
-            16.46071
-          ],
-          [
-            40.8208,
-            16.46027
-          ],
-          [
-            40.82066,
-            16.45884
-          ],
-          [
-            40.8206,
-            16.45788
-          ],
-          [
-            40.82041,
-            16.45583
-          ],
-          [
-            40.82031,
-            16.45503
-          ],
-          [
-            40.81993,
-            16.45105
-          ],
-          [
-            40.81988,
-            16.45046
-          ],
-          [
-            40.81981,
-            16.44972
-          ],
-          [
-            40.81968,
-            16.44839
-          ],
-          [
-            40.81967,
-            16.44827
-          ],
-          [
-            40.81958,
-            16.44741
-          ],
-          [
-            40.81964,
-            16.44692
-          ],
-          [
-            40.81966,
-            16.4469
-          ],
-          [
-            40.81967,
-            16.44688
-          ],
-          [
-            40.81969,
-            16.44686
-          ],
-          [
-            40.81969,
-            16.44683
-          ],
-          [
-            40.81969,
-            16.4468
-          ],
-          [
-            40.81969,
-            16.44677
-          ],
-          [
-            40.81967,
-            16.44674
-          ],
-          [
-            40.81966,
-            16.44673
-          ],
-          [
-            40.81965,
-            16.44671
-          ],
-          [
-            40.81959,
-            16.44661
-          ],
-          [
-            40.81953,
-            16.44647
-          ],
-          [
-            40.81948,
-            16.44629
-          ],
-          [
-            40.81928,
-            16.44405
-          ],
-          [
-            40.81923,
-            16.44343
-          ],
-          [
-            40.81917,
-            16.44277
-          ],
-          [
-            40.81899,
-            16.44082
-          ],
-          [
-            40.81884,
-            16.43935
-          ],
-          [
-            40.81878,
-            16.43892
-          ],
-          [
-            40.81878,
-            16.43877
-          ],
-          [
-            40.81876,
-            16.43857
-          ],
-          [
-            40.81873,
-            16.4384
-          ],
-          [
-            40.81873,
-            16.43832
-          ],
-          [
-            40.81873,
-            16.43808
-          ],
-          [
-            40.81875,
-            16.43795
-          ],
-          [
-            40.81876,
-            16.43788
-          ],
-          [
-            40.81877,
-            16.43785
-          ],
-          [
-            40.81877,
-            16.43782
-          ],
-          [
-            40.81878,
-            16.43776
-          ],
-          [
-            40.81876,
-            16.43771
-          ],
-          [
-            40.81874,
-            16.43767
-          ],
-          [
-            40.81871,
-            16.43765
-          ],
-          [
-            40.81868,
-            16.43753
-          ],
-          [
-            40.81861,
-            16.43685
-          ],
-          [
-            40.8183,
-            16.43359
-          ],
-          [
-            40.81815,
-            16.43192
-          ],
-          [
-            40.81806,
-            16.43107
-          ]
-        ],
-        "4-5": [
-          [
-            40.81806,
-            16.43107
-          ],
-          [
-            40.81804,
-            16.4308
-          ],
-          [
-            40.81803,
-            16.43072
-          ],
-          [
-            40.81797,
-            16.43011
-          ],
-          [
-            40.81796,
-            16.42997
-          ],
-          [
-            40.81792,
-            16.42958
-          ],
-          [
-            40.81791,
-            16.4295
-          ],
-          [
-            40.81788,
-            16.42905
-          ],
-          [
-            40.81786,
-            16.42889
-          ],
-          [
-            40.81783,
-            16.42848
-          ],
-          [
-            40.81782,
-            16.42836
-          ],
-          [
-            40.81777,
-            16.42787
-          ],
-          [
-            40.81776,
-            16.42768
-          ],
-          [
-            40.81774,
-            16.42758
-          ],
-          [
-            40.8177,
-            16.42717
-          ],
-          [
-            40.81766,
-            16.4267
-          ],
-          [
-            40.81765,
-            16.42664
-          ],
-          [
-            40.81765,
-            16.42661
-          ],
-          [
-            40.81761,
-            16.42619
-          ],
-          [
-            40.8176,
-            16.42609
-          ],
-          [
-            40.81754,
-            16.42539
-          ],
-          [
-            40.81753,
-            16.42528
-          ],
-          [
-            40.81727,
-            16.42492
-          ],
-          [
-            40.81686,
-            16.42439
-          ],
-          [
-            40.81681,
-            16.42433
-          ],
-          [
-            40.81674,
-            16.42423
-          ],
-          [
-            40.81663,
-            16.42408
-          ],
-          [
-            40.8164,
-            16.42378
-          ],
-          [
-            40.81616,
-            16.42348
-          ],
-          [
-            40.81614,
-            16.42345
-          ],
-          [
-            40.81603,
-            16.42329
-          ],
-          [
-            40.81591,
-            16.42311
-          ],
-          [
-            40.81577,
-            16.42292
-          ],
-          [
-            40.81559,
-            16.42258
-          ],
-          [
-            40.81544,
-            16.42227
-          ],
-          [
-            40.81541,
-            16.42222
-          ],
-          [
-            40.81533,
-            16.42207
-          ],
-          [
-            40.81524,
-            16.42188
-          ],
-          [
-            40.81519,
-            16.42176
-          ],
-          [
-            40.81507,
-            16.4215
           ]
         ],
         "5-6": [
@@ -73495,742 +72154,6 @@
             16.4215
           ]
         ],
-        "20-21": [
-          [
-            40.81507,
-            16.4215
-          ],
-          [
-            40.81519,
-            16.42176
-          ],
-          [
-            40.81524,
-            16.42188
-          ],
-          [
-            40.81533,
-            16.42207
-          ],
-          [
-            40.81541,
-            16.42222
-          ],
-          [
-            40.81544,
-            16.42227
-          ],
-          [
-            40.81559,
-            16.42258
-          ],
-          [
-            40.81577,
-            16.42292
-          ],
-          [
-            40.81591,
-            16.42311
-          ],
-          [
-            40.81603,
-            16.42329
-          ],
-          [
-            40.81614,
-            16.42345
-          ],
-          [
-            40.81616,
-            16.42348
-          ],
-          [
-            40.8164,
-            16.42378
-          ],
-          [
-            40.81663,
-            16.42408
-          ],
-          [
-            40.81674,
-            16.42423
-          ],
-          [
-            40.81681,
-            16.42433
-          ],
-          [
-            40.81686,
-            16.42439
-          ],
-          [
-            40.81727,
-            16.42492
-          ],
-          [
-            40.81753,
-            16.42528
-          ],
-          [
-            40.81754,
-            16.42539
-          ],
-          [
-            40.8176,
-            16.42609
-          ],
-          [
-            40.81761,
-            16.42619
-          ],
-          [
-            40.81765,
-            16.42661
-          ],
-          [
-            40.81765,
-            16.42664
-          ],
-          [
-            40.81766,
-            16.4267
-          ],
-          [
-            40.8177,
-            16.42717
-          ],
-          [
-            40.81774,
-            16.42758
-          ],
-          [
-            40.81776,
-            16.42768
-          ],
-          [
-            40.81777,
-            16.42787
-          ],
-          [
-            40.81782,
-            16.42836
-          ],
-          [
-            40.81783,
-            16.42848
-          ],
-          [
-            40.81786,
-            16.42889
-          ],
-          [
-            40.81788,
-            16.42905
-          ],
-          [
-            40.81791,
-            16.4295
-          ],
-          [
-            40.81792,
-            16.42958
-          ],
-          [
-            40.81796,
-            16.42997
-          ],
-          [
-            40.81797,
-            16.43011
-          ],
-          [
-            40.81803,
-            16.43072
-          ],
-          [
-            40.81804,
-            16.4308
-          ],
-          [
-            40.81806,
-            16.43107
-          ]
-        ],
-        "22-23": [
-          [
-            40.81806,
-            16.43107
-          ],
-          [
-            40.81815,
-            16.43192
-          ],
-          [
-            40.8183,
-            16.43359
-          ],
-          [
-            40.81861,
-            16.43685
-          ],
-          [
-            40.81862,
-            16.43754
-          ],
-          [
-            40.81857,
-            16.43787
-          ],
-          [
-            40.81851,
-            16.43805
-          ],
-          [
-            40.81849,
-            16.43811
-          ],
-          [
-            40.81844,
-            16.43822
-          ],
-          [
-            40.81843,
-            16.43828
-          ],
-          [
-            40.81843,
-            16.43835
-          ],
-          [
-            40.81844,
-            16.43842
-          ],
-          [
-            40.81847,
-            16.43848
-          ],
-          [
-            40.81851,
-            16.43852
-          ],
-          [
-            40.81854,
-            16.43854
-          ],
-          [
-            40.81859,
-            16.43854
-          ],
-          [
-            40.81862,
-            16.43856
-          ],
-          [
-            40.81868,
-            16.43862
-          ],
-          [
-            40.81871,
-            16.43869
-          ],
-          [
-            40.81878,
-            16.43892
-          ],
-          [
-            40.81884,
-            16.43935
-          ],
-          [
-            40.81899,
-            16.44082
-          ],
-          [
-            40.81917,
-            16.44277
-          ],
-          [
-            40.81923,
-            16.44343
-          ],
-          [
-            40.81928,
-            16.44405
-          ],
-          [
-            40.81948,
-            16.44629
-          ],
-          [
-            40.81949,
-            16.44649
-          ],
-          [
-            40.8195,
-            16.44665
-          ],
-          [
-            40.81953,
-            16.4468
-          ],
-          [
-            40.81953,
-            16.44683
-          ],
-          [
-            40.81953,
-            16.44685
-          ],
-          [
-            40.81958,
-            16.44741
-          ],
-          [
-            40.81967,
-            16.44827
-          ],
-          [
-            40.81968,
-            16.44839
-          ],
-          [
-            40.81981,
-            16.44972
-          ],
-          [
-            40.81988,
-            16.45046
-          ],
-          [
-            40.81993,
-            16.45105
-          ],
-          [
-            40.82031,
-            16.45503
-          ],
-          [
-            40.82033,
-            16.45549
-          ],
-          [
-            40.82032,
-            16.45578
-          ],
-          [
-            40.82028,
-            16.45609
-          ],
-          [
-            40.82024,
-            16.4563
-          ],
-          [
-            40.82018,
-            16.45653
-          ],
-          [
-            40.81995,
-            16.45709
-          ],
-          [
-            40.81989,
-            16.45719
-          ],
-          [
-            40.81982,
-            16.45726
-          ],
-          [
-            40.81973,
-            16.45731
-          ],
-          [
-            40.81963,
-            16.45731
-          ],
-          [
-            40.81954,
-            16.45729
-          ],
-          [
-            40.81941,
-            16.4572
-          ],
-          [
-            40.81933,
-            16.45706
-          ],
-          [
-            40.81929,
-            16.45686
-          ],
-          [
-            40.81934,
-            16.45671
-          ],
-          [
-            40.81942,
-            16.45653
-          ],
-          [
-            40.81954,
-            16.45645
-          ],
-          [
-            40.81966,
-            16.45641
-          ],
-          [
-            40.81974,
-            16.45642
-          ],
-          [
-            40.81988,
-            16.45653
-          ],
-          [
-            40.81998,
-            16.4567
-          ],
-          [
-            40.8201,
-            16.45687
-          ],
-          [
-            40.82033,
-            16.45738
-          ],
-          [
-            40.82048,
-            16.45788
-          ],
-          [
-            40.8206,
-            16.45842
-          ],
-          [
-            40.82066,
-            16.45884
-          ],
-          [
-            40.8208,
-            16.46027
-          ],
-          [
-            40.82084,
-            16.46071
-          ],
-          [
-            40.82125,
-            16.46524
-          ],
-          [
-            40.82147,
-            16.46759
-          ],
-          [
-            40.82152,
-            16.46813
-          ],
-          [
-            40.82155,
-            16.4685
-          ],
-          [
-            40.8217,
-            16.47011
-          ],
-          [
-            40.82203,
-            16.47358
-          ],
-          [
-            40.82223,
-            16.47584
-          ],
-          [
-            40.82233,
-            16.47688
-          ],
-          [
-            40.82235,
-            16.47705
-          ],
-          [
-            40.82243,
-            16.47776
-          ],
-          [
-            40.82248,
-            16.47807
-          ],
-          [
-            40.82255,
-            16.4785
-          ],
-          [
-            40.82292,
-            16.48034
-          ],
-          [
-            40.82353,
-            16.48322
-          ],
-          [
-            40.82391,
-            16.48509
-          ],
-          [
-            40.82405,
-            16.48575
-          ],
-          [
-            40.82485,
-            16.48954
-          ],
-          [
-            40.82505,
-            16.49046
-          ],
-          [
-            40.82577,
-            16.49387
-          ],
-          [
-            40.82618,
-            16.49582
-          ],
-          [
-            40.82746,
-            16.50186
-          ],
-          [
-            40.8279,
-            16.50401
-          ],
-          [
-            40.82804,
-            16.50492
-          ],
-          [
-            40.82813,
-            16.50585
-          ],
-          [
-            40.82816,
-            16.50661
-          ],
-          [
-            40.82813,
-            16.50772
-          ],
-          [
-            40.82804,
-            16.5087
-          ],
-          [
-            40.82789,
-            16.50965
-          ],
-          [
-            40.82733,
-            16.51267
-          ],
-          [
-            40.82727,
-            16.51299
-          ],
-          [
-            40.82687,
-            16.51509
-          ],
-          [
-            40.8268,
-            16.5154
-          ],
-          [
-            40.82612,
-            16.51899
-          ],
-          [
-            40.8259,
-            16.51997
-          ],
-          [
-            40.82547,
-            16.52166
-          ],
-          [
-            40.82505,
-            16.52313
-          ],
-          [
-            40.82492,
-            16.52352
-          ],
-          [
-            40.82486,
-            16.52371
-          ],
-          [
-            40.82481,
-            16.52387
-          ],
-          [
-            40.82477,
-            16.52399
-          ],
-          [
-            40.82269,
-            16.53052
-          ],
-          [
-            40.82265,
-            16.53065
-          ],
-          [
-            40.82261,
-            16.53081
-          ],
-          [
-            40.82257,
-            16.53092
-          ],
-          [
-            40.82253,
-            16.53106
-          ],
-          [
-            40.82249,
-            16.53121
-          ],
-          [
-            40.81896,
-            16.54231
-          ],
-          [
-            40.81872,
-            16.54305
-          ],
-          [
-            40.81869,
-            16.54314
-          ],
-          [
-            40.81865,
-            16.5432
-          ],
-          [
-            40.81862,
-            16.54325
-          ],
-          [
-            40.81859,
-            16.54329
-          ],
-          [
-            40.81856,
-            16.54332
-          ],
-          [
-            40.81852,
-            16.54335
-          ],
-          [
-            40.81848,
-            16.54337
-          ],
-          [
-            40.81847,
-            16.54339
-          ],
-          [
-            40.81845,
-            16.54341
-          ],
-          [
-            40.81843,
-            16.54347
-          ],
-          [
-            40.81842,
-            16.54353
-          ],
-          [
-            40.81842,
-            16.54355
-          ],
-          [
-            40.81842,
-            16.54357
-          ],
-          [
-            40.81842,
-            16.54359
-          ],
-          [
-            40.81845,
-            16.54365
-          ],
-          [
-            40.81848,
-            16.54369
-          ],
-          [
-            40.81853,
-            16.54372
-          ],
-          [
-            40.81858,
-            16.54372
-          ],
-          [
-            40.81859,
-            16.54372
-          ],
-          [
-            40.81861,
-            16.54371
-          ],
-          [
-            40.81866,
-            16.5437
-          ],
-          [
-            40.8187,
-            16.54369
-          ],
-          [
-            40.81874,
-            16.5437
-          ],
-          [
-            40.8188,
-            16.54371
-          ],
-          [
-            40.81886,
-            16.54374
-          ],
-          [
-            40.81906,
-            16.54389
-          ],
-          [
-            40.81914,
-            16.54395
-          ],
-          [
-            40.81953,
-            16.54424
-          ],
-          [
-            40.81993,
-            16.54297
-          ]
-        ],
         "23-24": [
           [
             40.81993,
@@ -74624,6 +72547,310 @@
             40.81792,
             16.56421
           ]
+        ],
+        "2-3": [
+          [
+            40.81994,
+            16.54296
+          ],
+          [
+            40.81953,
+            16.54424
+          ],
+          [
+            40.81886,
+            16.54374
+          ],
+          [
+            40.81876,
+            16.54365
+          ],
+          [
+            40.81869,
+            16.54343
+          ],
+          [
+            40.81872,
+            16.54305
+          ],
+          [
+            40.82505,
+            16.52313
+          ],
+          [
+            40.82547,
+            16.52166
+          ],
+          [
+            40.82611,
+            16.51899
+          ],
+          [
+            40.82789,
+            16.50965
+          ],
+          [
+            40.82813,
+            16.50772
+          ],
+          [
+            40.82816,
+            16.50661
+          ],
+          [
+            40.82803,
+            16.50492
+          ],
+          [
+            40.8279,
+            16.50401
+          ],
+          [
+            40.82292,
+            16.48034
+          ],
+          [
+            40.82243,
+            16.47776
+          ],
+          [
+            40.82041,
+            16.45583
+          ],
+          [
+            40.81958,
+            16.44741
+          ],
+          [
+            40.81969,
+            16.44676
+          ],
+          [
+            40.81948,
+            16.44629
+          ],
+          [
+            40.81873,
+            16.43841
+          ],
+          [
+            40.81877,
+            16.43776
+          ],
+          [
+            40.81868,
+            16.43753
+          ],
+          [
+            40.81797,
+            16.43011
+          ]
+        ],
+        "3-4": [
+          [
+            40.81792,
+            16.42958
+          ],
+          [
+            40.8176,
+            16.42609
+          ]
+        ],
+        "4-5": [
+          [
+            40.81757,
+            16.42576
+          ],
+          [
+            40.81753,
+            16.42528
+          ],
+          [
+            40.81577,
+            16.42292
+          ],
+          [
+            40.81505,
+            16.42146
+          ]
+        ],
+        "20-21": [
+          [
+            40.81505,
+            16.42146
+          ],
+          [
+            40.81577,
+            16.42292
+          ],
+          [
+            40.81753,
+            16.42528
+          ]
+        ],
+        "21-22": [
+          [
+            40.8176,
+            16.42609
+          ],
+          [
+            40.81797,
+            16.43011
+          ]
+        ],
+        "22-23": [
+          [
+            40.81799,
+            16.43031
+          ],
+          [
+            40.81861,
+            16.43686
+          ],
+          [
+            40.81862,
+            16.43754
+          ],
+          [
+            40.81857,
+            16.43788
+          ],
+          [
+            40.81843,
+            16.43828
+          ],
+          [
+            40.81844,
+            16.43842
+          ],
+          [
+            40.81868,
+            16.43862
+          ],
+          [
+            40.81884,
+            16.43935
+          ],
+          [
+            40.82031,
+            16.45503
+          ],
+          [
+            40.8202,
+            16.45562
+          ],
+          [
+            40.82004,
+            16.45581
+          ],
+          [
+            40.81983,
+            16.4559
+          ],
+          [
+            40.81956,
+            16.45584
+          ],
+          [
+            40.81907,
+            16.45538
+          ],
+          [
+            40.81871,
+            16.45515
+          ],
+          [
+            40.81923,
+            16.45561
+          ],
+          [
+            40.81996,
+            16.45656
+          ],
+          [
+            40.82033,
+            16.45739
+          ],
+          [
+            40.8206,
+            16.45842
+          ],
+          [
+            40.82243,
+            16.47776
+          ],
+          [
+            40.82292,
+            16.48034
+          ],
+          [
+            40.8279,
+            16.50401
+          ],
+          [
+            40.82803,
+            16.50492
+          ],
+          [
+            40.82816,
+            16.50661
+          ],
+          [
+            40.82813,
+            16.50772
+          ],
+          [
+            40.82789,
+            16.50965
+          ],
+          [
+            40.82611,
+            16.51899
+          ],
+          [
+            40.82547,
+            16.52166
+          ],
+          [
+            40.82505,
+            16.52313
+          ],
+          [
+            40.81872,
+            16.54305
+          ],
+          [
+            40.81852,
+            16.54334
+          ],
+          [
+            40.81861,
+            16.54335
+          ],
+          [
+            40.8187,
+            16.54347
+          ],
+          [
+            40.81869,
+            16.54361
+          ],
+          [
+            40.81861,
+            16.54371
+          ],
+          [
+            40.81886,
+            16.54374
+          ],
+          [
+            40.81953,
+            16.54424
+          ],
+          [
+            40.8198,
+            16.54338
+          ]
         ]
       }
     }
@@ -74806,9 +73033,9 @@
     },
     {
       "id": "stop-gravina-via-bari-2",
-      "name": "GRAVINA - Via Bari",
-      "lat": 40.818065,
-      "lon": 16.43107,
+      "name": "GRAVINA - Via Bari (distributore)",
+      "lat": 40.81747,
+      "lon": 16.425709,
       "lines": [
         "linea-melfi"
       ],
@@ -74846,9 +73073,9 @@
     },
     {
       "id": "stop-gravina-via-bari",
-      "name": "GRAVINA | Via Bari",
-      "lat": 40.818065,
-      "lon": 16.43107,
+      "name": "GRAVINA | Via Bari (distributore)",
+      "lat": 40.817664,
+      "lon": 16.425798,
       "lines": [
         "linea-melfi"
       ],
@@ -75279,6 +73506,7 @@
         "ospedale-1",
         "linea-ovest",
         "linea-scuola-1",
+        "linea-scuola-2",
         "linea-scuola-3"
       ],
       "position": "exact"
@@ -75290,9 +73518,7 @@
       "lon": 16.545907,
       "lines": [
         "ospedale-1",
-        "linea-ovest",
-        "linea-scuola-2",
-        "linea-scuola-3"
+        "linea-ovest"
       ],
       "position": "exact"
     },
@@ -75305,6 +73531,7 @@
         "ospedale-domenica-e-festivi",
         "linea-scuola-1",
         "linea-scuola-2",
+        "linea-scuola-3",
         "linea-scuola-4"
       ],
       "position": "exact"
@@ -75357,8 +73584,8 @@
     {
       "id": "stop-via-carpentino-fronte-via-s-fortunato",
       "name": "Via Carpentino fronte Via S. Fortunato",
-      "lat": null,
-      "lon": null,
+      "lat": 40.819116,
+      "lon": 16.563136,
       "lines": [
         "linea-jesce"
       ]
@@ -75432,7 +73659,8 @@
       "lon": 16.564304,
       "lines": [
         "ospedale-domenica-e-festivi",
-        "linea-scuola-2"
+        "linea-scuola-2",
+        "linea-scuola-3"
       ],
       "position": "exact"
     },
@@ -75443,19 +73671,7 @@
       "lon": 16.564237,
       "lines": [
         "linea-scuola-1",
-        "linea-scuola-2",
-        "linea-scuola-3"
-      ],
-      "position": "exact"
-    },
-    {
-      "id": "stop-via-dei-mille-103",
-      "name": "Via Dei Mille 103",
-      "lat": 40.826354,
-      "lon": 16.549546,
-      "lines": [
-        "ospedale-1",
-        "linea-ovest"
+        "linea-scuola-2"
       ],
       "position": "exact"
     },
@@ -75482,6 +73698,18 @@
         "linea-ovest",
         "pescariello-z-i",
         "linea-la-martella"
+      ],
+      "position": "exact"
+    },
+    {
+      "id": "stop-via-dei-mille-103",
+      "name": "Via Dei Mille, 103",
+      "lat": 40.826361,
+      "lon": 16.54954,
+      "lines": [
+        "ospedale-1",
+        "linea-ovest",
+        "linea-scuola-2"
       ],
       "position": "exact"
     },
@@ -75699,12 +73927,12 @@
     {
       "id": "stop-via-gravina-ang-via-del-melo",
       "name": "Via Gravina ang. Via del Melo",
-      "lat": 40.823777,
-      "lon": 16.557432,
+      "lat": 40.828093,
+      "lon": 16.539113,
       "lines": [
         "linea-scuola-3"
       ],
-      "position": "estimated"
+      "position": "exact"
     },
     {
       "id": "stop-via-iv-novembre-ang-via-ii-giugno",
@@ -75735,7 +73963,8 @@
       "lat": 40.834003,
       "lon": 16.554811,
       "lines": [
-        "ospedale-2"
+        "ospedale-2",
+        "navette-hub"
       ],
       "position": "exact"
     },
@@ -75746,7 +73975,8 @@
       "lon": 16.554113,
       "lines": [
         "ospedale-2",
-        "navette-hub"
+        "navette-hub",
+        "pescariello-z-i"
       ],
       "position": "exact"
     },
@@ -75813,16 +74043,6 @@
         "linea-scuola-3"
       ],
       "position": "exact"
-    },
-    {
-      "id": "stop-via-martiri",
-      "name": "Via Martiri",
-      "lat": 40.824077,
-      "lon": 16.553964,
-      "lines": [
-        "linea-la-martella"
-      ],
-      "position": "estimated"
     },
     {
       "id": "stop-via-matera-118",
@@ -75912,8 +74132,7 @@
         "linea-scuola-1",
         "linea-scuola-2",
         "linea-scuola-3",
-        "linea-scuola-4",
-        "pescariello-z-i"
+        "linea-scuola-4"
       ],
       "position": "exact"
     },
@@ -75986,7 +74205,8 @@
       "lines": [
         "navette-hub",
         "linea-scuola-2",
-        "pescariello-z-i"
+        "pescariello-z-i",
+        "linea-jesce"
       ],
       "position": "exact"
     },
@@ -76028,15 +74248,6 @@
         "pescariello-z-i"
       ],
       "position": "exact"
-    },
-    {
-      "id": "stop-via-parisi-fronte-civivo-192-polivalente",
-      "name": "Via Parisi fronte civivo 192 (Polivalente)",
-      "lat": null,
-      "lon": null,
-      "lines": [
-        "linea-jesce"
-      ]
     },
     {
       "id": "stop-via-pietro-colletta-204",
@@ -76229,8 +74440,8 @@
     {
       "id": "stop-via-treviso-27",
       "name": "Via Treviso, 27",
-      "lat": 40.818655,
-      "lon": 16.555712,
+      "lat": 40.818656,
+      "lon": 16.555719,
       "lines": [
         "ospedale-domenica-e-festivi",
         "linea-scuola-1",
@@ -76300,34 +74511,14 @@
       "position": "exact"
     },
     {
-      "id": "stop-viale-padre-pio",
-      "name": "Viale Padre Pio",
-      "lat": 40.830629,
-      "lon": 16.541718,
-      "lines": [
-        "linea-scuola-1",
-        "linea-scuola-3"
-      ],
-      "position": "street"
-    },
-    {
-      "id": "stop-viale-padre-pio-2",
-      "name": "Viale Padre Pio",
-      "lat": 40.830689,
-      "lon": 16.541663,
-      "lines": [
-        "linea-scuola-1",
-        "linea-scuola-3"
-      ],
-      "position": "street"
-    },
-    {
       "id": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico",
       "name": "Viale Padre Pio ( presso ingresso Istituto Tecnico)",
       "lat": 40.834062,
       "lon": 16.54259,
       "lines": [
-        "linea-ovest"
+        "linea-ovest",
+        "linea-scuola-1",
+        "linea-scuola-3"
       ],
       "position": "exact"
     },
@@ -76337,6 +74528,8 @@
       "lat": 40.834767,
       "lon": 16.544042,
       "lines": [
+        "linea-scuola-1",
+        "linea-scuola-3",
         "linea-scuola-4"
       ],
       "position": "exact"
@@ -76389,6 +74582,52 @@
         "linea-la-martella"
       ],
       "position": "estimated"
+    },
+    {
+      "id": "stop-gravina-via-bari-hotel-peucetia",
+      "name": "GRAVINA | Via Bari (Hotel Peucetia)",
+      "lat": 40.818039,
+      "lon": 16.429796,
+      "lines": [
+        "linea-melfi"
+      ]
+    },
+    {
+      "id": "stop-gravina-via-bari-hotel-peucetia-2",
+      "name": "GRAVINA - Via Bari (Hotel Peucetia)",
+      "lat": 40.817954,
+      "lon": 16.430221,
+      "lines": [
+        "linea-melfi"
+      ]
+    },
+    {
+      "id": "stop-via-martiri",
+      "name": "Via Martiri",
+      "lat": null,
+      "lon": null,
+      "lines": []
+    },
+    {
+      "id": "stop-via-parisi-fronte-civivo-192-polivalente",
+      "name": "Via Parisi fronte civivo 192 (Polivalente)",
+      "lat": null,
+      "lon": null,
+      "lines": []
+    },
+    {
+      "id": "stop-viale-padre-pio",
+      "name": "Viale Padre Pio",
+      "lat": null,
+      "lon": null,
+      "lines": []
+    },
+    {
+      "id": "stop-viale-padre-pio-2",
+      "name": "Viale Padre Pio",
+      "lat": null,
+      "lon": null,
+      "lines": []
     }
   ],
   "vendors": [
