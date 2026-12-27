@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-27T18:03:46.651Z",
+  "checkedAt": "2026-12-27T22:15:33.955Z",
   "files": {
     "transport": {
       "generatedAt": "2026-12-24T13:13:26.875Z",
@@ -8,9 +8,9 @@
       "sha256": "c55b3c1a4df64aeed4a178cd34844fea81b2cff73f0fbe095eb46d9e42c311f5"
     },
     "events": {
-      "generatedAt": "2026-12-27T11:09:26.169Z",
-      "bytes": 7001,
-      "sha256": "2988b706a5201a2e023a576a9a2650ce111400e9e8a4713cf0315d90cfc9a89b"
+      "generatedAt": "2026-12-27T22:15:33.091Z",
+      "bytes": 3781,
+      "sha256": "9310358a33c5d81ad2080198ec508e9f7e122f537c40697f295e8c3106123242"
     },
     "places": {
       "generatedAt": "2026-12-24T11:28:03.610Z",
@@ -25,19 +25,19 @@
   },
   "sources": {
     "transport": {
-      "status": "aggiornato",
-      "error": null
+      "status": "invariato",
+      "error": "fetch failed"
     },
     "events": {
       "status": "aggiornato",
       "error": null
     },
     "places": {
-      "status": "aggiornato",
-      "error": null
+      "status": "invariato",
+      "error": "HTTP 504"
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-27T18:04:02.401Z",
+  "signedAt": "2026-12-27T22:16:05.555Z",
   "keyId": "5VTN2Etz"
 }
