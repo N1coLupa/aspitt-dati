@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:06:45.858Z",
+  "generatedAt": "2026-12-28T13:03:36.277Z",
   "sources": [
     {
       "name": "Comune di Altamura",
@@ -54,6 +54,29 @@
           "source": "AltamuraLife",
           "url": "https://www.altamuralife.it/eventi/un-magico-natale-programma-dal-18-al-20-dicembre-2026/"
         }
+      ],
+      "dated": true
+    },
+    {
+      "id": "live-altamura-o-presepio-il-4-e-5-gennaio-torna-il-presepe-vivent",
+      "title": "Altamura, O’Presepio: il 4 e 5 gennaio torna il Presepe Vivente alla Chiesa Carmine Nuovo di Parco San Giuliano",
+      "url": "https://altamuralive.it/2026/12/28/altamura-opresepio-il-4-e-5-gennaio-torna-il-presepe-vivente-alla-chiesa-carmine-nuovo-di-parco-san-giuliano/",
+      "source": "AltamuraLive",
+      "sourceUrl": "https://altamuralive.it/",
+      "publishedAt": "2026-12-28T12:25:50.000Z",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-05",
+      "startTime": null,
+      "venue": "Chiesa Carmine Nuovo",
+      "summary": "Dopo il successo delle prime giornate, il 4 e 5 gennaio 2027 torna O’Presepio, il Presepe Vivente Napoletano di Altamura, presso la Chiesa Carmine Nuovo di Parco San Giuliano.",
+      "tags": [
+        "Eventi",
+        "Chiesa Carmine nuovo",
+        "comune di altamura",
+        "Presepe Vivente Napoletano"
+      ],
+      "categories": [
+        "esperienze"
       ],
       "dated": true
     },
@@ -216,6 +239,31 @@
       ],
       "annual": true,
       "dated": true
+    },
+    {
+      "id": "live-1926-2026-dottori-carretta-un-secolo-di-medicina-come-eredit",
+      "title": "1926-2026, Dottori Carretta: un secolo di medicina come eredità di famiglia ad Altamura",
+      "url": "https://altamuralive.it/2026/12/28/1926-2026-dottori-carretta-un-secolo-di-medicina-come-eredita-di-famiglia-ad-altamura/",
+      "source": "AltamuraLive",
+      "sourceUrl": "https://altamuralive.it/",
+      "publishedAt": "2026-12-28T09:32:21.000Z",
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "venue": null,
+      "summary": "A cento anni dalla laurea in Medicina del dottor Nicola Carretta, conseguita nel 1926, ripercorriamo la storia di una famiglia profondamente legata ad Altamura.",
+      "tags": [
+        "Attualità",
+        "Cultura",
+        "Carretta",
+        "comune di altamura",
+        "famiglia Carretta",
+        "Giuseppe Carretta"
+      ],
+      "categories": [
+        "cultura"
+      ],
+      "dated": false
     }
   ]
 }
