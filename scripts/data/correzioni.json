@@ -1,0 +1,383 @@
+{
+  "fermate": {
+    "stop-via-carpentino-fronte-via-s-fortunato": {
+      "name": "Via Carpentino fronte Via S. Fortunato",
+      "lat": 40.819116,
+      "lon": 16.563136
+    },
+    "stop-gravina-via-bari": {
+      "name": "GRAVINA | Via Bari (distributore)",
+      "lat": 40.817664,
+      "lon": 16.425798
+    },
+    "stop-gravina-via-bari-2": {
+      "name": "GRAVINA - Via Bari (distributore)",
+      "lat": 40.81747,
+      "lon": 16.425709
+    },
+    "stop-gravina-via-bari-hotel-peucetia": {
+      "name": "GRAVINA | Via Bari (Hotel Peucetia)",
+      "lat": 40.818039,
+      "lon": 16.429796
+    },
+    "stop-gravina-via-bari-hotel-peucetia-2": {
+      "name": "GRAVINA - Via Bari (Hotel Peucetia)",
+      "lat": 40.817954,
+      "lon": 16.430221
+    },
+    "stop-via-gravina-ang-via-del-melo": {
+      "name": "Via Gravina ang. Via del Melo",
+      "lat": 40.828093,
+      "lon": 16.539113
+    }
+  },
+  "cambi": [
+    {
+      "linea": "linea-jesce",
+      "prima": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
+      "era": "stop-via-parisi-fronte-66",
+      "dopo": "stop-via-parisi-fronte-66",
+      "e": "stop-via-parisi-fronte-192-polivalente"
+    },
+    {
+      "linea": "linea-jesce",
+      "prima": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
+      "era": "stop-via-parisi-fronte-civivo-192-polivalente",
+      "dopo": "stop-via-parisi-fronte-66",
+      "e": "stop-via-parisi-fronte-192-polivalente"
+    },
+    {
+      "linea": "navette-hub",
+      "prima": "stop-via-iv-novembre-fronte-1",
+      "era": "stop-via-iv-novembre-fronte-via-ii-giugno",
+      "dopo": "stop-via-iv-novembre-fronte-via-ii-giugno",
+      "e": "stop-via-iv-novembre-fronte-74"
+    },
+    {
+      "linea": "linea-scuola-1",
+      "prima": "stop-via-gravina-fronte-via-della-cicoriella",
+      "era": "stop-viale-padre-pio",
+      "dopo": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
+      "e": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci"
+    },
+    {
+      "linea": "linea-scuola-1",
+      "prima": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
+      "era": "stop-viale-padre-pio-2",
+      "dopo": "stop-via-gravina-fronte-via-della-cicoriella",
+      "e": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico"
+    },
+    {
+      "linea": "linea-scuola-2",
+      "prima": "stop-via-gravina-fronte-via-della-cicoriella",
+      "era": "stop-via-bresso-fronte-5",
+      "dopo": "stop-via-selva-ang-via-centonze",
+      "e": "stop-via-bresso-fronte-111"
+    },
+    {
+      "linea": "linea-scuola-3",
+      "prima": "stop-viale-traiano-16",
+      "era": "stop-via-cicerone-11-2",
+      "dopo": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
+      "e": "stop-via-cicerone-11"
+    },
+    {
+      "linea": "linea-scuola-3",
+      "prima": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
+      "era": "stop-viale-padre-pio-2",
+      "dopo": "stop-via-bresso-fronte-5",
+      "e": "stop-viale-padre-pio-presso-ingresso-istituto-tecnico"
+    },
+    {
+      "linea": "linea-scuola-3",
+      "prima": "stop-viale-padre-pio-2",
+      "era": "stop-via-bresso-fronte-5",
+      "dopo": "stop-via-quintino-sella-29",
+      "e": "stop-via-bresso-fronte-111"
+    },
+    {
+      "linea": "linea-scuola-3",
+      "prima": "stop-viale-martiri-1",
+      "era": "stop-via-bresso-fronte-111",
+      "dopo": "stop-via-gravina-ang-via-del-melo",
+      "e": "stop-via-bresso-111"
+    },
+    {
+      "linea": "linea-scuola-3",
+      "prima": "stop-via-gravina-ang-via-del-melo",
+      "era": "stop-viale-padre-pio",
+      "dopo": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
+      "e": "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci"
+    },
+    {
+      "linea": "pescariello-z-i",
+      "prima": "stop-via-mura-megalitiche",
+      "era": "stop-via-mura-megalitiche-ang-via-iv-novembre",
+      "dopo": "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal",
+      "e": "stop-via-iv-novembre-fronte-via-ii-giugno"
+    },
+    {
+      "linea": "linea-la-martella",
+      "prima": "stop-piazza-zanardelli",
+      "era": "stop-via-martiri",
+      "dopo": "stop-viale-martiri-102",
+      "e": "stop-viale-martiri-83"
+    },
+    {
+      "linea": "linea-melfi",
+      "prima": "stop-altamura-via-centonze-antonia",
+      "era": "stop-gravina-via-bari",
+      "dopo": "stop-gravina-via-bari",
+      "e": "stop-gravina-via-bari-hotel-peucetia"
+    },
+    {
+      "linea": "linea-melfi",
+      "prima": "stop-gravina-via-bari-2",
+      "era": "stop-gravina-via-bari-2",
+      "dopo": "stop-altamura-via-centonze-antonia-2",
+      "e": "stop-gravina-via-bari-hotel-peucetia-2"
+    }
+  ],
+  "aggiunte": [
+    {
+      "linea": "linea-scuola-2",
+      "prima": "stop-piazza-zanardelli-7",
+      "dopo": "stop-via-parisi-192-fronte-polivalente",
+      "fermata": "stop-via-dei-mille-103",
+      "orari": [
+        [ "07:38", "07:40", "07:47" ]
+      ]
+    }
+  ],
+  "tempi": [{ "linea": "ospedale-domenica-e-festivi", "fermata": "stop-via-treviso-ang-via-manzoni-2", "prima": "06:26", "ora": "06:28", "dopo": "06:29" }],
+  "tratti": {
+    "stop-viale-traiano-16>stop-via-cicerone-11": [
+      [ 40.82059, 16.56373 ],
+      [ 40.82066, 16.56361 ],
+      [ 40.82046, 16.56339 ],
+      [ 40.82024, 16.56341 ],
+      [ 40.82004, 16.56321 ],
+      [ 40.81985, 16.56344 ],
+      [ 40.81973, 16.56347 ],
+      [ 40.81913, 16.56309 ],
+      [ 40.81823, 16.56396 ]
+    ],
+    "stop-via-cicerone-11>stop-hub-via-santeramo-ang-via-rocco-scotellaro": [
+      [ 40.8184, 16.56433 ],
+      [ 40.81817, 16.564 ],
+      [ 40.81593, 16.56588 ],
+      [ 40.81569, 16.56597 ],
+      [ 40.81559, 16.56613 ],
+      [ 40.81562, 16.56636 ],
+      [ 40.81579, 16.56647 ],
+      [ 40.816, 16.56635 ],
+      [ 40.8161, 16.56641 ],
+      [ 40.81667, 16.56696 ],
+      [ 40.81795, 16.5686 ],
+      [ 40.8184, 16.56904 ],
+      [ 40.81934, 16.56966 ],
+      [ 40.8203, 16.56998 ],
+      [ 40.82465, 16.57069 ],
+      [ 40.82486, 16.57081 ],
+      [ 40.825, 16.57099 ],
+      [ 40.82503, 16.57128 ],
+      [ 40.82488, 16.57156 ],
+      [ 40.82468, 16.57162 ],
+      [ 40.82406, 16.57155 ],
+      [ 40.8238, 16.57137 ],
+      [ 40.82379, 16.57108 ],
+      [ 40.82503, 16.56732 ],
+      [ 40.82526, 16.56683 ],
+      [ 40.8254, 16.56669 ],
+      [ 40.82536, 16.56651 ],
+      [ 40.82541, 16.56627 ],
+      [ 40.82569, 16.56546 ]
+    ],
+    "stop-viale-martiri-1>stop-via-bresso-111": [
+      [ 40.82415, 16.55352 ],
+      [ 40.82439, 16.55157 ],
+      [ 40.82531, 16.55037 ],
+      [ 40.82496, 16.54987 ],
+      [ 40.82455, 16.54986 ],
+      [ 40.82291, 16.54734 ]
+    ],
+    "stop-via-bresso-111>stop-via-gravina-ang-via-del-melo": [
+      [ 40.82291, 16.54734 ],
+      [ 40.82455, 16.54986 ],
+      [ 40.82496, 16.54987 ],
+      [ 40.82531, 16.55037 ],
+      [ 40.8268, 16.5491 ],
+      [ 40.82898, 16.54851 ],
+      [ 40.82809, 16.53911 ]
+    ],
+    "stop-via-gravina-ang-via-del-melo>stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci": [
+      [ 40.82809, 16.53911 ],
+      [ 40.82837, 16.542 ],
+      [ 40.82983, 16.54179 ],
+      [ 40.83013, 16.54196 ],
+      [ 40.83032, 16.54174 ],
+      [ 40.83219, 16.54155 ],
+      [ 40.8326, 16.54168 ],
+      [ 40.83296, 16.54189 ],
+      [ 40.83423, 16.54293 ],
+      [ 40.83437, 16.5431 ],
+      [ 40.8347, 16.54383 ]
+    ],
+    "stop-viale-padre-pio-fronte-ingresso-istituto-tecnico-tecnico-sci>stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal": [
+      [ 40.83487, 16.5442 ],
+      [ 40.83507, 16.54467 ],
+      [ 40.83503, 16.54483 ],
+      [ 40.8351, 16.54502 ],
+      [ 40.83527, 16.54507 ],
+      [ 40.83538, 16.54497 ],
+      [ 40.83561, 16.54494 ],
+      [ 40.83683, 16.54569 ],
+      [ 40.8371, 16.54599 ],
+      [ 40.83725, 16.54634 ],
+      [ 40.83732, 16.547 ],
+      [ 40.83732, 16.5512 ],
+      [ 40.83738, 16.5523 ]
+    ],
+    "stop-stazione-via-xxiv-maggio-uscita-sottopasso-fal>stop-via-parisi-fronte-192-polivalente": [
+      [ 40.83738, 16.5523 ],
+      [ 40.83732, 16.5512 ],
+      [ 40.83732, 16.547 ],
+      [ 40.8373, 16.54658 ],
+      [ 40.83719, 16.54616 ],
+      [ 40.83699, 16.54583 ],
+      [ 40.83683, 16.54569 ],
+      [ 40.83561, 16.54494 ],
+      [ 40.8353, 16.54457 ],
+      [ 40.83509, 16.54463 ],
+      [ 40.83496, 16.5451 ],
+      [ 40.83427, 16.54566 ]
+    ],
+    "stop-via-parisi-fronte-192-polivalente>stop-via-parisi-fronte-66": [
+      [ 40.83427, 16.54566 ],
+      [ 40.83342, 16.54634 ],
+      [ 40.83062, 16.54796 ]
+    ],
+    "stop-hub-via-santeramo-ang-via-rocco-scotellaro>stop-via-carpentino-fronte-via-s-fortunato": [
+      [ 40.82569, 16.56546 ],
+      [ 40.82541, 16.56627 ],
+      [ 40.82513, 16.56659 ],
+      [ 40.82511, 16.56712 ],
+      [ 40.82438, 16.56927 ],
+      [ 40.82445, 16.56938 ],
+      [ 40.82497, 16.56965 ],
+      [ 40.82524, 16.56989 ],
+      [ 40.82529, 16.57029 ],
+      [ 40.8252, 16.57046 ],
+      [ 40.8247, 16.57058 ],
+      [ 40.81963, 16.56964 ],
+      [ 40.81882, 16.56921 ],
+      [ 40.81795, 16.56844 ],
+      [ 40.81742, 16.56778 ],
+      [ 40.81717, 16.56728 ],
+      [ 40.81702, 16.56661 ],
+      [ 40.81704, 16.56619 ],
+      [ 40.81721, 16.56544 ],
+      [ 40.81762, 16.56445 ],
+      [ 40.81823, 16.56396 ],
+      [ 40.81913, 16.56309 ]
+    ],
+    "stop-via-carpentino-fronte-via-s-fortunato>stop-via-treviso-ang-via-manzoni-2": [
+      [ 40.81913, 16.56309 ],
+      [ 40.8198, 16.56257 ],
+      [ 40.81878, 16.55958 ]
+    ],
+    "stop-piazza-zanardelli>stop-viale-martiri-83": [
+      [ 40.8243, 16.5522 ],
+      [ 40.82378, 16.55718 ]
+    ],
+    "stop-viale-martiri-83>stop-viale-martiri-102": [
+      [ 40.82373, 16.55762 ],
+      [ 40.82338, 16.56082 ]
+    ],
+    "stop-altamura-via-centonze-antonia>stop-gravina-via-bari-hotel-peucetia": [
+      [ 40.81994, 16.54296 ],
+      [ 40.81953, 16.54424 ],
+      [ 40.81886, 16.54374 ],
+      [ 40.81876, 16.54365 ],
+      [ 40.81869, 16.54343 ],
+      [ 40.81872, 16.54305 ],
+      [ 40.82505, 16.52313 ],
+      [ 40.82547, 16.52166 ],
+      [ 40.82611, 16.51899 ],
+      [ 40.82789, 16.50965 ],
+      [ 40.82813, 16.50772 ],
+      [ 40.82816, 16.50661 ],
+      [ 40.82803, 16.50492 ],
+      [ 40.8279, 16.50401 ],
+      [ 40.82292, 16.48034 ],
+      [ 40.82243, 16.47776 ],
+      [ 40.82041, 16.45583 ],
+      [ 40.81958, 16.44741 ],
+      [ 40.81969, 16.44676 ],
+      [ 40.81948, 16.44629 ],
+      [ 40.81873, 16.43841 ],
+      [ 40.81877, 16.43776 ],
+      [ 40.81868, 16.43753 ],
+      [ 40.81797, 16.43011 ]
+    ],
+    "stop-gravina-via-bari-hotel-peucetia>stop-gravina-via-bari": [
+      [ 40.81792, 16.42958 ],
+      [ 40.8176, 16.42609 ]
+    ],
+    "stop-gravina-via-bari>stop-gravina-via-tripoli": [
+      [ 40.81757, 16.42576 ],
+      [ 40.81753, 16.42528 ],
+      [ 40.81577, 16.42292 ],
+      [ 40.81505, 16.42146 ]
+    ],
+    "stop-gravina-via-tripoli-2>stop-gravina-via-bari-2": [
+      [ 40.81505, 16.42146 ],
+      [ 40.81577, 16.42292 ],
+      [ 40.81753, 16.42528 ]
+    ],
+    "stop-gravina-via-bari-2>stop-gravina-via-bari-hotel-peucetia-2": [
+      [ 40.8176, 16.42609 ],
+      [ 40.81797, 16.43011 ]
+    ],
+    "stop-gravina-via-bari-hotel-peucetia-2>stop-altamura-via-centonze-antonia-2": [
+      [ 40.81799, 16.43031 ],
+      [ 40.81861, 16.43686 ],
+      [ 40.81862, 16.43754 ],
+      [ 40.81857, 16.43788 ],
+      [ 40.81843, 16.43828 ],
+      [ 40.81844, 16.43842 ],
+      [ 40.81868, 16.43862 ],
+      [ 40.81884, 16.43935 ],
+      [ 40.82031, 16.45503 ],
+      [ 40.8202, 16.45562 ],
+      [ 40.82004, 16.45581 ],
+      [ 40.81983, 16.4559 ],
+      [ 40.81956, 16.45584 ],
+      [ 40.81907, 16.45538 ],
+      [ 40.81871, 16.45515 ],
+      [ 40.81923, 16.45561 ],
+      [ 40.81996, 16.45656 ],
+      [ 40.82033, 16.45739 ],
+      [ 40.8206, 16.45842 ],
+      [ 40.82243, 16.47776 ],
+      [ 40.82292, 16.48034 ],
+      [ 40.8279, 16.50401 ],
+      [ 40.82803, 16.50492 ],
+      [ 40.82816, 16.50661 ],
+      [ 40.82813, 16.50772 ],
+      [ 40.82789, 16.50965 ],
+      [ 40.82611, 16.51899 ],
+      [ 40.82547, 16.52166 ],
+      [ 40.82505, 16.52313 ],
+      [ 40.81872, 16.54305 ],
+      [ 40.81852, 16.54334 ],
+      [ 40.81861, 16.54335 ],
+      [ 40.8187, 16.54347 ],
+      [ 40.81869, 16.54361 ],
+      [ 40.81861, 16.54371 ],
+      [ 40.81886, 16.54374 ],
+      [ 40.81953, 16.54424 ],
+      [ 40.8198, 16.54338 ]
+    ]
+  }
+}

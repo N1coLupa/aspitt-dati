@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:50:42.279Z",
+  "generatedAt": "2026-12-24T11:28:03.610Z",
   "sources": [
     {
       "name": "OpenStreetMap",
@@ -150,10 +150,11 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 301
         },
@@ -220,12 +221,13 @@
           "distance": 133
         },
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
+          "stopId": "stop-viale-martiri-6",
+          "name": "Viale Martiri, 6",
           "lines": [
-            "linea-la-martella"
+            "navette-hub",
+            "linea-scuola-3"
           ],
-          "distance": 139
+          "distance": 140
         }
       ]
     },
@@ -302,12 +304,13 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
-          "distance": 315
+          "distance": 316
         },
         {
           "stopId": "stop-via-bari-14",
@@ -522,10 +525,11 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 218
         },
@@ -649,10 +653,11 @@
       "nearbyStops": [
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 91
         },
@@ -702,15 +707,6 @@
           "distance": 184
         },
         {
-          "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
-          "lines": [
-            "ospedale-1",
-            "linea-ovest"
-          ],
-          "distance": 185
-        },
-        {
           "stopId": "stop-piazza-zanardelli-7",
           "name": "Piazza Zanardelli, 7",
           "lines": [
@@ -719,6 +715,16 @@
             "linea-scuola-2",
             "pescariello-z-i",
             "linea-la-martella"
+          ],
+          "distance": 186
+        },
+        {
+          "stopId": "stop-via-dei-mille-103",
+          "name": "Via Dei Mille, 103",
+          "lines": [
+            "ospedale-1",
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 186
         }
@@ -806,14 +812,6 @@
       "lon": 16.5556,
       "nearbyStops": [
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 279
-        },
-        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
@@ -829,6 +827,14 @@
             "ospedale-2"
           ],
           "distance": 290
+        },
+        {
+          "stopId": "stop-viale-martiri-1",
+          "name": "Viale Martiri, 1",
+          "lines": [
+            "linea-scuola-3"
+          ],
+          "distance": 291
         }
       ]
     },
@@ -955,14 +961,6 @@
           "distance": 171
         },
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 179
-        },
-        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
@@ -970,6 +968,18 @@
             "linea-scuola-3"
           ],
           "distance": 180
+        },
+        {
+          "stopId": "stop-piazza-zanardelli-7",
+          "name": "Piazza Zanardelli, 7",
+          "lines": [
+            "ospedale-1",
+            "linea-ovest",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-la-martella"
+          ],
+          "distance": 220
         }
       ]
     },
@@ -1029,6 +1039,7 @@
             "ospedale-domenica-e-festivi",
             "linea-scuola-1",
             "linea-scuola-2",
+            "linea-scuola-3",
             "linea-scuola-4"
           ],
           "distance": 347
@@ -1040,6 +1051,7 @@
             "ospedale-1",
             "linea-ovest",
             "linea-scuola-1",
+            "linea-scuola-2",
             "linea-scuola-3"
           ],
           "distance": 348
@@ -1086,10 +1098,14 @@
           "distance": 280
         },
         {
-          "stopId": "stop-via-gravina-ang-via-del-melo",
-          "name": "Via Gravina ang. Via del Melo",
+          "stopId": "stop-viale-martiri-83",
+          "name": "Viale Martiri, 83",
           "lines": [
-            "linea-scuola-3"
+            "ospedale-1",
+            "navette-hub",
+            "linea-scuola-2",
+            "linea-scuola-3",
+            "linea-la-martella"
           ],
           "distance": 284
         }
@@ -1219,14 +1235,6 @@
       "tips": "Accanto c’è il convento delle Figlie del Divino Zelo. La chiesa è appena fuori dal centro storico, verso piazza Aldo Moro.",
       "nearbyStops": [
         {
-          "stopId": "stop-via-gravina-ang-via-del-melo",
-          "name": "Via Gravina ang. Via del Melo",
-          "lines": [
-            "linea-scuola-3"
-          ],
-          "distance": 85
-        },
-        {
           "stopId": "stop-viale-martiri-83",
           "name": "Viale Martiri, 83",
           "lines": [
@@ -1239,12 +1247,21 @@
           "distance": 86
         },
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
+          "stopId": "stop-viale-martiri-6",
+          "name": "Viale Martiri, 6",
           "lines": [
-            "linea-la-martella"
+            "navette-hub",
+            "linea-scuola-3"
           ],
           "distance": 250
+        },
+        {
+          "stopId": "stop-viale-martiri-1",
+          "name": "Viale Martiri, 1",
+          "lines": [
+            "linea-scuola-3"
+          ],
+          "distance": 292
         }
       ]
     },
@@ -1328,14 +1345,6 @@
           "distance": 34
         },
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 38
-        },
-        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
@@ -1343,6 +1352,18 @@
             "linea-scuola-3"
           ],
           "distance": 38
+        },
+        {
+          "stopId": "stop-piazza-zanardelli-7",
+          "name": "Piazza Zanardelli, 7",
+          "lines": [
+            "ospedale-1",
+            "linea-ovest",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-la-martella"
+          ],
+          "distance": 141
         }
       ]
     },
@@ -1415,9 +1436,7 @@
           "name": "Via Bresso (fronte 5)",
           "lines": [
             "ospedale-1",
-            "linea-ovest",
-            "linea-scuola-2",
-            "linea-scuola-3"
+            "linea-ovest"
           ],
           "distance": 75
         },
@@ -1486,7 +1505,8 @@
           "name": "Via IV Novembre (fronte Via II Giugno)",
           "lines": [
             "ospedale-2",
-            "navette-hub"
+            "navette-hub",
+            "pescariello-z-i"
           ],
           "distance": 359
         }
@@ -1519,7 +1539,8 @@
           "stopId": "stop-via-iv-novembre-fronte-74",
           "name": "Via IV Novembre (fronte 74)",
           "lines": [
-            "ospedale-2"
+            "ospedale-2",
+            "navette-hub"
           ],
           "distance": 336
         },
@@ -1596,10 +1617,11 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 331
         },
@@ -1681,7 +1703,8 @@
           "stopId": "stop-via-iv-novembre-fronte-74",
           "name": "Via IV Novembre (fronte 74)",
           "lines": [
-            "ospedale-2"
+            "ospedale-2",
+            "navette-hub"
           ],
           "distance": 95
         },
@@ -1692,8 +1715,7 @@
             "linea-scuola-1",
             "linea-scuola-2",
             "linea-scuola-3",
-            "linea-scuola-4",
-            "pescariello-z-i"
+            "linea-scuola-4"
           ],
           "distance": 180
         },
@@ -1759,10 +1781,11 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 283
         },
@@ -1792,14 +1815,6 @@
       "tips": "Si visita in occasione di aperture e giornate speciali: conviene controllare gli eventi prima di andarci.",
       "nearbyStops": [
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 141
-        },
-        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
@@ -1815,6 +1830,18 @@
             "linea-scuola-3"
           ],
           "distance": 173
+        },
+        {
+          "stopId": "stop-viale-martiri-83",
+          "name": "Viale Martiri, 83",
+          "lines": [
+            "ospedale-1",
+            "navette-hub",
+            "linea-scuola-2",
+            "linea-scuola-3",
+            "linea-la-martella"
+          ],
+          "distance": 196
         }
       ]
     },
@@ -1904,10 +1931,11 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 205
         }
@@ -1951,12 +1979,13 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
-          "distance": 219
+          "distance": 218
         }
       ]
     },
@@ -1985,10 +2014,11 @@
         },
         {
           "stopId": "stop-via-dei-mille-103",
-          "name": "Via Dei Mille 103",
+          "name": "Via Dei Mille, 103",
           "lines": [
             "ospedale-1",
-            "linea-ovest"
+            "linea-ovest",
+            "linea-scuola-2"
           ],
           "distance": 343
         },
@@ -2018,14 +2048,6 @@
       "tips": "È una dimora privata: si guarda da fuori, con la facciata e lo stretto passaggio a sinistra del portone.",
       "nearbyStops": [
         {
-          "stopId": "stop-via-martiri",
-          "name": "Via Martiri",
-          "lines": [
-            "linea-la-martella"
-          ],
-          "distance": 261
-        },
-        {
           "stopId": "stop-viale-martiri-6",
           "name": "Viale Martiri, 6",
           "lines": [
@@ -2041,6 +2063,18 @@
             "linea-scuola-3"
           ],
           "distance": 264
+        },
+        {
+          "stopId": "stop-piazza-zanardelli-7",
+          "name": "Piazza Zanardelli, 7",
+          "lines": [
+            "ospedale-1",
+            "linea-ovest",
+            "linea-scuola-2",
+            "pescariello-z-i",
+            "linea-la-martella"
+          ],
+          "distance": 324
         }
       ]
     },
@@ -2113,7 +2147,8 @@
           "stopId": "stop-via-iv-novembre-fronte-74",
           "name": "Via IV Novembre (fronte 74)",
           "lines": [
-            "ospedale-2"
+            "ospedale-2",
+            "navette-hub"
           ],
           "distance": 58
         },
@@ -2124,8 +2159,7 @@
             "linea-scuola-1",
             "linea-scuola-2",
             "linea-scuola-3",
-            "linea-scuola-4",
-            "pescariello-z-i"
+            "linea-scuola-4"
           ],
           "distance": 160
         },
@@ -2469,7 +2503,8 @@
           "name": "Via IV Novembre (fronte Via II Giugno)",
           "lines": [
             "ospedale-2",
-            "navette-hub"
+            "navette-hub",
+            "pescariello-z-i"
           ],
           "distance": 197
         }
