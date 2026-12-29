@@ -9,6 +9,7 @@ import { scrapePlaces } from './places.mjs';
 import { enrichTransport } from '../lib/arricchisci.mjs';
 import { COPY_DIR, usage, writeMissingList } from '../lib/copia-locale.mjs';
 import { applyManualNotices, manualAlerts, readManual } from '../lib/avvisi-manuali.mjs';
+import { applyPanelEvents, applyPanelNotices, applyPanelPlaces, readPanel } from '../lib/gestionale.mjs';
 import { applyRecurringSkips, readRecurring } from '../lib/soppressioni.mjs';
 import { freshNotices, keepBrokenLines } from '../lib/linee-tenute.mjs';
 
@@ -142,20 +143,28 @@ async function main() {
   const noticePlaces = (await readJson(fileURLToPath(new URL('../data/luoghi-avvisi.json', import.meta.url))))?.luoghi ?? {};
   const italianToday = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
   const previousTransport = await readJson(path.join(DATA_DIR, 'transport.json'));
+  const panel = await readPanel();
+  const previousEvents = await readJson(path.join(DATA_DIR, 'events.json'));
+  const previousPlaces = await readJson(path.join(DATA_DIR, 'places.json'));
   const withManual = (data) => {
     for (const message of keepBrokenLines(data, previousTransport)) console.log(`  ${message}`);
     for (const message of applyManualNotices(data, manualEntries, italianToday, noticePlaces)) console.log(`  avviso manuale ${message}`);
     for (const message of applyRecurringSkips(data, recurringEntries)) console.log(`  soppressione ricorrente ${message}`);
+    for (const message of applyPanelNotices(data, panel, previousTransport, italianToday)) console.log(`  gestionale ${message}`);
   };
   const transportResult = await refresh('transport', scrapeTransport, validateTransport, enrichTransport, withManual);
   await writeMissingList().catch(() => {});
   if (usage.missing.size) console.log(`  cosa salvare a mano: ${path.join(COPY_DIR, 'DA-SALVARE.txt')}`);
 
   console.log('\n[2/4] Eventi');
-  const eventsResult = await refresh('events', scrapeEvents, validateEvents);
+  const eventsResult = await refresh('events', scrapeEvents, validateEvents, null, (data) =>
+    applyPanelEvents(data, panel, previousEvents, italianToday)
+  );
 
   console.log('\n[3/4] Luoghi');
-  const placesResult = await refresh('places', scrapePlaces, validatePlaces);
+  const placesResult = await refresh('places', scrapePlaces, validatePlaces, null, (data) =>
+    applyPanelPlaces(data, panel, previousPlaces, transportResult.data.stops)
+  );
 
   console.log('\n[4/4] Avvisi');
   const transport = transportResult.data;
