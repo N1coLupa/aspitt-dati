@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:13:26.875Z",
+  "generatedAt": "2026-12-30T11:51:53.962Z",
   "source": "https://marinobusurbano.it/",
   "retrieval": {
     "mode": "rete",
@@ -23,7 +23,7 @@
       "route": "Via Gravina - Trentacapilli - Piazza Zanardelli - Ospedale",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/03/MarinoBus_Urbano_Orari_Ospedale-1-31-03-2026.pdf",
       "mapUrl": "https://www.google.com/maps/d/u/0/edit?hl=it&mid=1tlPJKgyJkTU1oxiuXrDXOT7PosuwWvI&ll=40.8212292561109%2C16.516982050000006&z=14",
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avvio-mercato-straordinario-28.12.26.pdf",
+      "noticeUrl": null,
       "stops": [
         {
           "stopId": "stop-ospedale-fermata-bus",
@@ -6520,18 +6520,14 @@
       ],
       "warnings": [],
       "timetableFile": null,
-      "noticeFrom": "2026-12-28",
-      "noticeUntil": "2026-12-28",
-      "noticeStart": "06:00",
-      "noticeEnd": "15:00",
+      "noticeFrom": null,
+      "noticeUntil": null,
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [
-        "stop-via-treviso-50",
-        "stop-via-treviso-ang-via-manzoni",
-        "stop-via-carpentino-ang-via-salvatore-fortunato"
-      ],
+      "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": "Si comunica che il giorno 28/12/2026 dalle 06:00 alle 15:00 su LINEA OSPEDALE 1 LINEA JESCE LINEA LA MARTELLA saranno SOPPRESSE - Via Treviso 50 - Via Treviso fronte 50 - Via Treviso ang. via Manzoni - Via Carpentino ang. via S. Fortunato - Via Matera 118",
+      "noticeText": null,
       "moreNotices": null,
       "school": false,
       "validFrom": "2026-03-31",
@@ -45748,7 +45744,7 @@
       "route": "Altamura - Zona Industriale Jesce",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avvio-mercato-straordinario-28.12.26.pdf",
+      "noticeUrl": null,
       "stops": [
         {
           "stopId": "stop-hub-via-santeramo-ang-via-rocco-scotellaro",
@@ -48952,21 +48948,14 @@
         "52 fermate senza coordinate"
       ],
       "timetableFile": null,
-      "noticeFrom": "2026-12-28",
-      "noticeUntil": "2026-12-28",
-      "noticeStart": "06:00",
-      "noticeEnd": "15:00",
+      "noticeFrom": null,
+      "noticeUntil": null,
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [
-        "stop-via-treviso-50",
-        "stop-via-treviso-ang-via-manzoni",
-        "stop-via-carpentino-ang-via-s-fortunato",
-        "stop-via-treviso-ang-via-manzoni-2",
-        "stop-via-matera-118",
-        "stop-via-treviso-27"
-      ],
+      "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": "Si comunica che il giorno 28/12/2026 dalle 06:00 alle 15:00 su LINEA OSPEDALE 1 LINEA JESCE LINEA LA MARTELLA saranno SOPPRESSE - Via Treviso 50 - Via Treviso fronte 50 - Via Treviso ang. via Manzoni - Via Carpentino ang. via S. Fortunato - Via Matera 118",
+      "noticeText": null,
       "moreNotices": null,
       "school": false,
       "validFrom": null,
@@ -57256,7 +57245,7 @@
       "route": "Altamura - Zona Industriale La Martella (Matera)",
       "timetableUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-01_12__2026.pdf",
       "mapUrl": null,
-      "noticeUrl": "https://marinobusurbano.it/wp-content/uploads/2026/12/Avvio-mercato-straordinario-28.12.26.pdf",
+      "noticeUrl": null,
       "stops": [
         {
           "stopId": "stop-via-gravina-79",
@@ -57792,21 +57781,14 @@
         "22 fermate senza coordinate"
       ],
       "timetableFile": null,
-      "noticeFrom": "2026-12-28",
-      "noticeUntil": "2026-12-28",
-      "noticeStart": "06:00",
-      "noticeEnd": "15:00",
+      "noticeFrom": null,
+      "noticeUntil": null,
+      "noticeStart": null,
+      "noticeEnd": null,
       "noticeWindows": null,
-      "noticeStops": [
-        "stop-via-treviso-ang-via-manzoni-2",
-        "stop-via-matera-118",
-        "stop-via-treviso-50",
-        "stop-via-treviso-ang-via-manzoni",
-        "stop-via-carpentino-ang-via-s-fortunato",
-        "stop-via-treviso-27"
-      ],
+      "noticeStops": [],
       "noticeOnlyAt": null,
-      "noticeText": "Si comunica che il giorno 28/12/2026 dalle 06:00 alle 15:00 su LINEA OSPEDALE 1 LINEA JESCE LINEA LA MARTELLA saranno SOPPRESSE - Via Treviso 50 - Via Treviso fronte 50 - Via Treviso ang. via Manzoni - Via Carpentino ang. via S. Fortunato - Via Matera 118",
+      "noticeText": null,
       "moreNotices": null,
       "school": false,
       "validFrom": null,
