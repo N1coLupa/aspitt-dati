@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-31T02:36:22.486Z",
+  "checkedAt": "2026-12-31T12:18:08.363Z",
   "files": {
     "transport": {
-      "generatedAt": "2026-12-30T11:51:53.962Z",
-      "bytes": 1618199,
-      "sha256": "0f7eb612870fc2d88336b490881324267914a7de8200f7a80fc965c28a6de364"
+      "generatedAt": "2026-12-31T12:17:53.385Z",
+      "bytes": 1670396,
+      "sha256": "ccbe7d3efacad24562d5e3a9711290385e038ee212c6eb33983f8555f5876a8f"
     },
     "events": {
-      "generatedAt": "2026-12-28T13:03:36.277Z",
-      "bytes": 9041,
-      "sha256": "0ddc0f0cde14cd54957ef6bd0b800c9e5a6570059415541cccc07b1458bac87e"
+      "generatedAt": "2026-12-31T12:18:07.470Z",
+      "bytes": 5821,
+      "sha256": "8fe3829d1f16c8967dbbfc20115024fd399f174b8f72297230e8003f0b030748"
     },
     "places": {
       "generatedAt": "2026-12-24T11:28:03.610Z",
@@ -18,9 +18,9 @@
       "sha256": "2802b2fd5f092d52539b0b9e75a2c23cf5923e992f0a5acd9b480329d28c50f8"
     },
     "alerts": {
-      "generatedAt": "2026-12-24T13:13:42.057Z",
-      "bytes": 895,
-      "sha256": "57fd0509786ab3c814d4c6811de37b2bb8425ad561c161000767611daea2e451"
+      "generatedAt": "2026-12-31T12:18:08.354Z",
+      "bytes": 2332,
+      "sha256": "7d29950e449f6b71c8cb93be679a2a3816da91827b1d03624130a2f046c8eae2"
     }
   },
   "sources": {
@@ -33,11 +33,11 @@
       "error": null
     },
     "places": {
-      "status": "aggiornato",
-      "error": null
+      "status": "invariato",
+      "error": "HTTP 504"
     }
   },
   "app": "aspitt",
-  "signedAt": "2026-12-31T02:36:37.955Z",
+  "signedAt": "2026-12-31T12:18:28.963Z",
   "keyId": "5VTN2Etz"
 }

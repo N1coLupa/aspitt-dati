@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:13:42.057Z",
+  "generatedAt": "2026-12-31T12:18:08.354Z",
   "alerts": [
     {
       "id": "manuale-gratis-fino-al-5-gennaio-693f69bc",
@@ -22,6 +22,33 @@
       "createdAt": "2026-12-24T13:13:42.056Z",
       "validUntil": "2027-01-05",
       "source": "manuale"
+    },
+    {
+      "id": "orari-linea-jesce-2026-12-31",
+      "severity": "warning",
+      "lineId": "linea-jesce",
+      "title": "Orari aggiornati: Linea Jesce",
+      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
+      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-2025-copia-CASABLANCA.pdf",
+      "createdAt": "2026-12-31T12:18:08.353Z"
+    },
+    {
+      "id": "orari-linea-la-martella-2026-12-31",
+      "severity": "warning",
+      "lineId": "linea-la-martella",
+      "title": "Orari aggiornati: Linea La Martella",
+      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
+      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-2025-copia-CASABLANCA.pdf",
+      "createdAt": "2026-12-31T12:18:08.353Z"
+    },
+    {
+      "id": "orari-linea-melfi-2026-12-31",
+      "severity": "warning",
+      "lineId": "linea-melfi",
+      "title": "Orari aggiornati: Linea Melfi",
+      "body": "L’operatore ha pubblicato un nuovo quadro orario. Controlla le partenze prima di metterti in strada.",
+      "url": "https://marinobusurbano.it/wp-content/uploads/2026/12/MarinoBus_Urbano_Orari_Jesce-Melfi-LaMartella-2025-copia-CASABLANCA.pdf",
+      "createdAt": "2026-12-31T12:18:08.353Z"
     }
   ]
 }
